@@ -2,7 +2,7 @@ To do
 =====
 
 * Churn through 400 old emails.
-* Can we make the filter pop-up turn to "advanced" and dim itself when the user does something so crazy we can't a make useful characterization of it? Is there even such a thing?
+* Can we make the filter pop-up turn to "advanced" and dim itself when the user does something so crazy we can't a make a useful characterization of it? Is there even such a thing?
     function:foo regexp:bar
 * Should we change from minterms to maxterms to be like Google?
 * Should I go to MozFest?
