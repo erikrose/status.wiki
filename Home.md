@@ -24,7 +24,7 @@ Done
 2013-08-26
 ----------
 
-* Responded to uesr feedback about [DXR wireframes](https://wiki.mozilla.org/DXR_UI_Refresh).
+* Responded to user feedback about [DXR wireframes](https://wiki.mozilla.org/DXR_UI_Refresh).
 * Confirmed access to HBase cluster.
 * Dug out from under email from the work week.
 
