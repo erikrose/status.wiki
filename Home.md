@@ -9,7 +9,7 @@ To do
 * If Lars hasn't finished the Rabbit stuff by the last day of August, make sure he's handed it off to me.
 * [Revise DXR's plugin API to require less boilerplate and fewer singletons](https://bugzilla.mozilla.org/show_bug.cgi?id=883363).
 * Consider esprima as a JS parser.
-* Lead How to Avoid Burnout BoF at Summit. potch: "Don't let someone else win the Martyrdom Olympics". Laura is interested. Also, First International Symposium On Bikeshedding About Shit No One Is Ever Going To Fix. :-)
+* Lead How to Avoid Burnout BoF at Summit. potch: "Don't let someone else win the Martyrdom Olympics". Laura is interested. Also, [First International Symposium On Bikeshedding About Shit No One Is Ever Going To Fix](https://etherpad.mozilla.org/first-international-symposium). :-)
 * _all index: https://github.com/rhec/pyelasticsearch/issues/127
 * Distribution.from_location, .version, .project_name. content_type = pip.mimetypes.guess_type(path)[0]
   Or maybe I can avoid untarring each archive again and just reparse the version and package name out of reqs.txt. Every downloaded filename has to be package_name + version + some archive extension.
@@ -17,7 +17,6 @@ To do
   Then comment on https://bugzilla.mozilla.org/show_bug.cgi?id=894493.
 * Review https://github.com/mozilla/shove/pull/4.
 * Write a failing test against some kind of playground environment to expose Thrift failures. Once that's failing, we can do experiments to figure out what's wrong. We can probably get Thrift installed on Mango, another HBase cluster. Whose fault is it? Zeus? Python? Java?
-* Download https://air.mozilla.org/minimum-viable-bureaucracy/.
 * Adrian's socorro PR about a new service using elasticutils
 
 Done
