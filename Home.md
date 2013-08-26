@@ -1,7 +1,6 @@
 To do
 =====
 
-* Churn through 400 old emails.
 * Can we make the filter pop-up turn to "advanced" and dim itself when the user does something so crazy we can't a make a useful characterization of it? Is there even such a thing?
     function:foo regexp:bar
 * Should we change from minterms to maxterms to be like Google?
@@ -25,6 +24,7 @@ Done
 2013-08-26
 ----------
 
+* Responded to uesr feedback about [DXR wireframes](https://wiki.mozilla.org/DXR_UI_Refresh).
 * Confirmed access to HBase cluster.
 * Dug out from under email from the work week.
 
