@@ -23,6 +23,17 @@ To do
 Done
 ====
 
+2013-08-26
+----------
+
+* Confirmed access to HBase cluster.
+* Dug out from under email from the work week.
+
+2013-08-22
+----------
+
+* Released peep 0.3.
+
 2013-08-21
 ----------
 
