@@ -22,6 +22,11 @@ To do
 Done
 ====
 
+2013-08-27
+----------
+* Bought a chair.
+* Reviewed https://github.com/mozilla/captain/pull/10.
+
 2013-08-26
 ----------
 
