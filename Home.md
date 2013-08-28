@@ -25,6 +25,7 @@ Done
 2013-08-28
 ----------
 
+* Talked to mkelly about whether to do queue-per-project or queue-per-shover on Captain Shove. [Notes](https://etherpad.mozilla.org/VhQW3Xdvo9)
 * Reviewed another iteration of https://github.com/mozilla/captain/pull/10 (Captain command sender).
 
 2013-08-27
