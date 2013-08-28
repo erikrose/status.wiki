@@ -18,6 +18,7 @@ To do
 * Write a failing test against some kind of playground environment to expose Thrift failures. Once that's failing, we can do experiments to figure out what's wrong. We can probably get Thrift installed on Mango, another HBase cluster. Whose fault is it? Zeus? Python? Java?
 * [Adrian's socorro PR about a new service using elasticutils](https://github.com/mozilla/socorro/pull/1432/files)
 * Blessings PR
+* Finish reviewing omniglot/
 
 Done
 ====
