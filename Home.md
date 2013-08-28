@@ -26,6 +26,7 @@ Done
 2013-08-28
 ----------
 
+* Finished minor rewrite of peep to support non-PEP-386-compliant version numbers, which makes it work for Socorro.
 * Talked to mkelly about whether to do queue-per-project or queue-per-shover on Captain Shove. [Notes](https://etherpad.mozilla.org/VhQW3Xdvo9)
 * Reviewed another iteration of https://github.com/mozilla/captain/pull/10 (Captain command sender).
 
