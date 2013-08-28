@@ -24,8 +24,9 @@ Done
 
 2013-08-27
 ----------
-* Bought a chair.
+* Essentially rewrote peep, changing the way it handles downloads and commandline parsing, all so it can extract weirdly formatted version numbers from weirdly maintained packages.
 * Reviewed https://github.com/mozilla/captain/pull/10.
+* Bought a chair.
 
 2013-08-26
 ----------
