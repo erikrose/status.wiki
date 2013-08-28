@@ -22,8 +22,14 @@ To do
 Done
 ====
 
+2013-08-28
+----------
+
+* Reviewed another iteration of https://github.com/mozilla/captain/pull/10 (Captain command sender).
+
 2013-08-27
 ----------
+
 * Essentially rewrote peep, changing the way it handles downloads and commandline parsing, all so it can extract weirdly formatted version numbers from weirdly maintained packages.
 * Reviewed https://github.com/mozilla/captain/pull/10.
 * Bought a chair.
