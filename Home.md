@@ -4,7 +4,6 @@ To do
 * Can we make the filter pop-up turn to "advanced" and dim itself when the user does something so crazy we can't a make a useful characterization of it? Is there even such a thing?
     function:foo regexp:bar
 * Should we change from minterms to maxterms to be like Google?
-* If Lars hasn't finished the Rabbit stuff by the last day of August, make sure he's handed it off to me.
 * [Revise DXR's plugin API to require less boilerplate and fewer singletons](https://bugzilla.mozilla.org/show_bug.cgi?id=883363).
 * Consider esprima as a JS parser.
 * Lead How to Avoid Burnout BoF at Summit. potch: "Don't let someone else win the Martyrdom Olympics". Laura is interested. Also, [First International Symposium On Bikeshedding About Shit No One Is Ever Going To Fix](https://etherpad.mozilla.org/first-international-symposium). :-)
@@ -14,9 +13,10 @@ To do
   I can get the package name unambiguously, but I can't get the version. I might have to pip download one package at a time
   Then comment on https://bugzilla.mozilla.org/show_bug.cgi?id=894493.
 * Write a failing test against some kind of playground environment to expose Thrift failures. Once that's failing, we can do experiments to figure out what's wrong. We can probably get Thrift installed on Mango, another HBase cluster. Whose fault is it? Zeus? Python? Java? [Q4]
-* [Adrian's socorro PR about a new service using elasticutils](https://github.com/mozilla/socorro/pull/1432/files). And the associated pyelasticsearch fix so we can query multiple indices at once.
 * Blessings PR
 * Finish reviewing omniglot.
+* If Lars hasn't finished the Rabbit stuff by the last day of August, make sure he's handed it off to me.
+* [Adrian's socorro PR about a new service using elasticutils](https://github.com/mozilla/socorro/pull/1432/files). And the associated pyelasticsearch fix so we can query multiple indices at once.
 
 Done
 ====
