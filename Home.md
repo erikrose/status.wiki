@@ -36,6 +36,7 @@ Week Summary
 ----------
 
 * Released [peep](https://pypi.python.org/pypi/peep/) 0.4, which should be sufficient for Socorro's needs.
+* Supported rhelmer and peterbe as we reviewed and merged in peep.
 
 2013-08-28
 ----------
