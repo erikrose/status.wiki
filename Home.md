@@ -23,6 +23,11 @@ To do
 Done
 ====
 
+2013-08-29
+----------
+
+* Released [peep](https://pypi.python.org/pypi/peep/) 0.4, which should be sufficient for Socorro's needs.
+
 2013-08-28
 ----------
 
