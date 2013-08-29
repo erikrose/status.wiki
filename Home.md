@@ -14,6 +14,8 @@ To do
   Then comment on https://bugzilla.mozilla.org/show_bug.cgi?id=894493.
 * Write a failing test against some kind of playground environment to expose Thrift failures. Once that's failing, we can do experiments to figure out what's wrong. We can probably get Thrift installed on Mango, another HBase cluster. Whose fault is it? Zeus? Python? Java? [Q4]
 * Blessings PR
+* DXR case-insensitive searching
+* Scope requirements for for JS caller/callee analysis.
 * Finish reviewing omniglot.
 * Lars has finished all the RabbitMQ stuff except [the status page](https://bugzilla.mozilla.org/show_bug.cgi?id=910794). Make sure I understand all the rest enough to troubleshoot.
 * [Adrian's socorro PR about a new service using elasticutils](https://github.com/mozilla/socorro/pull/1432/files). And the associated pyelasticsearch fix so we can query multiple indices at once.
