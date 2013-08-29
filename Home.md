@@ -7,8 +7,9 @@ To do
 * Lead How to Avoid Burnout BoF at Summit. potch: "Don't let someone else win the Martyrdom Olympics". Laura is interested. Also, [First International Symposium On Bikeshedding About Shit No One Is Ever Going To Fix](https://etherpad.mozilla.org/first-international-symposium). :-)
 * Write a failing test against some kind of playground environment to expose Thrift failures. Once that's failing, we can do experiments to figure out what's wrong. We can probably get Thrift installed on Mango, another HBase cluster. Whose fault is it? Zeus? Python? Java? [Q4]
 * [Revise DXR's plugin API to require less boilerplate and fewer singletons](https://bugzilla.mozilla.org/show_bug.cgi?id=883363).
+* [DXR title and URL updating](https://github.com/mozilla/dxr/pull/147)
 * Blessings PR
-* DXR case-insensitive searching
+* [DXR case-insensitive searching](https://bugzilla.mozilla.org/show_bug.cgi?id=813524)
 * Scope requirements for DXR JS caller/callee analysis. Consider esprima as a JS parser.
 * Finish reviewing omniglot so we can have blame, log, etc. in DXR.
 * Lars has finished all the RabbitMQ stuff except [the status page](https://bugzilla.mozilla.org/show_bug.cgi?id=910794). Make sure I understand all the rest enough to troubleshoot.
