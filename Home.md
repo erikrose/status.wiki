@@ -15,7 +15,7 @@ To do
 * Write a failing test against some kind of playground environment to expose Thrift failures. Once that's failing, we can do experiments to figure out what's wrong. We can probably get Thrift installed on Mango, another HBase cluster. Whose fault is it? Zeus? Python? Java? [Q4]
 * Blessings PR
 * Finish reviewing omniglot.
-* If Lars hasn't finished the Rabbit stuff by the last day of August, make sure he's handed it off to me.
+* I think Lars has finished all the RabbitMQ stuff. Make sure I understand it enough to troubleshoot.
 * [Adrian's socorro PR about a new service using elasticutils](https://github.com/mozilla/socorro/pull/1432/files). And the associated pyelasticsearch fix so we can query multiple indices at once.
 
 Done
