@@ -18,10 +18,22 @@ To do
 * Write a failing test against some kind of playground environment to expose Thrift failures. Once that's failing, we can do experiments to figure out what's wrong. We can probably get Thrift installed on Mango, another HBase cluster. Whose fault is it? Zeus? Python? Java?
 * [Adrian's socorro PR about a new service using elasticutils](https://github.com/mozilla/socorro/pull/1432/files)
 * Blessings PR
-* Finish reviewing omniglot/
+* Finish reviewing omniglot.
 
 Done
 ====
+
+Week Summary
+------------
+
+* Released peep 0.3 so it works on Windows and peep 0.4 so Socorro can use it. (sqlalemchy-citext has a weird version number.) Helped rhelmer fit it to Socorro.
+* Did some Captain Shove design and reviews.
+* Got Schalk started on DXR UI work.
+* Triaged pyelasticsearch PRs. Merged a couple of small ones. Chased a pyelasticsearch bug Adrian ran into where he couldn't search all indices simultaneously.
+* With Adrian, designed a new Socorro ES schema for raw+processed dumps.
+* Figured out Shiva's shape and started coding up both its deployment framework and its command-line tool.
+* Continued review of omniglot DXR patch, which will give us blame, log, and other VCS support.
+
 
 2013-08-29
 ----------
