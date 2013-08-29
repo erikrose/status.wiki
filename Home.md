@@ -1,5 +1,6 @@
 To do
 =====
+I work on this roughly from the bottom up.
 
 * Can we make the filter pop-up turn to "advanced" and dim itself when the user does something so crazy we can't a make a useful characterization of it? Is there even such a thing?
     function:foo regexp:bar
