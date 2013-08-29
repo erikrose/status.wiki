@@ -4,20 +4,15 @@ To do
 * Can we make the filter pop-up turn to "advanced" and dim itself when the user does something so crazy we can't a make a useful characterization of it? Is there even such a thing?
     function:foo regexp:bar
 * Should we change from minterms to maxterms to be like Google?
-* [Revise DXR's plugin API to require less boilerplate and fewer singletons](https://bugzilla.mozilla.org/show_bug.cgi?id=883363).
-* Consider esprima as a JS parser.
 * Lead How to Avoid Burnout BoF at Summit. potch: "Don't let someone else win the Martyrdom Olympics". Laura is interested. Also, [First International Symposium On Bikeshedding About Shit No One Is Ever Going To Fix](https://etherpad.mozilla.org/first-international-symposium). :-)
-* _all index: https://github.com/rhec/pyelasticsearch/issues/127
-* Distribution.from_location, .version, .project_name. content_type = pip.mimetypes.guess_type(path)[0]
-  Or maybe I can avoid untarring each archive again and just reparse the version and package name out of reqs.txt. Every downloaded filename has to be package_name + version + some archive extension.
-  I can get the package name unambiguously, but I can't get the version. I might have to pip download one package at a time
-  Then comment on https://bugzilla.mozilla.org/show_bug.cgi?id=894493.
 * Write a failing test against some kind of playground environment to expose Thrift failures. Once that's failing, we can do experiments to figure out what's wrong. We can probably get Thrift installed on Mango, another HBase cluster. Whose fault is it? Zeus? Python? Java? [Q4]
+* [Revise DXR's plugin API to require less boilerplate and fewer singletons](https://bugzilla.mozilla.org/show_bug.cgi?id=883363).
 * Blessings PR
 * DXR case-insensitive searching
-* Scope requirements for for JS caller/callee analysis.
-* Finish reviewing omniglot.
+* Scope requirements for DXR JS caller/callee analysis. Consider esprima as a JS parser.
+* Finish reviewing omniglot so we can have blame, log, etc. in DXR.
 * Lars has finished all the RabbitMQ stuff except [the status page](https://bugzilla.mozilla.org/show_bug.cgi?id=910794). Make sure I understand all the rest enough to troubleshoot.
+* _all index: https://github.com/rhec/pyelasticsearch/issues/127
 * [Adrian's socorro PR about a new service using elasticutils](https://github.com/mozilla/socorro/pull/1432/files). And the associated pyelasticsearch fix so we can query multiple indices at once.
 
 Done
