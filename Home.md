@@ -12,8 +12,8 @@ To do
 * Scope requirements for DXR JS caller/callee analysis. Consider esprima as a JS parser.
 * Finish reviewing omniglot so we can have blame, log, etc. in DXR.
 * Lars has finished all the RabbitMQ stuff except [the status page](https://bugzilla.mozilla.org/show_bug.cgi?id=910794). Make sure I understand all the rest enough to troubleshoot.
-* _all index: https://github.com/rhec/pyelasticsearch/issues/127
-* [Adrian's socorro PR about a new service using elasticutils](https://github.com/mozilla/socorro/pull/1432/files). And the associated pyelasticsearch fix so we can query multiple indices at once.
+* _all index so we can query multiple indices at once: https://github.com/rhec/pyelasticsearch/issues/127
+* [Adrian's socorro PR about a new service using elasticutils](https://github.com/mozilla/socorro/pull/1432/files).
 
 Done
 ====
