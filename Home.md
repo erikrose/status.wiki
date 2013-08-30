@@ -20,6 +20,12 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+2013-08-30
+----------
+
+* Expensed things
+* Had a good conversation with solarce and freddyb about peep. Filed [a ticket](https://github.com/erikrose/peep/issues/15) about getting it approved as conforming to Mozilla deployment policy.
+
 Week Summary
 ------------
 
@@ -30,7 +36,6 @@ Week Summary
 * With Adrian, designed a new Socorro ES schema for raw+processed dumps.
 * Figured out Shiva's shape and started coding up both its deployment framework and its command-line tool.
 * Continued review of omniglot DXR patch, which will give us blame, log, and other VCS support.
-
 
 2013-08-29
 ----------
