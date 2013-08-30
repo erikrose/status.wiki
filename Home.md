@@ -10,6 +10,7 @@ I work on this roughly from the bottom up.
 * [Revise DXR's plugin API to require less boilerplate and fewer singletons](https://bugzilla.mozilla.org/show_bug.cgi?id=883363).
 * [DXR title and URL updating](https://github.com/mozilla/dxr/pull/147)
 * Blessings PR
+* Reply to comments on [pip bug about peep-like functionality](https://github.com/pypa/pip/issues/1175).
 * [DXR case-insensitive searching](https://bugzilla.mozilla.org/show_bug.cgi?id=813524)
 * Scope requirements for DXR JS caller/callee analysis. Consider esprima as a JS parser.
 * Finish reviewing omniglot so we can have blame, log, etc. in DXR.
