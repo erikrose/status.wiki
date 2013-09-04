@@ -23,6 +23,7 @@ Done
 2013-09-04
 ----------
 
+* [Suggested a better way](https://bugzilla.mozilla.org/show_bug.cgi?id=882988#c11) to run benchmarks on the new DXR IO subsystems.
 * Found the Jenkins Timestamper plugin. We've [asked](https://bugzilla.mozilla.org/show_bug.cgi?id=912572) for it to be installed. This will let us home in on the causes of future slow builds.
 
 2013-08-30
