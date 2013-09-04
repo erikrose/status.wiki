@@ -23,6 +23,7 @@ Done
 2013-08-30
 ----------
 
+* Rethought pyelasticsearch's handling of "_all".
 * Expensed things
 * Had a good conversation with solarce and freddyb about peep. Filed [a ticket](https://github.com/erikrose/peep/issues/15) about getting it approved as conforming to Mozilla deployment policy.
 * Released [blessings 1.5.1](https://pypi.python.org/pypi/blessings/).
