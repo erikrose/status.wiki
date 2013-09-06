@@ -23,6 +23,7 @@ Done
 ----------
 
 * [Planned for the future of merging peep into pip](https://github.com/pypa/pip/issues/1175#issuecomment-23952305).
+* [Tried to get](https://github.com/rhec/pyelasticsearch/pull/123#issuecomment-23944001) ES.com to open up a bit about their new Python lib.
 * Finished review of [Adrian's socorro PR](https://github.com/mozilla/socorro/pull/1432/files).
 
 2013-09-05
