@@ -13,12 +13,17 @@ I work on this roughly from the bottom up.
 * [DXR case-insensitive searching](https://bugzilla.mozilla.org/show_bug.cgi?id=813524)
 * Scope requirements for DXR JS caller/callee analysis. Consider esprima as a JS parser.
 * Finish reviewing omniglot so we can have blame, log, etc. in DXR.
-* Lars has finished all the RabbitMQ stuff except [the status page](https://bugzilla.mozilla.org/show_bug.cgi?id=910794). Make sure I understand all the rest enough to troubleshoot.
+* Come up with Q4 goals. See Log.
 * _all index so we can query multiple indices at once: https://github.com/rhec/pyelasticsearch/issues/127. I've messed with concat. NEXT, make sure all callers of concat can accept '_all'.
-* [Adrian's socorro PR about a new service using elasticutils](https://github.com/mozilla/socorro/pull/1432/files).
 
 Done
 ====
+
+2013-09-05
+----------
+
+* Helped Schalk get a mroe realistic DXR dev environment set up.
+* Reviewed [Adrian's socorro PR about a new service using elasticutils](https://github.com/mozilla/socorro/pull/1432/files).
 
 2013-09-04
 ----------
@@ -35,7 +40,7 @@ Done
 * Had a good conversation with solarce and freddyb about peep. Filed [a ticket](https://github.com/erikrose/peep/issues/15) about getting it approved as conforming to Mozilla deployment policy.
 * Released [blessings 1.5.1](https://pypi.python.org/pypi/blessings/).
 
-Week Summary
+Weekly Summary
 ------------
 
 * Released peep 0.3 so it works on Windows and peep 0.4 so Socorro can use it. (sqlalemchy-citext has a weird version number.) Helped rhelmer fit it to Socorro.
@@ -121,7 +126,7 @@ Week Summary
 * Captain Shove meeting
 * Figured out [Shiva's shape](https://github.com/erikrose/shiva/issues/1#issuecomment-22725248).
 
-Week Summary
+Weekly Summary
 ------------
 
 * [DXR no longer has a day of downtime when its index fails to build](https://bugzilla.mozilla.org/show_bug.cgi?id=886463).
