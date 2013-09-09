@@ -21,6 +21,11 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+2013-09-09
+----------
+
+* Add provision for multiple known-good hashes per requirement to peep, and release peep 0.5. This will solve Socorro's spuriously failing builds, triggered by nose, mock, and a recent PyPI DB migration.
+
 2013-09-06
 ----------
 
