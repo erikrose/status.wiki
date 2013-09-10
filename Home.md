@@ -15,8 +15,10 @@ I work on this roughly from the bottom up.
 * Finish reviewing omniglot so we can have blame, log, etc. in DXR.
 * Come up with Q4 goals. See Log.
 * _all index so we can query multiple indices at once: https://github.com/rhec/pyelasticsearch/issues/127. I've messed with concat. NEXT, make sure all callers of concat can accept '_all'.
+* Submit PyCon talks.
 * Decide before Wednesday if I'm saying something at the Summit: https://wiki.mozilla.org/WeeklyUpdates/2013-09-09#Speakers
 * Update DXR deploy script (shiva?) to support a staging branch so we can get Schalk's UI changes up for feedback.
+* Update Socorro to peep 0.5.
 
 Done
 ====
