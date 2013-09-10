@@ -23,6 +23,10 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+2013-09-10
+----------
+* [Upgrade Socorro to peep 0.5](https://github.com/mozilla/socorro/commit/5980190f3dfd2760dc85c32d740640f9c5d03dd7), and add an additional hash for the mock package, which fixes our intermittent build error.
+
 2013-09-09
 ----------
 
