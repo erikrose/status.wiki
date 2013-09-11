@@ -27,6 +27,7 @@ Done
 * Finish `peep hash`.
 * [Tighten peep dependencies](https://github.com/erikrose/peep/issues/18) to avoid a crasher with pips < 1.2.
 * Submit Summit sessions on DXR and peep.
+* Build out a local Socorro env toward chasing [bug 915209](https://bugzilla.mozilla.org/show_bug.cgi?id=915209).
 
 2013-09-10
 ----------
