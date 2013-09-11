@@ -5,7 +5,6 @@ I work on this roughly from the bottom up.
 * Can we make the filter pop-up turn to "advanced" and dim itself when the user does something so crazy we can't a make a useful characterization of it? Is there even such a thing?
     function:foo regexp:bar
 * Should we change from minterms to maxterms to be like Google?
-* Lead How to Avoid Burnout BoF at Summit. potch: "Don't let someone else win the Martyrdom Olympics". Laura is interested. Also, [First International Symposium On Bikeshedding About Shit No One Is Ever Going To Fix](https://etherpad.mozilla.org/first-international-symposium). :-)
 * Write a failing test against some kind of playground environment to expose Thrift failures. Once that's failing, we can do experiments to figure out what's wrong. We can probably get Thrift installed on Mango, another HBase cluster. Whose fault is it? Zeus? Python? Java? [Q4]
 * [Revise DXR's plugin API to require less boilerplate and fewer singletons](https://bugzilla.mozilla.org/show_bug.cgi?id=883363).
 * [DXR title and URL updating](https://github.com/mozilla/dxr/pull/147)
@@ -16,8 +15,9 @@ I work on this roughly from the bottom up.
 * Come up with Q4 goals. See Log.
 * _all index so we can query multiple indices at once: https://github.com/rhec/pyelasticsearch/issues/127. I've messed with concat. NEXT, make sure all callers of concat can accept '_all'.
 * Submit PyCon talks.
-* Decide before Wednesday if I'm saying something at the Summit: https://wiki.mozilla.org/WeeklyUpdates/2013-09-09#Speakers
 * Update DXR deploy script (shiva?) to support a staging branch so we can get Schalk's UI changes up for feedback.
+* Lead How to Avoid Burnout BoF at Summit. potch: "Don't let someone else win the Martyrdom Olympics". Laura is interested. Also, [First International Symposium On Bikeshedding About Shit No One Is Ever Going To Fix](https://etherpad.mozilla.org/first-international-symposium). :-)
+* Decide before Wednesday if I'm saying something at the Summit: https://wiki.mozilla.org/WeeklyUpdates/2013-09-09#Speakers. Yes. Submit sessions on DXR and possibly on peep/shiva.
 
 Done
 ====
