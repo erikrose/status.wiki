@@ -28,7 +28,7 @@ Done
 
 * Finish `peep hash`.
 * [Tighten peep dependencies](https://github.com/erikrose/peep/issues/18) to avoid a crasher with pips < 1.2.
-
+* Submit Summit sessions on DXR and peep.
 
 2013-09-10
 ----------
