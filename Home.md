@@ -18,14 +18,20 @@ I work on this roughly from the bottom up.
 * Submit PyCon talks.
 * Decide before Wednesday if I'm saying something at the Summit: https://wiki.mozilla.org/WeeklyUpdates/2013-09-09#Speakers
 * Update DXR deploy script (shiva?) to support a staging branch so we can get Schalk's UI changes up for feedback.
-* Update Socorro to peep 0.5.
 
 Done
 ====
 
+2013-09-11
+----------
+
+* Finish `peep hash`.
+
+
 2013-09-10
 ----------
 * [Upgrade Socorro to peep 0.5](https://github.com/mozilla/socorro/commit/5980190f3dfd2760dc85c32d740640f9c5d03dd7), and add an additional hash for the mock package, which fixes our intermittent build error.
+* Work on `peep hash` subcommand so people other than me can manually vet packages. Kept running into this while fixing Socorro.
 
 2013-09-09
 ----------
