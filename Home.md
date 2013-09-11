@@ -26,6 +26,7 @@ Done
 ----------
 
 * Finish `peep hash`.
+* [Tighted peep dependencies](https://github.com/erikrose/peep/issues/18) to avoid a crasher with pips < 1.2.
 
 
 2013-09-10
