@@ -15,6 +15,7 @@ I work on this roughly from the bottom up.
 * Come up with Q4 goals. See Log.
 * _all index so we can query multiple indices at once: https://github.com/rhec/pyelasticsearch/issues/127. I've messed with concat. NEXT, make sure all callers of concat can accept '_all'.
 * Submit PyCon talks.
+* https://bugzilla.mozilla.org/show_bug.cgi?id=915209
 * Update DXR deploy script (shiva?) to support a staging branch so we can get Schalk's UI changes up for feedback.
 * Lead How to Avoid Burnout BoF at Summit. potch: "Don't let someone else win the Martyrdom Olympics". Laura is interested. Also, [First International Symposium On Bikeshedding About Shit No One Is Ever Going To Fix](https://etherpad.mozilla.org/first-international-symposium). :-)
 * Decide before Wednesday if I'm saying something at the Summit: https://wiki.mozilla.org/WeeklyUpdates/2013-09-09#Speakers. Yes. Submit sessions on DXR and possibly on peep/shiva.
