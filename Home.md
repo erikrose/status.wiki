@@ -20,6 +20,30 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+Weekly Summary
+--------------
+
+### DXR
+* IT has webehads just about up. We've been benching local IO vs. NFS for indices. About to make a decision and then work on deployment.
+* Reviews: omniglot, Schalk's big UI update
+* Help Schalk get realistically sized dev environment set up.
+
+### Peep
+* Talk to solarce and freddyb about peep. Filed [a ticket](https://github.com/erikrose/peep/issues/15) about getting it approved as conforming to Mozilla deployment policy.
+* [Plan for the future of merging peep into pip](https://github.com/pypa/pip/issues/1175#issuecomment-23952305).
+* Add provision for multiple known-good hashes per requirement to peep, and release peep 0.5. Upgrade Socorro to solve spuriously failing builds, triggered by mock and a recent PyPI DB migration.
+* Add a ``peep hash`` command to make manual verification feasible.
+
+### Socorro
+* Review [Adrian's socorro PR about a new service using elasticutils](https://github.com/mozilla/socorro/pull/1432/files).
+* Set up a local crash-stats env.
+* Chase down [the no-results bug](https://bugzilla.mozilla.org/show_bug.cgi?id=915209).
+
+### Other
+* Submit Summit sessions on DXR and peep.
+* Suggest [how to get psutil and other compiled packages onto Windows boxes for moz-central](https://bugzilla.mozilla.org/show_bug.cgi?id=899599#c7).
+* Release [blessings 1.5.1](https://pypi.python.org/pypi/blessings/).
+
 2013-09-12
 ----------
 
@@ -42,7 +66,7 @@ Done
 2013-09-09
 ----------
 
-* Add provision for multiple known-good hashes per requirement to peep, and release peep 0.5. This will solve Socorro's spuriously failing builds, triggered by nose, mock, and a recent PyPI DB migration.
+* Add provision for multiple known-good hashes per requirement to peep, and release peep 0.5. This will solve Socorro's spuriously failing builds, triggered by mock and a recent PyPI DB migration.
 
 2013-09-06
 ----------
@@ -54,7 +78,7 @@ Done
 2013-09-05
 ----------
 
-* Helped Schalk get a mroe realistic DXR dev environment set up.
+* Helped Schalk get a more realistic DXR dev environment set up.
 * Reviewed [Adrian's socorro PR about a new service using elasticutils](https://github.com/mozilla/socorro/pull/1432/files).
 
 2013-09-04
@@ -73,7 +97,7 @@ Done
 * Released [blessings 1.5.1](https://pypi.python.org/pypi/blessings/).
 
 Weekly Summary
-------------
+--------------
 
 * Released peep 0.3 so it works on Windows and peep 0.4 so Socorro can use it. (sqlalemchy-citext has a weird version number.) Helped rhelmer fit it to Socorro.
 * Did some Captain Shove design and reviews.
@@ -159,7 +183,7 @@ Weekly Summary
 * Figured out [Shiva's shape](https://github.com/erikrose/shiva/issues/1#issuecomment-22725248).
 
 Weekly Summary
-------------
+--------------
 
 * [DXR no longer has a day of downtime when its index fails to build](https://bugzilla.mozilla.org/show_bug.cgi?id=886463).
 * Started Shiva The Deployer to factor our common deployment script functionality and make deployment more robust.
