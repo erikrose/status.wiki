@@ -20,6 +20,12 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+2013-09-12
+----------
+
+* Figure out Q4 goals.
+* Figure out what to do about https://bugzilla.mozilla.org/show_bug.cgi?id=915209.
+
 2013-09-11
 ----------
 
