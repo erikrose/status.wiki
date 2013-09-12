@@ -15,7 +15,6 @@ I work on this roughly from the bottom up.
 * Submit PyCon talks.
 * https://bugzilla.mozilla.org/show_bug.cgi?id=915209
 * Update DXR deploy script (shiva?) to support a staging branch so we can get Schalk's UI changes up for feedback.
-* Come up with Q4 goals. See Log.
 
 Done
 ====
@@ -24,7 +23,7 @@ Weekly Summary
 --------------
 
 ### DXR
-* IT has webehads just about up. We've been benching local IO vs. NFS for indices. About to make a decision and then work on deployment.
+* IT has webheads just about up. We've been benching local IO vs. NFS for indices. About to make a decision and then work on deployment.
 * Reviews: omniglot, Schalk's big UI update
 * Help Schalk get realistically sized dev environment set up.
 
