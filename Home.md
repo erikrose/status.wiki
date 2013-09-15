@@ -19,6 +19,10 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+2013-09-14
+----------
+* Put in PyCon talk proposals.
+
 2013-09-13
 ----------
 * Release [peep](https://pypi.python.org/pypi/peep/) 0.6, which makes package vetting a little easier.
