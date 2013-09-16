@@ -21,6 +21,10 @@ Done
 
 2013-09-15
 ----------
+* Set fubar loose on deploying the DXR WSGI app to the new webheads. NFS throughput looks good.
+
+2013-09-15
+----------
 * Put in 3 more PyCon talk proposals.
 
 2013-09-14
