@@ -19,9 +19,13 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+2013-09-15
+----------
+* Put in 3 more PyCon talk proposals.
+
 2013-09-14
 ----------
-* Put in PyCon talk proposals.
+* Put in a PyCon talk proposal.
 
 2013-09-13
 ----------
