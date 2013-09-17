@@ -19,6 +19,10 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+2013-09-17
+----------
+* Finished reviewing Schalk's initial UI PR for DXR.
+
 2013-09-16
 ----------
 * Set fubar loose on deploying the DXR WSGI app to the new webheads. NFS throughput looks good.
