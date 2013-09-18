@@ -21,6 +21,7 @@ Done
 
 2013-09-18
 ----------
+* Determined [which browsers we will support](https://bugzilla.mozilla.org/show_bug.cgi?id=917908) in the DXR UI refresh, with Schalk.
 * DXR reviews: omniglot
 * Back-and-forth with fubar, getting DXR new stage and prod nodes up and public
 
