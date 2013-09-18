@@ -18,6 +18,11 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+2013-09-18
+----------
+* DXR reviews: omniglot
+* Back-and-forth with fubar, getting DXR new stage and prod nodes up and public
+
 2013-09-17
 ----------
 * Finished reviewing Schalk's initial UI PR for DXR.
