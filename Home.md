@@ -10,9 +10,9 @@ I work on this roughly from the bottom up.
 * [DXR title and URL updating](https://github.com/mozilla/dxr/pull/147)
 * [DXR case-insensitive searching](https://bugzilla.mozilla.org/show_bug.cgi?id=813524)
 * Scope requirements for DXR JS caller/callee analysis. Consider esprima as a JS parser.
-* Finish reviewing omniglot so we can have blame, log, etc. in DXR.
 * _all index so we can query multiple indices at once: https://github.com/rhec/pyelasticsearch/issues/127. I've messed with concat. NEXT, make sure all callers of concat can accept '_all'.
 * https://bugzilla.mozilla.org/show_bug.cgi?id=915209
+* Finish reviewing omniglot so we can have blame, log, etc. in DXR.
 * Update DXR deploy script (shiva?) to support a staging branch so we can get Schalk's UI changes up for feedback.
 
 Done
