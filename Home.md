@@ -23,6 +23,7 @@ Done
 ----------
 * Finished omniglot review.
 * Rendered [some feedback](https://bugzilla.mozilla.org/show_bug.cgi?id=794506#c20) on integrating mach with virtualenv.
+* Reviewed and merged [linkification of some template stuff](https://github.com/mozilla/dxr/pull/157).
 
 2013-09-18
 ----------
