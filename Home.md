@@ -23,7 +23,7 @@ Done
 ----------
 * Finished omniglot review.
 * Rendered [some feedback](https://bugzilla.mozilla.org/show_bug.cgi?id=794506#c20) on integrating mach with virtualenv.
-* Reviewed and merged [linkification of some template stuff](https://github.com/mozilla/dxr/pull/157).
+* Reviewed and merged [linkification of some template stuff](https://github.com/mozilla/dxr/pull/157): references to class templates, template params, and base classes of class templates when the base class is also a template and dependent on the type params of the derived class template.
 
 2013-09-18
 ----------
