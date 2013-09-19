@@ -22,6 +22,7 @@ Done
 2013-09-19
 ----------
 * Finished omniglot review.
+* Rendered [some feedback](https://bugzilla.mozilla.org/show_bug.cgi?id=794506#c20) on integrating mach with virtualenv.
 
 2013-09-18
 ----------
