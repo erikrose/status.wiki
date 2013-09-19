@@ -14,11 +14,14 @@ I work on this roughly from the bottom up.
 * https://bugzilla.mozilla.org/show_bug.cgi?id=915209
 * Blog DXR updates weekly or quarterly or something, and syndicate them to Planet (requested by Taras).
 * Review all DXR PRs.
-* Finish reviewing omniglot so we can have blame, log, etc. in DXR.
 * Update DXR deploy script (shiva?) to support a staging branch so we can get Schalk's UI changes up for feedback.
 
 Done
 ====
+
+2013-09-19
+----------
+* Finished omniglot review.
 
 2013-09-18
 ----------
