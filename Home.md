@@ -29,7 +29,7 @@ Weekly Highlights
 * DXR now [linkifies much more template stuff](https://github.com/mozilla/dxr/pull/157): references to class templates, template params, and base classes of class templates when the base class is also a template and dependent on the type params of the derived class template.
 * Merge jcranmer's new [omniglot plugin](https://github.com/mozilla/dxr/pull/150), which adds blame and log links to DXR. We don't yet have it turned on in production.
 
-## Other
+### Other
 * Release [peep](https://pypi.python.org/pypi/peep/) 0.6, which makes package vetting a little easier. And 0.7, which adds several practical tweaks for projects which bootstrap their trust chains by checking a tarball of peep into their source trees, like Socorro.
 * Submit 2 PyCon talk proposals and 2 lightning talks.
 
