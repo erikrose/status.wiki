@@ -22,6 +22,7 @@ Done
 2013-09-20
 ----------
 * Gave more [releng feedback](https://bugzilla.mozilla.org/show_bug.cgi?id=794506). Turns out we're both building [shiva](https://github.com/erikrose/shiva/)-like bootstrapping systems simultaneously.
+* Merged jcranmer's new [omniglot plugin](https://github.com/mozilla/dxr/pull/150), which adds blame and log links to DXR.
 
 2013-09-19
 ----------
