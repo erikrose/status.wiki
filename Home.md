@@ -19,6 +19,21 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+Weekly Highlights
+-----------------
+
+### DXR
+* [DXR's stage site](http://dxr.allizom.org/) is now running on new hardware, using indexes built on our dedicated build box, not on the releng build farm. This will enable us to add many more trees in the future.
+* Schalk's initial UI PR is in revision.
+* Determine, with Schalk, [which browsers we will support](https://bugzilla.mozilla.org/show_bug.cgi?id=917908) in the DXR UI refresh: latest of each major browser.
+* DXR now [linkifies much more template stuff](https://github.com/mozilla/dxr/pull/157): references to class templates, template params, and base classes of class templates when the base class is also a template and dependent on the type params of the derived class template.
+* Merge jcranmer's new [omniglot plugin](https://github.com/mozilla/dxr/pull/150), which adds blame and log links to DXR. We don't yet have it turned on in production.
+
+## Other
+* Release [peep](https://pypi.python.org/pypi/peep/) 0.6, which makes package vetting a little easier. And 0.7, which adds several practical tweaks for projects which bootstrap their trust chains by checking a tarball of peep into their source trees, like Socorro.
+* Submit 2 PyCon talk proposals and 2 lightning talks.
+
+
 2013-09-20
 ----------
 * Gave more [releng feedback](https://bugzilla.mozilla.org/show_bug.cgi?id=794506). Turns out we're both building [shiva](https://github.com/erikrose/shiva/)-like bootstrapping systems simultaneously.
@@ -58,8 +73,8 @@ Done
 * Release [peep](https://pypi.python.org/pypi/peep/) 0.6, which makes package vetting a little easier.
 * Er, and 0.7, which adds several practical tweaks for projects which bootstrap their trust chains by checking a tarball of peep into their source trees, like Socorro.
 
-Weekly Summary
---------------
+Weekly Highlights
+-----------------
 
 ### DXR
 * IT has webheads just about up. We've been benching local IO vs. NFS for indices. About to make a decision and then work on deployment.
@@ -134,8 +149,8 @@ Weekly Summary
 * Had a good conversation with solarce and freddyb about peep. Filed [a ticket](https://github.com/erikrose/peep/issues/15) about getting it approved as conforming to Mozilla deployment policy.
 * Released [blessings 1.5.1](https://pypi.python.org/pypi/blessings/).
 
-Weekly Summary
---------------
+Weekly Highlights
+-----------------
 
 * Released peep 0.3 so it works on Windows and peep 0.4 so Socorro can use it. (sqlalemchy-citext has a weird version number.) Helped rhelmer fit it to Socorro.
 * Did some Captain Shove design and reviews.
@@ -220,8 +235,8 @@ Weekly Summary
 * Captain Shove meeting
 * Figured out [Shiva's shape](https://github.com/erikrose/shiva/issues/1#issuecomment-22725248).
 
-Weekly Summary
---------------
+Weekly Highlights
+-----------------
 
 * [DXR no longer has a day of downtime when its index fails to build](https://bugzilla.mozilla.org/show_bug.cgi?id=886463).
 * Started Shiva The Deployer to factor our common deployment script functionality and make deployment more robust.
