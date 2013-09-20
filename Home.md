@@ -19,6 +19,10 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+2013-09-20
+----------
+* Gave more [releng feedback](https://bugzilla.mozilla.org/show_bug.cgi?id=794506). Turns out we're both building [shiva](https://github.com/erikrose/shiva/)-like bootstrapping systems simultaneously.
+
 2013-09-19
 ----------
 * Finished omniglot review.
