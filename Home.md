@@ -19,6 +19,12 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+2013-09-23
+----------
+
+* DXR in prod now has hg blame/log/diff/raw links.
+* Put together Socorro notes for Crashkill meeting and sat there.
+
 Weekly Highlights
 -----------------
 
