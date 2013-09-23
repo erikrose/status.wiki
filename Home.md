@@ -24,6 +24,7 @@ Done
 
 * DXR in prod now has hg blame/log/diff/raw links.
 * Put together Socorro notes for Crashkill meeting and sat there.
+* Vetted the new production DXR boxes. Modify Headers plugin ftw.
 
 Weekly Highlights
 -----------------
