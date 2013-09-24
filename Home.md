@@ -19,6 +19,12 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+2013-09-24
+----------
+
+* Designed shiva's bootstrapping algorithm. Validated its revision()/download()/install() factoring. Determined we can get away with only one format version number: the on-disk format emitted from download().
+* Chased DXR blame link onclick bug.
+
 2013-09-23
 ----------
 
