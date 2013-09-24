@@ -23,7 +23,7 @@ Done
 ----------
 
 * Designed shiva's bootstrapping algorithm. Validated its revision()/download()/install() factoring. Determined we can get away with only one format version number: the on-disk format emitted from download().
-* Chased DXR blame link onclick bug.
+* Fixed [DXR blame link onclick bug](https://bugzilla.mozilla.org/show_bug.cgi?id=920131).
 
 2013-09-23
 ----------
