@@ -24,6 +24,7 @@ Done
 
 * Designed shiva's bootstrapping algorithm. Validated its revision()/download()/install() factoring. Determined we can get away with only one format version number: the on-disk format emitted from download().
 * Fixed [DXR blame link onclick bug](https://bugzilla.mozilla.org/show_bug.cgi?id=920131).
+* Gave peep [support for installing into non-empty virtualenvs](https://github.com/erikrose/peep/commit/f8f9220ac7a6ac4ada6e42e6b04796a0f5cf1ee0). This should make Socorro builds many minutes faster.
 
 2013-09-23
 ----------
