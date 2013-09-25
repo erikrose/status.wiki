@@ -19,6 +19,12 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+2013-09-25
+----------
+
+* Chased [peep offline installs](https://github.com/erikrose/peep/issues/14) a little.
+
+
 2013-09-24
 ----------
 
