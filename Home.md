@@ -25,7 +25,8 @@ Done
 * Chased [peep offline installs](https://github.com/erikrose/peep/issues/14) a little.
 * Released [peep 0.8](https://pypi.python.org/pypi/peep/).
 * Merged [decent JS syntax highlighting](https://bugzilla.mozilla.org/show_bug.cgi?id=758631) into DXR.
-* Reviewed https://github.com/mozilla/dxr/pull/156/.
+* Reviewed https://github.com/mozilla/dxr/pull/156/ and https://github.com/mozilla/dxr/pull/155, about syntax highlighting.
+* Merged the beginnings of the UI refit into mozilla/ui.
 
 2013-09-24
 ----------
