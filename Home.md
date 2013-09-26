@@ -19,6 +19,22 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+Weekly Highlights
+-----------------
+### DXR
+* DXR in prod now has hg blame/log/diff/raw links.
+* New DXR prod boxes are in production! Continuous deployment is still continuously deploying.
+* Fixed [DXR blame link onclick bug](https://bugzilla.mozilla.org/show_bug.cgi?id=920131).
+* Merged the beginnings of the UI refit into mozilla/ui. fubar and I will get it deployed to stage on Monday so users can start complaining early. ;-)
+* Merged [standardization of extent handling](https://github.com/mozilla/dxr/pull/160).
+* Merged [decent JS syntax highlighting](https://bugzilla.mozilla.org/show_bug.cgi?id=758631) into DXR.
+* Reviewed [several](https://github.com/mozilla/dxr/pull/156/) [other](https://github.com/mozilla/dxr/pull/155) syntax highlighting PRs. Support for JS build-time macros and Rust syntax is to come.
+
+### Deployment Tools
+* Gave peep support for installing into non-empty virtualenvs and released [peep 0.8](https://pypi.python.org/pypi/peep/). Socorro builds go 3 minutes faster.
+* Designed shiva's bootstrapping algorithm. Validated its revision()/download()/install() factoring. Determined we can get away with only one format version number: the on-disk format emitted from download(). Implemented much of it.
+* Noticed Socorro's web app isn't testing against the libs it's shipping with. Filed [a bug to use peep](https://bugzilla.mozilla.org/show_bug.cgi?id=921064).
+
 2013-09-26
 ----------
 * Reviewed MXR [patch about URL and HTML escaping](https://bugzilla.mozilla.org/show_bug.cgi?id=904464).
