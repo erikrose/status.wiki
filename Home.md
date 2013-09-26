@@ -21,8 +21,9 @@ Done
 
 2013-09-26
 ----------
-* Reviewed MXR patch.
+* Reviewed MXR [patch about URL and HTML escaping](https://bugzilla.mozilla.org/show_bug.cgi?id=904464).
 * Noticed Socorro's web app isn't testing against the libs it's shipping with. Filed [a bug to use peep](https://bugzilla.mozilla.org/show_bug.cgi?id=921064).
+* Merged [standardization of extent handling](https://github.com/mozilla/dxr/pull/160).
 
 2013-09-25
 ----------
