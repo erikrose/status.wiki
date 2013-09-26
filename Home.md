@@ -40,7 +40,8 @@ Weekly Highlights
 * Reviewed MXR [patch about URL and HTML escaping](https://bugzilla.mozilla.org/show_bug.cgi?id=904464).
 * Noticed Socorro's web app isn't testing against the libs it's shipping with. Filed [a bug to use peep](https://bugzilla.mozilla.org/show_bug.cgi?id=921064).
 * Merged [standardization of extent handling](https://github.com/mozilla/dxr/pull/160).
-* Reviewed [a quick fix](https://github.com/mozilla/dxr/pull/161) for negated-word searches and started a discussion about file-based vs. line-based searching.
+* Reviewed [a quick fix](https://github.com/mozilla/dxr/pull/161) for negated-word searches and started a discussion about file-based vs. line-based searching. Decided to go ahead with line-based whenever we revise the back end datastore.
+* Outlined steps toward basic JS analysis.
 
 2013-09-25
 ----------
