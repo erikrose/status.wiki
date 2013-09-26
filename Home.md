@@ -21,7 +21,8 @@ Done
 
 2013-09-26
 ----------
-
+* Reviewed MXR patch.
+* Noticed Socorro's web app isn't testing against the libs it's shipping with. Filed [a bug to use peep](https://bugzilla.mozilla.org/show_bug.cgi?id=921064).
 
 2013-09-25
 ----------
