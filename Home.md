@@ -19,6 +19,13 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+2013-09-26
+----------
+
+2013-09-26
+----------
+
+
 2013-09-25
 ----------
 
@@ -27,6 +34,7 @@ Done
 * Merged [decent JS syntax highlighting](https://bugzilla.mozilla.org/show_bug.cgi?id=758631) into DXR.
 * Reviewed https://github.com/mozilla/dxr/pull/156/ and https://github.com/mozilla/dxr/pull/155, about syntax highlighting.
 * Merged the beginnings of the UI refit into mozilla/ui.
+* Implemented much of Shiva's bootstrapping, now factored to be understandable.
 
 2013-09-24
 ----------
