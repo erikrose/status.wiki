@@ -15,9 +15,15 @@ I work on this roughly from the bottom up.
 * Blog DXR updates weekly or quarterly or something, and syndicate them to Planet (requested by Taras).
 * Review all DXR PRs.
 * Update DXR deploy script (shiva?) to support a staging branch so we can get Schalk's UI changes up for feedback.
+* Solicit DXR Q4 focuses from users on Planet, and cross-post to dev-static-analysis. Ping taras when it's up so he can further publicize.
 
 Done
 ====
+
+2013-09-27
+----------
+
+* Reviewed [Brandon's patch to make the priority queue work with Rabbit](https://github.com/mozilla/socorro/pull/1550/).
 
 Weekly Highlights
 -----------------
