@@ -12,9 +12,10 @@ I work on this roughly from the bottom up.
 * Scope requirements for DXR JS caller/callee analysis. Consider esprima as a JS parser.
 * _all index so we can query multiple indices at once: https://github.com/rhec/pyelasticsearch/issues/127. I've messed with concat. NEXT, make sure all callers of concat can accept '_all'.
 * https://bugzilla.mozilla.org/show_bug.cgi?id=915209
-* Blog DXR updates weekly or quarterly or something, and syndicate them to Planet (requested by Taras).
 * Review all DXR PRs.
+* [Prepare](https://wiki.mozilla.org/Summit2013/Fair/SurvivalGuide) Summit Fair sessions on DXR and/or peep.
 * Update DXR deploy script (shiva?) to support a staging branch so we can get Schalk's UI changes up for feedback.
+* Blog DXR updates weekly or quarterly or something, and syndicate them to Planet (requested by Taras).
 * Solicit DXR Q4 focuses from users on Planet, and cross-post to dev-static-analysis and http://www.reddit.com/r/MozillaTech/ (if Planet doesn't go there automatically). Ping taras when it's up so he can further publicize.
 
 Done
@@ -24,6 +25,7 @@ Done
 ----------
 
 * Reviewed [Brandon's patch to make the priority queue work with Rabbit](https://github.com/mozilla/socorro/pull/1550/).
+* Merge hiding the context menu after a user chooses something in DXR.
 
 Weekly Highlights
 -----------------
