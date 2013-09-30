@@ -20,6 +20,10 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+2013-09-30
+----------
+* Reviewed [Brandon's patch to make the priority queue work with Rabbit](https://github.com/mozilla/socorro/pull/1550/) some more.
+
 2013-09-27
 ----------
 
