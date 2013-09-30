@@ -375,3 +375,13 @@ Weekly Highlights
 * Make GH status repo.
 * Sent out invite to WebDev Extravaganza. Put pyelasticsearch 0.6 release, django-nose co-maintainer solicitation, and discussion of the future of crypto-verified repeatable Python deployments on the agenda.
 * First round of simplified DXR UI refresh wireframes
+
+DXR stuff between 2013-06-13 and 2013-08-05
+-------------------------------------------
+
+* Reviewed search-by-extension-correctly DXR patch.
+* Got prod and stage updating moz-central nightly from the build farm!
+* Merged clang 3.3 support.
+* Merged support for searching namespaces and namespace aliases.
+* Merge my 500-DOS patch.
+* Fix up and merge patch to treat tentative C definitions as declarations, so we can find the C declarations we're expecting.
