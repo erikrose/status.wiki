@@ -20,7 +20,7 @@ Done
 
 2013-10-01
 ----------
-* Responded to Twitter and blog feedback about DXR Q4 goals.
+* Responded to Twitter and blog feedback about DXR Q4 goals. Worked feedback into [Q4 goals](https://etherpad.mozilla.org/webeng-q42013).
 * Ran Webdev Extravaganza.
 
 2013-09-30
