@@ -12,10 +12,8 @@ I work on this roughly from the bottom up.
 * _all index so we can query multiple indices at once: https://github.com/rhec/pyelasticsearch/issues/127. I've messed with concat. NEXT, make sure all callers of concat can accept '_all'.
 * https://bugzilla.mozilla.org/show_bug.cgi?id=915209
 * Review all DXR PRs.
-* [Prepare](https://wiki.mozilla.org/Summit2013/Fair/SurvivalGuide) Summit Fair sessions on DXR and/or peep.
+* [Prepare](https://wiki.mozilla.org/Summit2013/Fair/SurvivalGuide) Summit Fair session on DXR.
 * Update DXR deploy script (shiva?) to support a staging branch so we can get Schalk's UI changes up for feedback.
-* Blog DXR updates weekly or quarterly or something, and syndicate them to Planet (requested by Taras).
-* Solicit DXR Q4 focuses from users on Planet, and cross-post to dev-static-analysis and http://www.reddit.com/r/MozillaTech/ (if Planet doesn't go there automatically). Ping taras when it's up so he can further publicize.
 
 Done
 ====
@@ -23,6 +21,7 @@ Done
 2013-09-30
 ----------
 * Reviewed [Brandon's patch to make the priority queue work with Rabbit](https://github.com/mozilla/socorro/pull/1550/) some more.
+* [Blogged](https://blog.mozilla.org/webdev/2013/09/30/dxr-gets-faster-hardware-vcs-integration-and-snazzier-indexing/) about this quarter's DXR accomplishments. Solicited DXR Q4 focuses from users on Planet Projects, and [cross-posted to dev-static-analysis](https://groups.google.com/forum/#!topic/mozilla.dev.static-analysis/7ChSC6OYgDw) and [the MozillaTech Reddit](http://www.reddit.com/r/MozillaTech/). Pinged Taras so he could further publicize.
 
 2013-09-27
 ----------
