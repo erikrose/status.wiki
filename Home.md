@@ -22,7 +22,7 @@ Done
 2013-10-02
 ----------
 * Make DXR deployment script take a `branch` param so we can deploy the ui branch on stage. Make Jenkins build the ui branch.
-* Posted to dev-platform for more DXR Q4 priority feedback.
+* Posted to dev-platform for more DXR Q4 priority feedback. Finally started getting some feedback! Replied to a bunch of it and start accumulating it in the Q4 goals etherpad.
 
 2013-10-01
 ----------
