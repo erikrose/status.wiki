@@ -22,6 +22,7 @@ Done
 ----------
 * Responded to Twitter and blog feedback about DXR Q4 goals. Worked feedback into [Q4 goals](https://etherpad.mozilla.org/webeng-q42013).
 * Ran Webdev Extravaganza.
+* Reviewed a DXR patch to handle file encodings other than UTF-8.
 
 2013-09-30
 ----------
