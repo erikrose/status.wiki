@@ -18,6 +18,10 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+2013-10-02
+----------
+* Posted to dev-platform for more DXR Q4 priority feedback.
+
 2013-10-01
 ----------
 * Responded to Twitter and blog feedback about DXR Q4 goals. Worked feedback into [Q4 goals](https://etherpad.mozilla.org/webeng-q42013).
