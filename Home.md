@@ -12,6 +12,7 @@ I work on this roughly from the bottom up.
 * _all index so we can query multiple indices at once: https://github.com/rhec/pyelasticsearch/issues/127. I've messed with concat. NEXT, make sure all callers of concat can accept '_all'.
 * https://bugzilla.mozilla.org/show_bug.cgi?id=915209
 * Review all DXR PRs.
+* Give it a few days, then post back to static-analysis and dev-platform with what Q4 goals we picked.
 * [Prepare](https://wiki.mozilla.org/Summit2013/Fair/SurvivalGuide) Summit Fair session on DXR.
 * Update DXR deploy script (shiva?) to support a staging branch so we can get Schalk's UI changes up for feedback.
 
@@ -20,6 +21,7 @@ Done
 
 2013-10-02
 ----------
+* Make DXR deployment script take a `branch` param so we can deploy the ui branch on stage.
 * Posted to dev-platform for more DXR Q4 priority feedback.
 
 2013-10-01
