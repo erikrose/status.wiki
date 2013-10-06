@@ -13,12 +13,16 @@ I work on this roughly from the bottom up.
 * https://bugzilla.mozilla.org/show_bug.cgi?id=915209
 * Review all DXR PRs.
 * Give it a few days, then post back to static-analysis and dev-platform with what Q4 goals we picked.
-* [Prepare](https://wiki.mozilla.org/Summit2013/Fair/SurvivalGuide) Summit Fair session on DXR.
 * Update DXR deploy script (shiva?) to support a staging branch so we can get Schalk's UI changes up for feedback.
 * Can Shiva recover if you screw up and make your deploy script unrunnable?
+* Reply to dev-platform people I haven't yet.
 
 Done
 ====
+
+2013-10-05
+----------
+* [Prepare](https://wiki.mozilla.org/Summit2013/Fair/SurvivalGuide) Summit Fair session on DXR.
 
 2013-10-02
 ----------
