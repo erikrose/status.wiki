@@ -20,9 +20,16 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+2013-10-07
+----------
+
+* Started design-by-doc for DXR's revised query syntax.
+* Prioritized the ≈50 requests from dev-platform and Innovation Fair attendees.
+
 2013-10-05
 ----------
 * [Prepare](https://wiki.mozilla.org/Summit2013/Fair/SurvivalGuide) Summit Fair session on DXR.
+* Had a DXR design session with rhelmer, espressive, and jonasf. Categorized and de-duped the feedback from dev-platform and figured out, in broad strokes, a UI that will support it.
 
 2013-10-02
 ----------
