@@ -20,6 +20,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2013-10-08
+* Filed [bug about stage being wrong](https://bugzilla.mozilla.org/show_bug.cgi?id=924508).
+
 2013-10-07
 ----------
 
