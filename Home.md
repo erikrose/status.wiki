@@ -22,6 +22,7 @@ Done
 
 ## 2013-10-08
 * Filed [bug about stage being wrong](https://bugzilla.mozilla.org/show_bug.cgi?id=924508).
+* Added refactored, ranked feedback and the beginnings of Q4 plans and priorities to [the DXR UI Refresh page](https://wiki.mozilla.org/DXR_UI_Refresh#Plans_And_Priorities).
 
 2013-10-07
 ----------
