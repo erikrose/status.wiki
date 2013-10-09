@@ -20,6 +20,11 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2013-10-09
+* Requested access to dxr.allizom so I can troubleshoot the ui branch deployment problem.
+* Decided on [first-priority goals for DXR](https://wiki.mozilla.org/DXR_UI_Refresh#Top_of_the_Heap).
+* Posted [first whack at a real query language](https://github.com/erikrose/dxr/blob/query-parser/docs/queries.rst).
+
 ## 2013-10-08
 * Filed [bug about stage being wrong](https://bugzilla.mozilla.org/show_bug.cgi?id=924508).
 * Added refactored, ranked feedback and the beginnings of Q4 plans and priorities to [the DXR UI Refresh page](https://wiki.mozilla.org/DXR_UI_Refresh#Plans_And_Priorities).
