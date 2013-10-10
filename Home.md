@@ -18,6 +18,10 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2013-10-10
+* Fielded mails and comments about DXR, updating the blog post and the DXR_UI_Refresh wiki page.
+* Chased HTML-building bug that's blocking index updates.
+
 ## 2013-10-09
 * Requested access to dxr.allizom so I can troubleshoot the ui branch deployment problem.
 * Decided on [first-priority goals for DXR](https://wiki.mozilla.org/DXR_UI_Refresh#Top_of_the_Heap).
