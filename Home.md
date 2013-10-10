@@ -14,6 +14,7 @@ I work on this roughly from the bottom up.
 * Review all DXR PRs.
 * Can Shiva recover if you screw up and make your deploy script unrunnable?
 * Reply to dev-platform people I haven't yet.
+* Notice use cases for the true Cloud.
 
 Done
 ====
@@ -21,6 +22,7 @@ Done
 ## 2013-10-10
 * Fielded mails and comments about DXR, updating the blog post and the DXR_UI_Refresh wiki page.
 * Chased HTML-building bug that's blocking index updates.
+* Talked to Ria.
 
 ## 2013-10-09
 * Requested access to dxr.allizom so I can troubleshoot the ui branch deployment problem.
