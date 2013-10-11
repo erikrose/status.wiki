@@ -21,7 +21,7 @@ Done
 
 ## 2013-10-11
 * Interviewed an internship candidate.
-* Chased HTML-building bug that's blocking index updates. Narrowed it down to the C++ tokenizer. Why do we have one of those of our own?
+* Chased HTML-building bug that's blocking index updates. Narrowed it down to the C++ tokenizer. Why do we have one of those of our own? Improved HTML worker error reporting so it doesn't take so long to reduce these in the future.
 
 ## 2013-10-10
 * Fielded mails and comments about DXR, updating the blog post and the DXR_UI_Refresh wiki page.
