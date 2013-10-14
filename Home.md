@@ -19,6 +19,10 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2013-10-14
+* Wrote up a summary of the new UI requirements for Schalk.
+* Chased tokenizer bug. Mostly yak-shaved, trying to get tests to pass in Vagrant box after upgrading to 10.8.5.
+
 ## 2013-10-11
 * Interviewed an internship candidate.
 * Chased HTML-building bug that's blocking index updates. Narrowed it down to the C++ tokenizer. Why do we have one of those of our own? Improved HTML worker error reporting so it doesn't take so long to reduce these in the future.
