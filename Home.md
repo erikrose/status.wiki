@@ -19,6 +19,10 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2013-10-15
+* Solved the slow-file-writes problem on Vagrant box. I don't what started it, but what finished it was moving the huge moz-central checkout out of the dxr checkout. Apparently, building dependency_links.txt descends the whole dir tree of the cwd. I don't know what precipitated the slowness in the first place, since the checkout wasn't there at first.
+* Got a failing test case for the tokenizer bug.
+
 ## 2013-10-14
 * Wrote up a summary of the new UI requirements for Schalk.
 * Chased tokenizer bug. Mostly yak-shaved, trying to get tests to pass in Vagrant box after upgrading to 10.8.5.
