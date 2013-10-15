@@ -22,6 +22,7 @@ Done
 ## 2013-10-15
 * Solved the slow-file-writes problem on Vagrant box. I don't what started it, but what finished it was moving the huge moz-central checkout out of the dxr checkout. Apparently, building dependency_links.txt descends the whole dir tree of the cwd. I don't know what precipitated the slowness in the first place, since the checkout wasn't there at first.
 * Got a failing test case for the tokenizer bug.
+* Worked on reimplementing inclusion processing inside the clang plugin rather than as a series of guesses (and a separate, slow tokenization pass) after the fact.
 
 ## 2013-10-14
 * Wrote up a summary of the new UI requirements for Schalk.
