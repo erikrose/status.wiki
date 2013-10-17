@@ -19,8 +19,15 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2013-10-17
+* Talked over Advanced Search ideas with Schalk. Sent him my mockups.
+* Implemented indexer and htmlifier for C++-side inclusion finding.
+* Troubleshot a freezing htmlification, which turned out to be an old Pygments. Updated DXR to Pygments 1.6.
+* Flush logs more often so we can track down bugs in htmlifiers more easily in the future.
+
 ## 2013-10-16
-* With fubar, figured out deployment of schema-revising changes in DXR, so we can deploy the tokenizer fix and merge some other PRs.
+* With fubar, figured out deployment of schema-revising changes in DXR, so we can deploy the tokenizer fix and merge some other PRs. Updated deployment script to hold for a suitable instance build.
+* Finished implementing C++-side inclusion finding, which lets us find all the non-generated includes we couldn't before, excepting a few macro corner cases.
 
 ## 2013-10-15
 * Solved the slow-file-writes problem on Vagrant box. I don't what started it, but what finished it was moving the huge moz-central checkout out of the dxr checkout. Apparently, building dependency_links.txt descends the whole dir tree of the cwd. I don't know what precipitated the slowness in the first place, since the checkout wasn't there at first.
