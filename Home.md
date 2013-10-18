@@ -22,6 +22,7 @@ Done
 ## 2013-10-18
 * Wrote up 8K of "true cloud" use cases.
 * Took some django-tidings patches to integrate South migrations.
+* Fixed a small uninitialized-read bug in the clang inclusion handler.
 
 ## 2013-10-17
 * Talked over Advanced Search ideas with Schalk. Sent him my mockups.
