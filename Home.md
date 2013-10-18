@@ -15,6 +15,7 @@ I work on this roughly from the bottom up.
 * Can Shiva recover if you screw up and make your deploy script unrunnable?
 * Reply to dev-platform people I haven't yet.
 * Notice use cases for the true Cloud.
+* Do a release of django-tidings.
 
 Done
 ====
