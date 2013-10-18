@@ -14,11 +14,14 @@ I work on this roughly from the bottom up.
 * Review all DXR PRs.
 * Can Shiva recover if you screw up and make your deploy script unrunnable?
 * Reply to dev-platform people I haven't yet.
-* Notice use cases for the true Cloud.
 * Do a release of django-tidings.
 
 Done
 ====
+
+## 2013-10-18
+* Wrote up 8K of "true cloud" use cases.
+* Took some django-tidings patches to integrate South migrations.
 
 ## 2013-10-17
 * Talked over Advanced Search ideas with Schalk. Sent him my mockups.
