@@ -19,6 +19,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2013-10-19
+* Chased a (longstanding?) DXR bug that's causing it to emit interleaved tags.
+
 ## 2013-10-18
 * Wrote up 8K of "true cloud" use cases.
 * Took some django-tidings patches to integrate South migrations.
