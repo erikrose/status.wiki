@@ -21,6 +21,7 @@ Done
 
 ## 2013-10-19
 * Chased a (longstanding?) DXR bug that's causing it to emit interleaved tags.
+* Talked with Schalk about UI refit.
 
 ## 2013-10-18
 * Wrote up 8K of "true cloud" use cases.
