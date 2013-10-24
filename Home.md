@@ -19,7 +19,20 @@ I work on this roughly from the bottom up.
 Done
 ====
 
-## 2013-10-19
+## 2013-10-24
+* Coded new interleaved-region algo.
+
+## 2013-10-23
+* Found a way to do the region interleaving without building a tree. Could do O(n) if plugins yielded regions in order.
+* Designed algorithm for new, correct translation of interleaved source code regions to HTML.
+* Wrote reply about True Cloud use cases.
+
+## 2013-10-22
+* Shopped for [interval tree](http://pythonhosted.org/Banyan/) implementations.
+* Designed algorithm for new, correct translation of interleaved source code regions to HTML.
+* More Schalk/UI interaction
+
+## 2013-10-21
 * Chased a (longstanding?) DXR bug that's causing it to emit interleaved tags.
 * Talked with Schalk about UI refit.
 
