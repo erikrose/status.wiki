@@ -24,6 +24,8 @@ Done
 * Had a conversation in #static about trilite and char encodings. Due to the lucky nature of UTF-8, where any >127 byte I were to search for could not, once encoded into UTF-8, possibly match starting on a non-0th octet of a multibyte sequence (because those all have the high-order bit set), we're safe from false positives as long as we...
   * UTF-8 encode all search queries
   * Store only UTF-8 in trilite indices (so we might have to transcode sometimes)
+  * Ah, but the extents that come out the index mean bytes rather than chars. So either we have to change that (and teach trilite how to count UTF-8 chars) or do the mapping after the fact.
+  * There's also the fun of clang, which emits its offsets in bytes rather than chars (I think).
 
 ## 2013-10-23
 * Found a way to do the region interleaving without building a tree. Could do O(n) if plugins yielded regions in order.
