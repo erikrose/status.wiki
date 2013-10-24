@@ -30,7 +30,7 @@ Done
 ## 2013-10-22
 * Shopped for [interval tree](http://pythonhosted.org/Banyan/) implementations.
 * Designed algorithm for new, correct translation of interleaved source code regions to HTML.
-* More Schalk/UI interaction
+* More Schalk/UI interaction. Decided to go with a separate page for Advanced Search.
 
 ## 2013-10-21
 * Chased a (longstanding?) DXR bug that's causing it to emit interleaved tags.
