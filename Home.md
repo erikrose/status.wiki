@@ -21,6 +21,9 @@ Done
 
 ## 2013-10-24
 * Coded new interleaved-region algo.
+* Had a conversation in #static about trilite and char encodings. Due to the lucky nature of UTF-8, where any >127 byte I were to search for could not, once encoded into UTF-8, possible match starting on a non-0th octet of a multibyte sequence, we're safe from false positives as long as we...
+** UTF-8 encode all search queries
+** Store only UTF-8 in trilite indices (so we might have to transcode sometimes)
 
 ## 2013-10-23
 * Found a way to do the region interleaving without building a tree. Could do O(n) if plugins yielded regions in order.
