@@ -19,6 +19,11 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2013-10-28
+* Crashkill meeting
+* Wrote tests for excising overlapping refs, tolerating overlapping regions, and balancing tags.
+* Worked on warding off empty tag pairs in DXR HTML output.
+
 ## 2013-10-24
 * Coded new interleaved-region algo.
 * Had a conversation in #static about trilite and char encodings. Due to the lucky nature of UTF-8, where any >127 byte I were to search for could not, once encoded into UTF-8, possibly match starting on a non-0th octet of a multibyte sequence (because those all have the high-order bit set), we're safe from false positives as long as we...
