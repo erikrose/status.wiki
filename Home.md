@@ -19,6 +19,13 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2013-10-30
+* Got the first end-to-end (plugins-to-HTML) test of the region interleaver working.
+* Tried to break it.
+
+## 2013-10-29
+* Got rid of empty tags pairs.
+
 ## 2013-10-28
 * Crashkill meeting
 * Wrote tests for excising overlapping refs, tolerating overlapping regions, and balancing tags.
