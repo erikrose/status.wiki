@@ -19,6 +19,11 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2013-10-31
+* Spent the day with a pencil and paper, chasing corner cases around. Rejiggered region interleaver to use slice indexing. Made HTMLification of line-spanning tags work, by letting Line tags be a casualty of the tag-balancing process and tolerating their misplacement in the HTML builder.
+* Began stitching the new interleaver back into the old system.
+* Wrote new annotation handling.
+
 ## 2013-10-30
 * Got the first end-to-end (plugins-to-HTML) test of the region interleaver working.
 * Tried to break it.
