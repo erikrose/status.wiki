@@ -21,7 +21,7 @@ Done
 ====
 
 ## 2013-11-01
-* Tracked down JS bug prevent proper anchor context menus on refs.
+* Tracked down JS bug preventing proper anchor context menus on refs.
 
 ## 2013-10-31
 * Spent the day with a pencil and paper, chasing corner cases around. Rejiggered region interleaver to use slice indexing. Made HTMLification of line-spanning tags work, by letting Line tags be a casualty of the tag-balancing process and tolerating their misplacement in the HTML builder.
