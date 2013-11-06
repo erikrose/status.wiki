@@ -20,6 +20,12 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2013-11-06
+* Fixed balancing of certain line-spanning tags. We now (spot-checking) emit balanced tags for the whole moz-central codebase.
+
+## 2013-11-05
+* Got region resolver running over the whole mozilla-central codebase. It doesn't crash. It does misbalance a few tags.
+
 ## 2013-11-01
 * Tracked down JS bug preventing proper anchor context menus on refs.
 
