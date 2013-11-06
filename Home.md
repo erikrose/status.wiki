@@ -22,6 +22,7 @@ Done
 
 ## 2013-11-06
 * Fixed balancing of certain line-spanning tags. We now (spot-checking) emit balanced tags for the whole moz-central codebase.
+* Landed the enormous tag-balancing branch. Tomorrow's index should yield actual balanced tags in the markup. Imagine that! An upcoming JS tweak will make them click better as well.
 
 ## 2013-11-05
 * Got region resolver running over the whole mozilla-central codebase. It doesn't crash. It does misbalance a few tags.
