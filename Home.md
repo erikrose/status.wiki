@@ -22,6 +22,15 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## Weekly Highlights
+* Complete rewrite of DXR's source code HTML generation
+** Noticed that DXR was emitting interleaved (non-balanced) tags. A lot. Like 3 </a> without corresponding openers. It was amazing anything was rendering useably. It was certainly throwing off highlighting and clickability of anchors, like in many include directives.
+** Existing implementation was one monolithic function with a whole lot of local state and zero test coverage.
+** Designed algorithm for new, correct translation of interleaved source code regions to balanced HTML. Found a way to do the region interleaving without building a tree to find region intersections. O(n log n) for now. Might be able to move to O(n) if plugins yielded regions in order.
+** New implementation balances tags correctly, supports line-spanning tags (which, it turns out, plugins do presently emit), and decouples plugins from each other—they no longer need to care about what other plugins they're being used with.
+* more to come...
+
+
 ## 2013-11-06
 * Fixed balancing of certain line-spanning tags. We now (spot-checking) emit balanced tags for the whole moz-central codebase.
 * Landed the enormous tag-balancing branch. Tomorrow's index should yield actual balanced tags in the markup. Imagine that! An upcoming JS tweak will make them click better as well.
