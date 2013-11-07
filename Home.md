@@ -25,6 +25,8 @@ Done
 ## 2013-11-07
 * Worked on filing remaining UI tickets for Q4.
 * Gardened DXR pull requests.
+** Restore Python 2.6 support.
+** Close an old pull about Windows line endings, which are addressed in my big htmlification rewrite.
 
 ## Weekly Highlights
 * Complete rewrite of DXR's source code HTML generation
