@@ -23,7 +23,7 @@ Done
 ====
 
 ## 2013-11-07
-* Worked on filing remaining UI tickets for Q4.
+* Filed remaining UI tickets for Q4. See the blockers on https://bugzilla.mozilla.org/show_bug.cgi?id=860271.
 * Gardened DXR pull requests.
  * Restore Python 2.6 support.
  * Close an old pull about Windows line endings, which are addressed in my big htmlification rewrite.
