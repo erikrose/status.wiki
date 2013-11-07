@@ -15,6 +15,8 @@ I work on this roughly from the bottom up.
 * Can Shiva recover if you screw up and make your deploy script unrunnable?
 * Reply to dev-platform people I haven't yet.
 * Do a release of django-tidings.
+* Blog about DXR's build crash, which led to deleting a custom C++ tokenizer, which led to a new region resolver, which led to valid markup for all.
+* Fix staging
 * File UI refit bugs for Schalk.
 
 Done
