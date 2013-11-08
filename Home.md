@@ -16,11 +16,12 @@ I work on this roughly from the bottom up.
 * Reply to dev-platform people I haven't yet.
 * Do a release of django-tidings.
 * Blog about DXR's build crash, which led to deleting a custom C++ tokenizer, which led to a new region resolver, which led to valid markup for all. Link to the roadmap.
-* Fix staging
-* File UI refit bugs for Schalk.
 
 Done
 ====
+
+## 2013-11-08
+* Chase stage misdeployment or misconfig.
 
 ## 2013-11-07
 * Filed remaining UI tickets for Q4. See the blockers on https://bugzilla.mozilla.org/show_bug.cgi?id=860271.
