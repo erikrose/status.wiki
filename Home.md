@@ -21,7 +21,7 @@ Done
 ====
 
 ## 2013-11-08
-* Chase stage misdeployment or misconfig.
+* Figured out [why DXR stage doesn't act right](https://bugzilla.mozilla.org/show_bug.cgi?id=924508#c5).
 
 ## 2013-11-07
 * Filed remaining UI tickets for Q4. See the blockers on https://bugzilla.mozilla.org/show_bug.cgi?id=860271.
