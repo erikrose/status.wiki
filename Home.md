@@ -21,6 +21,7 @@ Done
 ====
 
 ## 2013-11-11
+* Released [django-tidings 0.4](https://pypi.python.org/pypi/django-tidings/), with support for South and Django 1.4 and 1.5.
 * Set nrc to reviewing https://github.com/mozilla/dxr/pull/147, which he cares about.
 * Fix a few missed "l" occurrences.
 * Update to a trilite which fixes an error message's spelling. Discover [deployment process doesn't get new trilites](https://bugzilla.mozilla.org/show_bug.cgi?id=937222).
