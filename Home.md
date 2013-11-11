@@ -21,6 +21,8 @@ Done
 ====
 
 ## 2013-11-11
+* Fix a few missed "l" occurrences.
+* Update to a trilite which fixes an error message's spelling. Discover deployment process doesn't get new trilites.
 * Merged a new contrib's fix: remove the easily misreadable "l" from line-number anchors.
 * Reviewed Schalk's removal of autofocusing from the search field.
 * Reviewed Schalk's live search JS.
