@@ -20,6 +20,11 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2013-11-11
+* Merged a new contrib's fix: remove the easily misreadable "l" from line-number anchors.
+* Reviewed Schalk's removal of autofocusing from the search field.
+* Reviewed Schalk's live search JS.
+
 ## 2013-11-08
 * Figured out [why DXR stage doesn't act right](https://bugzilla.mozilla.org/show_bug.cgi?id=924508#c5).
 * Merged master into ui branch to pick up format-sensitive deployment script.
