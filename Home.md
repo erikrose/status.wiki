@@ -24,8 +24,8 @@ Done
 * Fix a few missed "l" occurrences.
 * Update to a trilite which fixes an error message's spelling. Discover [deployment process doesn't get new trilites](https://bugzilla.mozilla.org/show_bug.cgi?id=937222).
 * Merged a new contrib's fix: remove the easily misreadable "l" from line-number anchors.
-* Reviewed Schalk's removal of autofocusing from the search field.
-* Reviewed Schalk's live search JS.
+* Review Schalk's removal of autofocusing from the search field.
+* Review Schalk's live search JS.
 
 ## 2013-11-08
 * Figured out [why DXR stage doesn't act right](https://bugzilla.mozilla.org/show_bug.cgi?id=924508#c5).
