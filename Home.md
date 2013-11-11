@@ -21,6 +21,7 @@ Done
 ====
 
 ## 2013-11-11
+* Set nrc to reviewing https://github.com/mozilla/dxr/pull/147, which he cares about.
 * Fix a few missed "l" occurrences.
 * Update to a trilite which fixes an error message's spelling. Discover [deployment process doesn't get new trilites](https://bugzilla.mozilla.org/show_bug.cgi?id=937222).
 * Merged a new contrib's fix: remove the easily misreadable "l" from line-number anchors.
