@@ -20,6 +20,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2013-11-12
+* Reviewed Schalk's live-search PR again. Merged.
+
 ## 2013-11-11
 * Released [django-tidings 0.4](https://pypi.python.org/pypi/django-tidings/), with support for South and Django 1.4 and 1.5.
 * Set nrc to reviewing https://github.com/mozilla/dxr/pull/147, which he cares about.
