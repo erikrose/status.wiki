@@ -2,9 +2,6 @@ To do
 =====
 I work on this roughly from the bottom up.
 
-* Can we make the filter pop-up turn to "advanced" and dim itself when the user does something so crazy we can't a make a useful characterization of it? Is there even such a thing?
-    function:foo regexp:bar
-* Should we change from minterms to maxterms to be like Google?
 * Write a failing test against some kind of playground environment to expose Thrift failures. Once that's failing, we can do experiments to figure out what's wrong. We can probably get Thrift installed on Mango, another HBase cluster. Whose fault is it? Zeus? Python? Java? [Q4]
 * [Revise DXR's plugin API to require less boilerplate and fewer singletons](https://bugzilla.mozilla.org/show_bug.cgi?id=883363).
 * [DXR title and URL updating](https://github.com/mozilla/dxr/pull/147)
@@ -14,7 +11,6 @@ I work on this roughly from the bottom up.
 * Review all DXR PRs.
 * Can Shiva recover if you screw up and make your deploy script unrunnable?
 * Reply to dev-platform people I haven't yet.
-* Do a release of django-tidings.
 * Blog about DXR's build crash, which led to deleting a custom C++ tokenizer, which led to a new region resolver, which led to valid markup for all. Link to the roadmap.
 
 Done
