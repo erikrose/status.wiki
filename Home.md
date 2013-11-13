@@ -16,6 +16,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2013-11-13
+* Put forth [some ideas](https://bugzilla.mozilla.org/show_bug.cgi?id=938169#c11) about creating auto-maintained documentation of about:conf prefs.
+
 ## Latest Highlights
 * No more "l" in line-number anchors
 * Lex .h files as C++ so occurrences of "class" and such get colored.
