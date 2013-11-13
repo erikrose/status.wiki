@@ -11,6 +11,7 @@ I work on this roughly from the bottom up.
 * Review all DXR PRs.
 * Can Shiva recover if you screw up and make your deploy script unrunnable?
 * Reply to dev-platform people I haven't yet.
+* Put a DXR goal on https://etherpad.mozilla.org/webeng-2014-goals.
 * Blog about DXR's build crash, which led to deleting a custom C++ tokenizer, which led to a new region resolver, which led to valid markup for all. Link to the roadmap.
 
 Done
