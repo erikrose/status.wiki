@@ -18,7 +18,7 @@ Done
 ====
 
 ## 2013-11-14
-* Finished writing blog article about getting rid of the C++ tokenizer.
+* Finished writing [blog article](https://blog.mozilla.org/webdev/2013/11/14/one-c-tokenizer-too-many-a-dxr-story/) about getting rid of the C++ tokenizer.
 
 ## 2013-11-13
 * Wrote DXR blog article.
