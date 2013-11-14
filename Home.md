@@ -16,6 +16,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2013-11-14
+* Finished writing blog article about getting rid of the C++ tokenizer.
+
 ## 2013-11-13
 * Wrote DXR blog article.
 * Put forth [some ideas](https://bugzilla.mozilla.org/show_bug.cgi?id=938169#c11) about creating auto-maintained documentation of about:conf prefs.
