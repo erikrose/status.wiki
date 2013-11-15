@@ -19,6 +19,7 @@ Done
 ## 2013-11-15
 * Merged Perforce support.
 * Merged thing that highlights all occurrences of a symbol when you pull up the context menu on one.
+* Make Vagrant throw one fewer warning on CI.
 
 ## 2013-11-14
 * Filed about 9 look-and-smell bugs for Schalk.
