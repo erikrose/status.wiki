@@ -12,12 +12,15 @@ I work on this roughly from the bottom up.
 * Reply to dev-platform people I haven't yet.
 * Blog about DXR's new region resolver, which led to valid markup for all. Link to the roadmap.
 * Review DXR PRs.
-* File look-and-smell bugs for Schalk.
 
 Done
 ====
 
+## 2013-11-15
+* Merged Perforce support.
+
 ## 2013-11-14
+* Filed about 9 look-and-smell bugs for Schalk.
 * Finished writing [blog article](https://blog.mozilla.org/webdev/2013/11/14/one-c-tokenizer-too-many-a-dxr-story/) about getting rid of the C++ tokenizer.
 
 ## 2013-11-13
