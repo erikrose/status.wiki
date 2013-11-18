@@ -16,6 +16,11 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2013-11-18
+* Holy Moco meetings, Batman.
+* Represented Socorro at the Crashkill meeting.
+* Finished review of https://github.com/mozilla/dxr/pull/162 and asked for a clarification about schema changes.
+
 ## 2013-11-15
 * Merged Perforce support.
 * Merged thing that highlights all occurrences of a symbol when you pull up the context menu on one.
