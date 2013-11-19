@@ -19,6 +19,7 @@ Done
 ## 2013-11-19
 * Reviewed Schalk's first merge from master out to the ui branch. Now he knows how to do flying-fish merges.
 * Reviewed [a slash fix](https://github.com/mozilla/dxr/pull/181).
+* Filed [a JSON parsing bug](https://bugzilla.mozilla.org/show_bug.cgi?id=940406).
 
 ## 2013-11-18
 * Holy Moco meetings, Batman.
