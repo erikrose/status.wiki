@@ -16,6 +16,10 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2013-11-19
+* Reviewed Schalk's first merge from master out to the ui branch. Now he knows how to do flying-fish merges.
+* Reviewed [a slash fix](https://github.com/mozilla/dxr/pull/181).
+
 ## 2013-11-18
 * Holy Moco meetings, Batman.
 * Represented Socorro at the Crashkill meeting.
