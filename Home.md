@@ -21,6 +21,7 @@ Done
 * Represented Socorro at the Crashkill meeting.
 * Finished review of https://github.com/mozilla/dxr/pull/162 and asked for a clarification about schema changes.
 * Merged [patch to linkify the arguments of macros](https://github.com/mozilla/dxr/pull/162).
+* Allow customization of the bug-mention-recognition regex.
 
 ## 2013-11-15
 * Merged Perforce support.
