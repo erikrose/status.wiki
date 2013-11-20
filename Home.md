@@ -18,6 +18,7 @@ Done
 ## 2013-11-20
 * Reviewed [advanced search layout fix](https://github.com/mozilla/dxr/pull/182) quite a bit. Looked at the state of layout in modern CSS: icky. Picked one of the available (bad) alternatives.
 * Chased multi-tree UI bugs.
+* [Added a favicon](https://bugzilla.mozilla.org/show_bug.cgi?id=940711) to DXR so users can identify pinned tabs.
 
 ## 2013-11-19
 * Reviewed Schalk's first merge from master out to the ui branch. Now he knows how to do flying-fish merges.
