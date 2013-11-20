@@ -11,10 +11,13 @@ I work on this roughly from the bottom up.
 * Can Shiva recover if you screw up and make your deploy script unrunnable?
 * Reply to dev-platform people I haven't yet.
 * Blog about DXR's new region resolver, which led to valid markup for all. Link to the roadmap.
-* Review DXR PRs.
 
 Done
 ====
+
+## 2013-11-20
+* Reviewed [advanced search layout fix](https://github.com/mozilla/dxr/pull/182) quite a bit. Looked at the state of layout in modern CSS: icky. Picked one of the available (bad) alternatives.
+* Chased multi-tree UI bugs.
 
 ## 2013-11-19
 * Reviewed Schalk's first merge from master out to the ui branch. Now he knows how to do flying-fish merges.
