@@ -11,9 +11,22 @@ I work on this roughly from the bottom up.
 * Can Shiva recover if you screw up and make your deploy script unrunnable?
 * Reply to dev-platform people I haven't yet.
 * Blog about DXR's new region resolver, which led to valid markup for all. Link to the roadmap.
+* Multi-tree bugs
 
 Done
 ====
+
+## Weekly Highlights
+* Abbeyj joins us as a committer, with authority to merge clear-win patches.
+* [DXR blog article](https://blog.mozilla.org/webdev/2013/11/14/one-c-tokenizer-too-many-a-dxr-story/).
+* Lex .h files as C++ so occurrences of "class" and such get colored.
+* No more "l" in line-number anchors: no more mistaking it as a "1"
+* Perforce support
+* Highlighting of all occurrences of a symbol when you pull up the context menu on one
+* Customizability of the bug-mention-recognition regex
+* [Linkifying the arguments of macros](https://github.com/mozilla/dxr/pull/162)
+* A favicon, so users can find DXR when in a pinned tab
+* Lots of work on the UI branch. It's up on [staging](http://dxr.allizom.org/), and we're to the point where I've filed the cosmetics bugs.
 
 ## 2013-11-20
 * Reviewed [advanced search layout fix](https://github.com/mozilla/dxr/pull/182) quite a bit. Looked at the state of layout in modern CSS: icky. Picked one of the available (bad) alternatives.
@@ -24,7 +37,7 @@ Done
 * Reviewed Schalk's first merge from master out to the ui branch. Now he knows how to do flying-fish merges.
 * Reviewed [a slash fix](https://github.com/mozilla/dxr/pull/181).
 * Filed [a JSON parsing bug](https://bugzilla.mozilla.org/show_bug.cgi?id=940406).
-* Gave abbeyj commit and the authority to merge obvious-win, deploy-ready patches.
+* Gave abbeyj commit and the authority to merge clear-win, deploy-ready patches.
 
 ## 2013-11-18
 * Holy Moco meetings, Batman.
@@ -45,10 +58,6 @@ Done
 ## 2013-11-13
 * Wrote DXR blog article.
 * Put forth [some ideas](https://bugzilla.mozilla.org/show_bug.cgi?id=938169#c11) about creating auto-maintained documentation of about:conf prefs.
-
-## Latest Highlights
-* No more "l" in line-number anchors
-* Lex .h files as C++ so occurrences of "class" and such get colored.
 
 ## 2013-11-12
 * Reviewed Schalk's live-search PR again. Merged.
