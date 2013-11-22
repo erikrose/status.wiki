@@ -16,6 +16,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2013-11-22
+* Gave URL structure some more thought. This led to a new generation of wireframes which solves the [tree selector ambiguity problem](https://bugzilla.mozilla.org/show_bug.cgi?id=936492), makes the advanced search page unnecessary (thereby solving one URL question and obviating the need for some future back-end work), and binds the search scope and the browse view together more tightly (which people always seem to expect).
+
 ## Weekly Highlights
 * Abbeyj joins us as a committer, with authority to merge clear-win patches.
 * [DXR blog article](https://blog.mozilla.org/webdev/2013/11/14/one-c-tokenizer-too-many-a-dxr-story/).
