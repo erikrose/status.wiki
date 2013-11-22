@@ -28,6 +28,10 @@ Done
 * A favicon, so users can find DXR when in a pinned tab
 * Lots of work on the UI branch. It's up on [staging](http://dxr.allizom.org/), and we're to the point where I've filed the cosmetics bugs.
 
+## 2013-11-21
+* Got Advanced Search re-layout merged in.
+* Worked on getting tree selector to work on ui branch. Started reconsidering URLs.
+
 ## 2013-11-20
 * Reviewed [advanced search layout fix](https://github.com/mozilla/dxr/pull/182) quite a bit. Looked at the state of layout in modern CSS: icky. Picked one of the available (bad) alternatives.
 * Chased multi-tree UI bugs.
