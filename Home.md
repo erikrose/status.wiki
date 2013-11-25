@@ -11,7 +11,6 @@ I work on this roughly from the bottom up.
 * Can Shiva recover if you screw up and make your deploy script unrunnable?
 * Reply to dev-platform people I haven't yet.
 * Blog about DXR's new region resolver, which led to valid markup for all. Link to the roadmap.
-* Multi-tree bugs
 
 Done
 ====
@@ -20,7 +19,7 @@ Done
 * Schalk and I both like the new wireframes, so that's the direction we're going.
 * Reviewed Schalk's [redirect-from-root patch](https://github.com/mozilla/dxr/pull/183).
 * Stopped generating now-unused root-level index.html.
-* Worked on multi-tree menu. Gave up on Select2, which won't right-align the menu despite the source code looking like it tries.
+* Worked on multi-tree menu. Gave up on Select2, which won't right-align the menu despite the source code looking like it tries. We don't really want a <select> anyway. We just want some hidden links.
 
 ## 2013-11-22
 * Gave URL structure some more thought. This led to a new generation of wireframes which solves the [tree selector ambiguity problem](https://bugzilla.mozilla.org/show_bug.cgi?id=936492), makes the advanced search page unnecessary (thereby solving one URL question and obviating the need for some future back-end work), and binds the search scope and the browse view together more tightly (which people always seem to expect).
