@@ -5,15 +5,18 @@ I work on this roughly from the bottom up.
 * Write a failing test against some kind of playground environment to expose Thrift failures. Once that's failing, we can do experiments to figure out what's wrong. We can probably get Thrift installed on Mango, another HBase cluster. Whose fault is it? Zeus? Python? Java? [Q4]
 * [Revise DXR's plugin API to require less boilerplate and fewer singletons](https://bugzilla.mozilla.org/show_bug.cgi?id=883363).
 * [DXR title and URL updating](https://github.com/mozilla/dxr/pull/147)
-* [DXR case-insensitive searching](https://bugzilla.mozilla.org/show_bug.cgi?id=813524)
 * _all index so we can query multiple indices at once: https://github.com/rhec/pyelasticsearch/issues/127. I've messed with concat. NEXT, make sure all callers of concat can accept '_all'.
 * https://bugzilla.mozilla.org/show_bug.cgi?id=915209
 * Can Shiva recover if you screw up and make your deploy script unrunnable?
 * Reply to dev-platform people I haven't yet.
 * Blog about DXR's new region resolver, which led to valid markup for all. Link to the roadmap.
+* [DXR case-insensitive searching](https://bugzilla.mozilla.org/show_bug.cgi?id=813524)
 
 Done
 ====
+
+## 2013-11-26
+* Passed multi-tree UI stuff off to Schalk, who had an especial itch for it.
 
 ## 2013-11-25
 * Schalk and I both like the new wireframes, so that's the direction we're going.
