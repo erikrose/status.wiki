@@ -15,6 +15,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2013-11-28
+* Reviewed Schalk's [layout tweaks](https://github.com/mozilla/dxr/pull/185).
+
 ## 2013-11-26
 * Passed multi-tree UI stuff off to Schalk, who had an especial itch for it.
 
