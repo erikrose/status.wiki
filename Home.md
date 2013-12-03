@@ -15,6 +15,11 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2013-12-03
+* Reviewed Schalk's scroll-hover perf boost.
+* Reviewed skip_stages and disable_workers flag patch.
+* Reviewed annotations off-by-one patch.
+
 ## 2013-11-28
 * Reviewed Schalk's [layout tweaks](https://github.com/mozilla/dxr/pull/185).
 
