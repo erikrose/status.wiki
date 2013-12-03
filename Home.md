@@ -19,6 +19,7 @@ Done
 * Reviewed Schalk's scroll-hover perf boost.
 * Reviewed skip_stages and disable_workers flag patch.
 * Reviewed annotations off-by-one patch.
+* Helped abbeyj navigate git to push his first patch as a committer.
 
 ## 2013-11-28
 * Reviewed Schalk's [layout tweaks](https://github.com/mozilla/dxr/pull/185).
