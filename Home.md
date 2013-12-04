@@ -15,6 +15,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2013-12-04
+* Reviewed Schalk's big [context menu patch](https://github.com/mozilla/dxr/pull/190).
+
 ## 2013-12-03
 * Reviewed Schalk's scroll-hover perf boost.
 * Reviewed skip_stages and disable_workers flag patch.
