@@ -18,6 +18,7 @@ Done
 ## 2013-12-04
 * Reviewed Schalk's big [context menu patch](https://github.com/mozilla/dxr/pull/190).
 * Merged new [skip_stages and disable_workers options](https://github.com/mozilla/dxr/pull/190).
+* Reviewed [uninitialized reference patch](https://github.com/mozilla/dxr/pull/189).
 
 ## 2013-12-03
 * Reviewed Schalk's scroll-hover perf boost.
