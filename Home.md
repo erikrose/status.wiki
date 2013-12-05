@@ -17,9 +17,9 @@ Done
 
 ## Weekly Highlights
 * Started work on case-insensitive free-text matching.
-* Prompted by thoughts on URL structure, further simplified new DXR UI.
+* Prompted by thoughts on URL structure, further simplified new DXR UI in a [4th(?) round of wireframes](https://wiki.mozilla.org/DXR_UI_Refresh#Initial_Page).
  * Solved the [tree selector ambiguity problem](https://bugzilla.mozilla.org/show_bug.cgi?id=936492), which should clear up the confusion that came out in user testing. To avoid implementing it twice, Schalk and I decided to make the tree selector part of the UI refit.
- * Made the Advanced Search page unnecessary, saving a fair bit of back-end work.
+ * Made the Advanced Search page unnecessary, saving a fair bit of back-end work. All filters, complete with documentation, will now be available from a drop-down, without leaving the page or sacrificing the text-based query syntax.
 * Added some helpful config file options for debugging the build pipeline. (Nick)
 * No more generation of a root-level index.html
 * Reviewed the world. Lots of little, new features. Lots of traffic on the UI branch.
