@@ -15,11 +15,26 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## Weekly Highlights
+* Started work on case-insensitive free-text matching.
+* Prompted by thoughts on URL structure, further simplified new DXR UI.
+ * Solved the [tree selector ambiguity problem](https://bugzilla.mozilla.org/show_bug.cgi?id=936492), which should clear up the confusion that came out in user testing. To avoid implementing it twice, Schalk and I decided to make the tree selector part of the UI refit.
+ * Made the Advanced Search page unnecessary, saving a fair bit of back-end work.
+* Added some helpful config file options for debugging the build pipeline. (Nick)
+* No more generation of a root-level index.html
+* Reviewed the world. Lots of little, new features. Lots of traffic on the UI branch.
+ * We now redirect from the URL root to the root of the default tree. No more 404 in place of the splash screen. (Schalk)
+ * No longer consider uninitialized struct or class members to be var refs, which should clear up some error during build and make search a tad more accurate. (abbeyj)
+ * Fixed an off-by-one in annotation position. (abbeyj)
+ * Rearranged the UI-branch page to conform to new wireframes. (Schalk)
+* Acted the part of Git Guru.
+
+
 ## 2013-12-04
 * Reviewed Schalk's big [context menu patch](https://github.com/mozilla/dxr/pull/190).
 * Merged new [skip_stages and disable_workers options](https://github.com/mozilla/dxr/pull/190).
-* Reviewed [uninitialized reference patch](https://github.com/mozilla/dxr/pull/189).
-* Reviewed [breakcrumb polish](https://github.com/mozilla/dxr/pull/191).
+* Reviewed [uninitialized reference patch](https://github.com/mozilla/dxr/pull/189), which might eliminate our overlapping-region warnings during build.
+* Reviewed [breadcrumb polish](https://github.com/mozilla/dxr/pull/191).
 
 ## 2013-12-03
 * Reviewed Schalk's scroll-hover perf boost.
