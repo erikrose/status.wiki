@@ -16,7 +16,7 @@ Done
 ====
 
 ## 2013-12-06
-* Implemented trilite case-insensitive matching! To do: bench it on something huge.
+* Implemented [trilite case-insensitive matching](https://github.com/jonasfj/trilite/pull/5)! To do: bench it on something huge.
 * Reviewed a Schalk style patch.
 
 ## Weekly Highlights
