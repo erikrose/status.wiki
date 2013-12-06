@@ -15,6 +15,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2013-12-06
+* Got trilite case-insensitive searching to a should-work state. Though, of course, it doesn't.
+
 ## Weekly Highlights
 * Started work on case-insensitive free-text matching.
 * Prompted by thoughts on URL structure, further simplified new DXR UI in a [4th(?) round of wireframes](https://wiki.mozilla.org/DXR_UI_Refresh#Initial_Page).
@@ -28,7 +31,6 @@ Done
  * Fixed an off-by-one in annotation position. (abbeyj)
  * Rearranged the UI-branch page to conform to new wireframes. (Schalk)
 * Acted the part of Git Guru.
-
 
 ## 2013-12-04
 * Reviewed Schalk's big [context menu patch](https://github.com/mozilla/dxr/pull/190).
