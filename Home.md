@@ -16,7 +16,7 @@ Done
 ====
 
 ## 2013-12-06
-* Got trilite case-insensitive searching to a should-work state. Though, of course, it doesn't.
+* Implemented trilite case-insensitive matching! To do: bench it on something huge.
 * Reviewed a Schalk style patch.
 
 ## Weekly Highlights
