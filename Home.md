@@ -17,6 +17,7 @@ Done
 
 ## 2013-12-06
 * Got trilite case-insensitive searching to a should-work state. Though, of course, it doesn't.
+* Reviewed a Schalk style patch.
 
 ## Weekly Highlights
 * Started work on case-insensitive free-text matching.
