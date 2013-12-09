@@ -15,6 +15,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2013-12-09
+* Did scale tests of trilite case insensitivity.
+
 ## 2013-12-06
 * Implemented [trilite case-insensitive matching](https://github.com/jonasfj/trilite/pull/5)! To do: bench it on something huge.
 * Reviewed a Schalk style patch.
