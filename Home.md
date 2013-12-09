@@ -17,7 +17,7 @@ Done
 
 ## 2013-12-09
 * Did scale tests of trilite case insensitivity.
-* Chased apparent trilite crashes.
+* Chased apparent trilite crashes. Nope, just an re2 done under debug that wouldn't match up with trilite built with `make release`. `cd trilite && make dist-clean && make release`
 
 ## 2013-12-06
 * Implemented [trilite case-insensitive matching](https://github.com/jonasfj/trilite/pull/5)! To do: bench it on something huge.
