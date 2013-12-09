@@ -17,6 +17,7 @@ Done
 
 ## 2013-12-09
 * Did scale tests of trilite case insensitivity.
+* Chased apparent trilite crashes.
 
 ## 2013-12-06
 * Implemented [trilite case-insensitive matching](https://github.com/jonasfj/trilite/pull/5)! To do: bench it on something huge.
