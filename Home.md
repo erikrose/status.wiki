@@ -16,7 +16,7 @@ Done
 ====
 
 ## 2013-12-09
-* Did scale tests of trilite case insensitivity.
+* Did scale tests of trilite case insensitivity. No user-obvious speed hit on my laptop. Built-in benching doesn't consistently say it's faster or slower. The built-in benching is likely crap. But it feels fine from the front end.
 * Chased apparent trilite crashes. Nope, just an re2 done under debug that wouldn't match up with trilite built with `make release`. `cd trilite && make dist-clean && make release`
 
 ## 2013-12-06
