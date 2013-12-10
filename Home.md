@@ -22,8 +22,9 @@ Done
  * [JSON parse error](https://github.com/mozilla/dxr/pull/203)
  * [nav pane](https://github.com/mozilla/dxr/pull/205)
  * [non-AJAX search results cosmetics](https://github.com/mozilla/dxr/pull/203)
-* Talked over various things with nrc.
+* Talked over various new UI things with nrc. He likes the latest wireframes, which is good, because that's what we're doing. ;-) We also discussed some future crazy ideas: Balloon Help-style bubbles that surface function defs, stack frame navigators, etc.
 * Oriented jonasac on bug 937710.
+* Merged nrc's [alphabetical results patch](https://github.com/mozilla/dxr/pull/196).
 
 ## 2013-12-09
 * Did scale tests of trilite case insensitivity. No user-obvious speed hit on my laptop. Built-in benching doesn't consistently say it's faster or slower. The built-in benching is likely crap. But it feels fine from the front end.
