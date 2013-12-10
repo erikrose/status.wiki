@@ -16,6 +16,9 @@ Done
 
 ## 2013-12-10
 * With fubar, chased down nondeployment of case-insensitivity this morning to a build script bug. He's fixing and re-running. He's also working on parallel tree-building.
+* Unpacked new FxOS phone. Flashed 1.2 nightly.
+* Reviewed Schalk patches:
+ * [top-of-tree link](https://github.com/mozilla/dxr/pull/194)
 
 ## 2013-12-09
 * Did scale tests of trilite case insensitivity. No user-obvious speed hit on my laptop. Built-in benching doesn't consistently say it's faster or slower. The built-in benching is likely crap. But it feels fine from the front end.
