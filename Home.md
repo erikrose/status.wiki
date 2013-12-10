@@ -10,14 +10,18 @@ I work on this roughly from the bottom up.
 * Can Shiva recover if you screw up and make your deploy script unrunnable?
 * Reply to dev-platform people I haven't yet.
 * Blog about DXR's new region resolver, which led to valid markup for all. Link to the roadmap.
-* [DXR case-insensitive searching](https://bugzilla.mozilla.org/show_bug.cgi?id=813524)
 
 Done
 ====
 
+## 2013-12-10
+* With fubar, chased down nondeployment of case-insensitivity this morning to a build script bug. He's fixing and re-running. He's also working on parallel tree-building.
+
 ## 2013-12-09
 * Did scale tests of trilite case insensitivity. No user-obvious speed hit on my laptop. Built-in benching doesn't consistently say it's faster or slower. The built-in benching is likely crap. But it feels fine from the front end.
 * Chased apparent trilite crashes. Nope, just an re2 done under debug that wouldn't match up with trilite built with `make release`. `cd trilite && make dist-clean && make release`
+* Did front-end work for case insensitivity.
+* Launched [DXR case-insensitive searching](https://bugzilla.mozilla.org/show_bug.cgi?id=813524)!
 
 ## 2013-12-06
 * Implemented [trilite case-insensitive matching](https://github.com/jonasfj/trilite/pull/5)! To do: bench it on something huge.
