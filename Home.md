@@ -22,6 +22,8 @@ Done
  * [JSON parse error](https://github.com/mozilla/dxr/pull/203)
  * [nav pane](https://github.com/mozilla/dxr/pull/205)
  * [non-AJAX search results cosmetics](https://github.com/mozilla/dxr/pull/203)
+* Talked over various things with nrc.
+* Oriented jonasac on bug 937710.
 
 ## 2013-12-09
 * Did scale tests of trilite case insensitivity. No user-obvious speed hit on my laptop. Built-in benching doesn't consistently say it's faster or slower. The built-in benching is likely crap. But it feels fine from the front end.
