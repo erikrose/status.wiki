@@ -14,6 +14,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2013-12-11
+* With fubar, get trilite *really* updated, and put case-insensitive version of DXR live.
+
 ## 2013-12-10
 * With fubar, chased down nondeployment of case-insensitivity this morning to a build script bug. He's fixing and re-running. He's also working on parallel tree-building.
 * Unpacked new FxOS phone. Flashed 1.2 nightly.
