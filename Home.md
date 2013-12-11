@@ -18,6 +18,7 @@ Done
 
 ## 2013-12-11
 * With fubar, get trilite *really* updated, and put case-insensitive version of DXR live.
+* Meetings, phone screen, more meetings
 
 ## 2013-12-10
 * With fubar, chased down nondeployment of case-insensitivity this morning to a build script bug. He's fixing and re-running. He's also working on parallel tree-building.
