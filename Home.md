@@ -11,6 +11,7 @@ I work on this roughly from the bottom up.
 * Reply to dev-platform people I haven't yet.
 * Blog about DXR's new region resolver, which led to valid markup for all. Link to the roadmap.
 * Review https://github.com/mozilla/dxr/pull/165 and https://github.com/mozilla/dxr/pull/167.
+* Review the horrific https://github.com/mozilla/socorro/pull/1727.
 
 Done
 ====
