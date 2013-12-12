@@ -16,6 +16,12 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2013-12-12
+* Reviewed:
+ * [encoding patch](https://github.com/mozilla/dxr/pull/165)
+ * [constant-hinting patch](https://github.com/mozilla/dxr/pull/167)
+ * [dev-server options patch](https://github.com/mozilla/dxr/pull/207)
+
 ## 2013-12-11
 * With fubar, get trilite *really* updated, and put case-insensitive version of DXR live.
 * Meetings, phone screen, more meetings
