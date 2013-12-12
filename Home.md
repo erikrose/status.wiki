@@ -8,7 +8,6 @@ I work on this roughly from the bottom up.
 * _all index so we can query multiple indices at once: https://github.com/rhec/pyelasticsearch/issues/127. I've messed with concat. NEXT, make sure all callers of concat can accept '_all'.
 * https://bugzilla.mozilla.org/show_bug.cgi?id=915209
 * Can Shiva recover if you screw up and make your deploy script unrunnable?
-* Reply to dev-platform people I haven't yet.
 * Blog about DXR's new region resolver, which led to valid markup for all. Link to the roadmap.
 * Review the horrific https://github.com/mozilla/socorro/pull/1727.
 
