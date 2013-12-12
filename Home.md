@@ -20,6 +20,7 @@ Done
  * [constant-hinting patch](https://github.com/mozilla/dxr/pull/167)
  * [dev-server options patch](https://github.com/mozilla/dxr/pull/207)
  * [enormous UI clean-up patch](https://github.com/mozilla/dxr/pull/208)
+ * [redirect patch](https://github.com/mozilla/dxr/pull/209)
 * Fixed a simple potential DOS attack.
 
 ## 2013-12-11
