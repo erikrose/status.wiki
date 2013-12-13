@@ -14,6 +14,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2013-12-13
+* Unscrew the ui branch in git. Help Schalk merge pull 208.
+
 ## 2013-12-12
 * Reviewed:
  * [encoding patch](https://github.com/mozilla/dxr/pull/165)
