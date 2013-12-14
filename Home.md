@@ -17,7 +17,8 @@ Done
 ## 2013-12-13
 * Unscrew the ui branch in git. Help Schalk merge pull 208.
 * Okayed abbey to merge constant-hovering and new dxr-serve options.
-* Rewrote result-fetch polling on the ui branch. 
+* [Rewrote result-fetch polling on the ui branch](https://github.com/mozilla/dxr/commit/36b5413aecaacc0e212debe7c7a5432b644a499b).
+* [Merged master onto ui](https://github.com/mozilla/dxr/commit/0fce332158e0a6847a7dcf40bd4e5c0734b7542e), mostly for case insensitivity. Had to rewrite case-agnosticism JS for jQuery etc., but it came out so sparkly clean.
 
 ## 2013-12-12
 * Reviewed:
