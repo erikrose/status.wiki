@@ -17,6 +17,7 @@ Done
 ## 2013-12-13
 * Unscrew the ui branch in git. Help Schalk merge pull 208.
 * Okayed abbey to merge constant-hovering and new dxr-serve options.
+* Rewrote result-fetch polling on the ui branch. 
 
 ## 2013-12-12
 * Reviewed:
