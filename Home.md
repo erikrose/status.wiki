@@ -20,6 +20,7 @@ Done
 * Put up a multi-tree DXR instance for Schalk to test against.
 * Reviewed and merged [JS preprocessor syntax coloring](https://github.com/mozilla/dxr/pull/195).
 * Merged [patch to not return 404s at the roots of trees](https://github.com/mozilla/dxr/pull/209).
+* Reviewed [patch to fix context menu](https://github.com/mozilla/dxr/pull/211).
 
 ## 2013-12-13
 * Unscrew the ui branch in git. Help Schalk merge pull 208.
