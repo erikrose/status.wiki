@@ -16,6 +16,10 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2013-12-17
+* Book PyCon hotel.
+* Reviewed Schalk's tree-selector patch. Helped him find the correct template vars to use.
+
 ## 2013-12-16
 * Registered for PyCon 2014.
 * Put up a multi-tree DXR instance for Schalk to test against.
