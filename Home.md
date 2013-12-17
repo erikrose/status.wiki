@@ -11,7 +11,6 @@ I work on this roughly from the bottom up.
 * Book PyCon flights.
 * Blog about DXR's new region resolver, which led to valid markup for all. Link to the roadmap. Send it to communication@mozilla or stick it on https://wiki.mozilla.org/WeeklyUpdates/2013-12-16 for the 2013 wrap-up.
 * Cut a [chardet release](https://github.com/erikrose/chardet/pull/11).
-* Review the horrific https://github.com/mozilla/socorro/pull/1727.
 
 Done
 ====
@@ -19,6 +18,8 @@ Done
 ## 2013-12-17
 * Book PyCon hotel.
 * Reviewed Schalk's tree-selector patch. Helped him find the correct template vars to use.
+* Reviewed jonasac's patch to make the DXR VM install nose.
+* Reviewed the horrific https://github.com/mozilla/socorro/pull/1727.
 
 ## 2013-12-16
 * Registered for PyCon 2014.
