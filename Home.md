@@ -17,6 +17,7 @@ Done
 
 ## 2013-12-18
 * Reviewed the [Shove heartbeat receiver](https://github.com/mozilla/captain/pull/21/files) and the [Captain heartbeater](https://github.com/mozilla/captain/pull/21).
+* Reviewed [line-highlighting](https://github.com/mozilla/dxr/pull/214).
 * Implement `parallel` requests for multi-tree switching.
 
 ## 2013-12-17
