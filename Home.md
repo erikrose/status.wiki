@@ -10,7 +10,8 @@ I work on this roughly from the bottom up.
 * Can Shiva recover if you screw up and make your deploy script unrunnable?
 * Book PyCon flights.
 * Blog about DXR's new region resolver, which led to valid markup for all. Link to the roadmap. Send it to communication@mozilla or stick it on https://wiki.mozilla.org/WeeklyUpdates/2013-12-16 for the 2013 wrap-up.
-* Cut a [chardet release](https://github.com/erikrose/chardet/pull/11).
+* Reply to replies on https://github.com/mozilla/socorro/pull/1727.
+* See how much of a query parser I can implement by Friday.
 
 Done
 ====
