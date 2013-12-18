@@ -9,11 +9,16 @@ I work on this roughly from the bottom up.
 * https://bugzilla.mozilla.org/show_bug.cgi?id=915209
 * Can Shiva recover if you screw up and make your deploy script unrunnable?
 * Book PyCon flights.
+* Review Captain heartbeater: https://github.com/mozilla/captain/pull/21/files.
 * Blog about DXR's new region resolver, which led to valid markup for all. Link to the roadmap. Send it to communication@mozilla or stick it on https://wiki.mozilla.org/WeeklyUpdates/2013-12-16 for the 2013 wrap-up.
 * Cut a [chardet release](https://github.com/erikrose/chardet/pull/11).
 
 Done
 ====
+
+## 2013-12-18
+* Reviewed the [Shove heartbeat receiver](https://github.com/mozilla/captain/pull/21/files).
+* Implement `parallel` requests for multi-tree switching.
 
 ## 2013-12-17
 * Book PyCon hotel.
