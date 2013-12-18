@@ -18,7 +18,7 @@ Done
 ## 2013-12-17
 * Book PyCon hotel.
 * Reviewed Schalk's tree-selector patch. Helped him find the correct template vars to use.
-* Reviewed jonasac's patch to make the DXR VM install nose.
+* Reviewed and merged jonasac's patch to make the DXR VM install nose.
 * Reviewed the horrific https://github.com/mozilla/socorro/pull/1727.
 
 ## 2013-12-16
