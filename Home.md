@@ -22,7 +22,7 @@ Done
 * Merged [fix for span-inside-anchor context menus](https://github.com/mozilla/dxr/pull/211).
 * Reviewed [fix for syntax highlighting, line spacing, search bar pinning, and line wrapping](https://github.com/mozilla/dxr/pull/216).
 * Filed [bug to upgrade Vagrant on Jenkins](https://bugzilla.mozilla.org/show_bug.cgi?id=951824), which should make our test runs more reliable.
-* Implement `parallel` requests for multi-tree switching.
+* Implemented `parallel` requests for multi-tree switching.
 
 ## 2013-12-17
 * Book PyCon hotel.
