@@ -16,7 +16,7 @@ Done
 ====
 
 ## 2013-12-19
-* Reviewed abbeyj's [overriden methods patch](https://github.com/mozilla/dxr/pull/215).
+* Reviewed abbeyj's [overridden methods patch](https://github.com/mozilla/dxr/pull/215).
 * Worked on new query parser.
 
 ## 2013-12-18
