@@ -11,10 +11,13 @@ I work on this roughly from the bottom up.
 * Book PyCon flights.
 * Blog about DXR's new region resolver, which led to valid markup for all. Link to the roadmap. Send it to communication@mozilla or stick it on https://wiki.mozilla.org/WeeklyUpdates/2013-12-16 for the 2013 wrap-up.
 * Reply to replies on https://github.com/mozilla/socorro/pull/1727.
-* See how much of a query parser I can implement by Friday.
 
 Done
 ====
+
+## 2013-12-19
+* Reviewed abbeyj's [overriden methods patch](https://github.com/mozilla/dxr/pull/215).
+* Worked on new query parser.
 
 ## 2013-12-18
 * Reviewed the [Shove heartbeat receiver](https://github.com/mozilla/captain/pull/21/files) and the [Captain heartbeater](https://github.com/mozilla/captain/pull/21).
