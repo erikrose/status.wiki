@@ -18,6 +18,7 @@ Done
 ## 2013-12-19
 * Reviewed abbeyj's [overridden methods patch](https://github.com/mozilla/dxr/pull/215).
 * Worked on new query parser.
+* Interviewed an internship candidate and wrote up evaluation.
 
 ## 2013-12-18
 * Reviewed the [Shove heartbeat receiver](https://github.com/mozilla/captain/pull/21/files) and the [Captain heartbeater](https://github.com/mozilla/captain/pull/21).
