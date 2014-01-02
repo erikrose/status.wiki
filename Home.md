@@ -19,6 +19,7 @@ Done
 ## 2014-01-02
 * Finished DXR's new query parser and consequent minor refactoring of the filter machinery.
 * Reduced and filed [a trilite infinite-looping bug](https://github.com/jonasfj/trilite/issues/6).
+* Reformat and move the query language refresh design doc to https://wiki.mozilla.org/DXR_Query_Language_Refresh.
 
 ## 2013-12-19
 * Reviewed abbeyj's [overridden methods patch](https://github.com/mozilla/dxr/pull/215).
