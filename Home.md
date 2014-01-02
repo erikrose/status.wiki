@@ -11,9 +11,13 @@ I work on this roughly from the bottom up.
 * Book PyCon flights.
 * Blog about DXR's new region resolver, which led to valid markup for all. Link to the roadmap. Send it to communication@mozilla or stick it on https://wiki.mozilla.org/WeeklyUpdates/2013-12-16 for the 2013 wrap-up.
 * Reply to replies on https://github.com/mozilla/socorro/pull/1727.
+* Make sure we have sufficient UI for direct results on the ui branch.
 
 Done
 ====
+
+## 2014-01-02
+* Finished DXR's new query parser and consequent minor refactoring of the filter machinery.
 
 ## 2013-12-19
 * Reviewed abbeyj's [overridden methods patch](https://github.com/mozilla/dxr/pull/215).
