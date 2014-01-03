@@ -16,6 +16,11 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-01-03
+* Merged master into ui again, to pick up abbeyj's overrides filters.
+* Registered for Canadian border crossing for PyCon.
+* Correspondeded with jonasaf about trilite bug fixes.
+
 ## 2014-01-02
 * Finished DXR's new query parser and consequent minor refactoring of the filter machinery.
 * Reduced and filed [a trilite infinite-looping bug](https://github.com/jonasfj/trilite/issues/6).
