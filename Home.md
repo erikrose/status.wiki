@@ -18,6 +18,7 @@ Done
 
 ## 2014-01-06
 * [Chased](https://bugzilla.mozilla.org/show_bug.cgi?id=953359#c1) the DXR-not-deploying bug a bit.
+* Replied to Ehsan, who made me feel good by confirming [our roadmap is in the right direction](https://bugzilla.mozilla.org/show_bug.cgi?id=956849#c2).
 
 ## 2014-01-03
 * Merged master into ui again, to pick up abbeyj's overrides filters.
