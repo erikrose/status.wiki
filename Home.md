@@ -16,6 +16,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-01-06
+* [Chased](https://bugzilla.mozilla.org/show_bug.cgi?id=953359#c1) the DXR-not-deploying bug a bit.
+
 ## 2014-01-03
 * Merged master into ui again, to pick up abbeyj's overrides filters.
 * Registered for Canadian border crossing for PyCon.
