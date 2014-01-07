@@ -10,7 +10,6 @@ I work on this roughly from the bottom up.
 * Can Shiva recover if you screw up and make your deploy script unrunnable?
 * Book PyCon flights.
 * Blog about DXR's new region resolver, which led to valid markup for all. Link to the roadmap. Send it to communication@mozilla or stick it on https://wiki.mozilla.org/WeeklyUpdates/2013-12-16 for the 2013 wrap-up.
-* Reply to replies on https://github.com/mozilla/socorro/pull/1727.
 * Make sure we have sufficient UI for direct results on the ui branch.
 
 Done
@@ -19,6 +18,7 @@ Done
 ## 2014-01-07
 * Filed [a regression about context menus on search result paths](https://bugzilla.mozilla.org/show_bug.cgi?id=957168).
 * Updated the Webdev Extravaganza corner of the wiki for 2014. Scheduled the next meeting for next Tuesday.
+* Replied to replies on https://github.com/mozilla/socorro/pull/1727. That concludes the review.
 
 ## 2014-01-06
 * [Chased](https://bugzilla.mozilla.org/show_bug.cgi?id=953359#c1) the DXR-not-deploying bug a bit.
