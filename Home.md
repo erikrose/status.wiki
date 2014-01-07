@@ -23,6 +23,7 @@ Done
 * Replied to replies on https://github.com/mozilla/socorro/pull/1727. That concludes the review.
 * Review [filter menu alignment](https://github.com/mozilla/dxr/pull/219).
 * Talked with nrc a lot. Reviewed [his line-number pull](https://github.com/mozilla/dxr/pull/197) and talked about how to support new direct-search behaviors in the future without making all searches slower and slower due to added queries.
+* Reviewed abbeyj's patch adding support for LLVM 3.4, released today.
 
 ## 2014-01-06
 * [Chased](https://bugzilla.mozilla.org/show_bug.cgi?id=953359#c1) the DXR-not-deploying bug a bit.
