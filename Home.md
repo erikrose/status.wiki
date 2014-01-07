@@ -16,6 +16,10 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-01-07
+* Filed [a regression about context menus on search result paths](https://bugzilla.mozilla.org/show_bug.cgi?id=957168).
+* Updated the Webdev Extravaganza corner of the wiki for 2014. Scheduled the next meeting for next Tuesday.
+
 ## 2014-01-06
 * [Chased](https://bugzilla.mozilla.org/show_bug.cgi?id=953359#c1) the DXR-not-deploying bug a bit.
 * Replied to Ehsan, who made me feel good by confirming [our roadmap is in the right direction](https://bugzilla.mozilla.org/show_bug.cgi?id=956849#c2).
