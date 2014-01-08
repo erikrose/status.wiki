@@ -19,6 +19,9 @@ Done
 
 ## 2014-01-08
 * Merged [nick's line-number direct-search shortcut](https://github.com/mozilla/dxr/pull/197).
+* Merged fix for showing Switch Tree menu when only one tree.
+* Gave Lonnen feedback on [Socorro build process changes](https://github.com/mozilla/socorro/pull/1773).
+* Came up with an expedient solution to [macro multiple-entry bug](https://bugzilla.mozilla.org/show_bug.cgi?id=956855).
 
 ## 2014-01-07
 * Filed [a regression about context menus on search result paths](https://bugzilla.mozilla.org/show_bug.cgi?id=957168).
