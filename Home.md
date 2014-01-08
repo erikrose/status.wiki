@@ -17,6 +17,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-01-08
+* Merged [nick's line-number direct-search shortcut](https://github.com/mozilla/dxr/pull/197).
+
 ## 2014-01-07
 * Filed [a regression about context menus on search result paths](https://bugzilla.mozilla.org/show_bug.cgi?id=957168).
 * Updated the Webdev Extravaganza corner of the wiki for 2014. Scheduled the next meeting for next Tuesday.
