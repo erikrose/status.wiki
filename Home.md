@@ -17,6 +17,41 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-01-09
+* Planned a way to verifiably install a repeatable set of node modules in production.
+* Requested npm be installed on the DXR admin node.
+
+## Highlights Since 2013-12-06
+### DXR ###
+* Launched [DXR case-insensitive searching](https://bugzilla.mozilla.org/show_bug.cgi?id=813524)!
+* Results now show in alphabetical order by path rather than in random order.
+* Lots of UI-branch progress:
+ * top-of-tree link (schalk)
+ * within-file nav panel (schalk)
+ * lots of cosmetics (schalk)
+ * [Rewrote result-fetch polling](https://github.com/mozilla/dxr/commit/36b5413aecaacc0e212debe7c7a5432b644a499b).
+ * Restoration of the context menu (schalk)
+ * Restoration of line highlighting (schalk)
+* Merged [fix for span-inside-anchor context menus](https://github.com/mozilla/dxr/pull/211).
+* Support non-utf-8 encodings of source files. (abbeyj)
+* Expose values of constants in a mouseover. (abbeyj)
+* Merged [JS preprocessor syntax coloring](https://github.com/mozilla/dxr/pull/195).
+* Filed [bug to upgrade Vagrant on Jenkins](https://bugzilla.mozilla.org/show_bug.cgi?id=951824), which has made our test runs much more reliable.
+* Implemented `parallel` controller for multi-tree switching.
+* Introduce `override` and `overridden` queries. (abbeyj)
+* Implemented an actual parser for queries. Design doc: https://wiki.mozilla.org/DXR_Query_Language_Refresh. Consequently refactored a lot of the filter machinery.
+* Reduced and filed [a trilite infinite-looping bug](https://github.com/jonasfj/trilite/issues/6). Then Jonas fixed it.
+* [Chased](https://bugzilla.mozilla.org/show_bug.cgi?id=953359#c1) the DXR-not-deploying bug a bit. Now it's fixed, thanks to fubar.
+* We are [on a user-pleasing path]((https://bugzilla.mozilla.org/show_bug.cgi?id=956849#c2)) with our line-based query plans.
+* Support the just-released LLVM 3.4. (abbeyj)
+* Merged [nick's line-number direct-search shortcut](https://github.com/mozilla/dxr/pull/197).
+* Came up with an expedient solution to [macro multiple-entry bug](https://bugzilla.mozilla.org/show_bug.cgi?id=956855).
+
+### Socorro and Shove ###
+* Reviewed the humongous [Socorro ES auto-emailer rewrite](https://github.com/mozilla/socorro/pull/1727).
+* Reviewed the [Shove heartbeat receiver](https://github.com/mozilla/captain/pull/21/files) and the [Captain heartbeater](https://github.com/mozilla/captain/pull/21).
+* Gave Lonnen feedback on [Socorro build process changes](https://github.com/mozilla/socorro/pull/1773).
+
 ## 2014-01-08
 * Merged [nick's line-number direct-search shortcut](https://github.com/mozilla/dxr/pull/197).
 * Merged fix for showing Switch Tree menu when only one tree.
@@ -112,6 +147,8 @@ Done
 ## 2013-12-06
 * Implemented [trilite case-insensitive matching](https://github.com/jonasfj/trilite/pull/5)! To do: bench it on something huge.
 * Reviewed a Schalk style patch.
+
+
 
 ## Weekly Highlights
 * Started work on case-insensitive free-text matching.
