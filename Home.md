@@ -14,6 +14,7 @@ I work on this roughly from the bottom up.
 * Make sure we have sufficient UI for direct results on the ui branch.
 * [Dynamically generate filter menu](https://bugzilla.mozilla.org/show_bug.cgi?id=956362).
 * [Add description field to trees, and put it in the Switch Tree menu](https://bugzilla.mozilla.org/show_bug.cgi?id=951462).
+* The necessary config to constitute TreeConfig objects isn't around at request time. Figure out what to do about that (unify the whole config subsystem?) and do it so the search view can build a Switch Tree menu.
 
 Done
 ====
