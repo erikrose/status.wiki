@@ -2,6 +2,7 @@ To do
 =====
 I work on this roughly from the bottom up.
 
+* Maybe unify config files (or formats, at least), and then we can make make_app() work during the build process, and then we can use url_for() everywhere instead of cobbling together our own paths.
 * Write a failing test against some kind of playground environment to expose Thrift failures. Once that's failing, we can do experiments to figure out what's wrong. We can probably get Thrift installed on Mango, another HBase cluster. Whose fault is it? Zeus? Python? Java? [Q4]
 * [Revise DXR's plugin API to require less boilerplate and fewer singletons](https://bugzilla.mozilla.org/show_bug.cgi?id=883363).
 * [DXR title and URL updating](https://github.com/mozilla/dxr/pull/147)
