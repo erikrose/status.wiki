@@ -18,6 +18,10 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-01-10
+* Factored repeated Switch Tree menu out of file and folder listings. Removed an unused copy from layout.html.
+* Tweaked a little JS.
+
 ## 2014-01-09
 * Planned a way to verifiably install a repeatable set of node modules in production. (There's this lousy "scripts" directive that allows for arbitrary code execution at install time: https://npmjs.org/doc/misc/npm-scripts.html. So mere post-installation hash validation won't work. However, npm caches all downloaded packages in ~/.npm, so we're actually vulnerable to malicious package sources only the first time we fetch them. From then on, everything just comes off the local disk, and nothing even hits the network. It may be good enough.)
 * Requested npm be installed on the DXR admin node.
