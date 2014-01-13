@@ -20,6 +20,7 @@ Done
 ====
 
 ## 2014-01-13
+* Cleaned up after 10.9 update over the weekend. Upgraded Vagrant and Virtualbox, and that seemed to do it.
 * Reviewed [infinite scrolling](https://github.com/mozilla/dxr/pull/224).
 
 ## 2014-01-10
