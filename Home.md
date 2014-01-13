@@ -19,6 +19,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-01-13
+* Reviewed [infinite scrolling](https://github.com/mozilla/dxr/pull/224).
+
 ## 2014-01-10
 * Factored repeated Switch Tree menu out of file and folder listings. Removed an unused copy from layout.html.
 * Tweaked a little JS.
