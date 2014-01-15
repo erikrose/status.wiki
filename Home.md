@@ -21,6 +21,8 @@ Done
 
 ## 2014-01-14
 * Another round of review for [infinite scrolling](https://github.com/mozilla/dxr/pull/224)
+* [Stop repeating the markup for the Switch Tree menu 4 times.](https://github.com/mozilla/dxr/commit/fa2a81a10cde03d9fb9332967ad6960ee2257464)
+* Merge [fix for a NameError when a plugin is erroneously both enabled and disabled](https://github.com/mozilla/dxr/pull/225).
 
 ## 2014-01-13
 * Cleaned up after 10.9 update over the weekend. Upgraded Vagrant and Virtualbox, and that seemed to do it.
