@@ -19,6 +19,10 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-01-15
+* Reviewed [direct-result-link patch](https://github.com/mozilla/dxr/pull/227).
+* Remediated bad merge of grunt patch.
+
 ## 2014-01-14
 * Another 2 rounds of review for [infinite scrolling](https://github.com/mozilla/dxr/pull/224). Merged!
 * [Stop repeating the markup for the Switch Tree menu 4 times.](https://github.com/mozilla/dxr/commit/fa2a81a10cde03d9fb9332967ad6960ee2257464)
