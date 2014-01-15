@@ -20,7 +20,7 @@ Done
 ====
 
 ## 2014-01-14
-* Another round of review for [infinite scrolling](https://github.com/mozilla/dxr/pull/224)
+* Another 2 rounds of review for [infinite scrolling](https://github.com/mozilla/dxr/pull/224). Merged!
 * [Stop repeating the markup for the Switch Tree menu 4 times.](https://github.com/mozilla/dxr/commit/fa2a81a10cde03d9fb9332967ad6960ee2257464)
 * Merge [fix for a NameError when a plugin is erroneously both enabled and disabled](https://github.com/mozilla/dxr/pull/225).
 * Noted bugs in the UI branch about [direct results](https://bugzilla.mozilla.org/show_bug.cgi?id=959858) and [state squirreling](https://bugzilla.mozilla.org/show_bug.cgi?id=959756).
