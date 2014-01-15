@@ -22,6 +22,7 @@ Done
 ## 2014-01-15
 * Reviewed [direct-result-link patch](https://github.com/mozilla/dxr/pull/227).
 * Remediated bad merge of grunt patch.
+* Reviewed [Socorro patch to no longer limit to 10 results in auto emails](https://github.com/mozilla/socorro/pull/1796).
 
 ## 2014-01-14
 * Another 2 rounds of review for [infinite scrolling](https://github.com/mozilla/dxr/pull/224). Merged!
