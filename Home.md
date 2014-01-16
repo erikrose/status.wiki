@@ -24,9 +24,9 @@ Done
 * Factored out 5 repeats of the Switch Tree menu markup. Unify client- and server-side template folders. Removed the last vestiges of custom-template support, simplifying config system.
 * Supported nrc's work on Rust analysis.
 * Reviewed and merged:
-** Infinite scrolling
-** Distinguishing between identically named functions in different anonymous namespaces
-** Fix for a NameError when a plugin is erroneously both enabled and disabled
+ * Infinite scrolling
+ * Distinguishing between identically named functions in different anonymous namespaces
+ * Fix for a NameError when a plugin is erroneously both enabled and disabled
 
 ## 2014-01-15
 * Reviewed [direct-result-link patch](https://github.com/mozilla/dxr/pull/227).
