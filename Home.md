@@ -19,6 +19,10 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-01-16
+* Gave Laura my old ES preso files so we can jam on them later.
+* Wrote a DXR blog article.
+
 ## Weekly Highlights
 * Figured out what to do with npm modules. They're 21MB, so I'd rather not check them into the tree; that would triple its size. Figured out how to install them from a repo reasonably repeatably in production.
 * Factored out 5 repeats of the Switch Tree menu markup. Unify client- and server-side template folders. Removed the last vestiges of custom-template support, simplifying config system.
