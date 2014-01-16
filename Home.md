@@ -21,7 +21,7 @@ Done
 
 ## 2014-01-16
 * Gave Laura my old ES preso files so we can jam on them later.
-* Wrote a DXR blog article.
+* Wrote [a DXR blog article](https://blog.mozilla.org/webdev/2014/01/16/dxr-gets-more-correct-less-case-sensitive/).
 
 ## Weekly Highlights
 * Figured out what to do with npm modules. They're 21MB, so I'd rather not check them into the tree; that would triple its size. Figured out how to install them from a repo reasonably repeatably in production.
