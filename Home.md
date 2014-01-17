@@ -21,6 +21,7 @@ Done
 ## 2014-01-17
 * Did a surprise interview.
 * Added description to Switch Tree menu.
+* Pinned all the npm dependencies.
 
 ## 2014-01-16
 * Gave Laura my old ES preso files so we can jam on them later.
