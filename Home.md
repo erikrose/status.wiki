@@ -19,6 +19,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-01-17
+* Did a surprise interview.
+
 ## 2014-01-16
 * Gave Laura my old ES preso files so we can jam on them later.
 * Wrote [a DXR blog article](https://blog.mozilla.org/webdev/2014/01/16/dxr-gets-more-correct-less-case-sensitive/).
