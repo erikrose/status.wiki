@@ -20,6 +20,7 @@ Done
 ## 2014-01-23
 * Worked on OSCON proposal with Laura.
 * Reviewed [a django-tidings fix for Django 1.5](https://github.com/erikrose/django-tidings/pull/18).
+* Reviewed [results contextual menu PR](https://github.com/mozilla/dxr/pull/229).
 
 ## 2014-01-20 through 2014-01-22
 * DashCon. Learned some D3. Redesigned visualization of arewestableyet.com. Invented re-leveling stream graphs with Mythmon.
