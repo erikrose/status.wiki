@@ -18,6 +18,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-01-20 through 2014-01-22
+* DashCon. Learned some D3. Redesigned visualization of arewestableyet.com. Invented re-leveling stream graphs with Mythmon.
+
 ## 2014-01-17
 * Did a surprise interview.
 * Added description to Switch Tree menu.
