@@ -13,10 +13,13 @@ I work on this roughly from the bottom up.
 * Blog about DXR's new region resolver, which led to valid markup for all. Link to the roadmap. Send it to communication@mozilla or stick it on https://wiki.mozilla.org/WeeklyUpdates/2013-12-16 for the 2013 wrap-up.
 * Make sure we have sufficient UI for direct results on the ui branch.
 * [Dynamically generate filter menu](https://bugzilla.mozilla.org/show_bug.cgi?id=956362).
-* [Add description field to trees, and put it in the Switch Tree menu](https://bugzilla.mozilla.org/show_bug.cgi?id=951462).
 
 Done
 ====
+
+## 2014-01-23
+* Worked on OSCON proposal with Laura.
+* Reviewed [a django-tidings fix for Django 1.5](https://github.com/erikrose/django-tidings/pull/18).
 
 ## 2014-01-20 through 2014-01-22
 * DashCon. Learned some D3. Redesigned visualization of arewestableyet.com. Invented re-leveling stream graphs with Mythmon.
