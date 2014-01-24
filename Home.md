@@ -17,6 +17,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-01-24
+* [Made entire rows of folder-contents tables clickable](https://github.com/erikrose/dxr/commit/a440db92fc7ce865a58df9e647d82522316d130f) so hover highlight isn't misleading. That was harder than it looks.
+
 ## 2014-01-23
 * Worked on OSCON proposal with Laura.
 * Reviewed [a django-tidings fix for Django 1.5](https://github.com/erikrose/django-tidings/pull/18).
