@@ -20,6 +20,7 @@ Done
 ## 2014-01-27
 * Review [history-pushing for search-as-you-type](https://github.com/mozilla/dxr/pull/232). Suggested a dwell delay.
 * Landed [my UX polishings](https://github.com/mozilla/dxr/pull/231) and made some more.
+* Diagnosed and filed stage instance build failure. Stage should be working again in 2 hours. Fubar also increased the frequency of the builds to every 6 hours.
 
 ## 2014-01-24
 * [Made entire rows of folder-contents tables clickable](https://github.com/erikrose/dxr/commit/a440db92fc7ce865a58df9e647d82522316d130f) so hover highlight isn't misleading. That was harder than it looks.
