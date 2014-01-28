@@ -19,6 +19,7 @@ Done
 
 ## 2014-01-28
 * Fixed index controller to tolerate new dict-like tree config.
+* Review https://github.com/mozilla/dxr/pull/229 again.
 
 ## 2014-01-27
 * Review [history-pushing for search-as-you-type](https://github.com/mozilla/dxr/pull/232). Suggested a dwell delay.
