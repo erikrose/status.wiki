@@ -17,6 +17,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-01-28
+* Fixed index controller to tolerate new dict-like tree config.
+
 ## 2014-01-27
 * Review [history-pushing for search-as-you-type](https://github.com/mozilla/dxr/pull/232). Suggested a dwell delay.
 * Landed [my UX polishings](https://github.com/mozilla/dxr/pull/231) and made some more.
