@@ -17,6 +17,11 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-01-29
+* Much UI polish. Such usabilty. Wow.
+* Reviewed https://github.com/mozilla/dxr/pull/229 again again. Got it merged.
+* Seth Fowler wants to contribute. He's rewriting our indexing pipeline to use a local socket instead of blowing out GB of CSVs. That will let us build our SQL DB in parallel with running clang, saving indexing time.
+
 ## 2014-01-28
 * Fixed index controller to tolerate new dict-like tree config.
 * Review https://github.com/mozilla/dxr/pull/229 again.
