@@ -17,6 +17,16 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## Weekly Highlights
+* New [DXR blog article](https://blog.mozilla.org/webdev/2014/01/16/dxr-gets-more-correct-less-case-sensitive/).
+* Preparing to take UI branch live:
+ * Added description to config and Switch Tree menu. Request-time trees key is now dict-like.
+ * Restore context menus in search results. (Schalk)
+ * [Made entire rows of folder-contents tables clickable](https://github.com/erikrose/dxr/commit/a440db92fc7ce865a58df9e647d82522316d130f) so hover highlight isn't misleading. That was harder than it looks.
+ * Diagnosed and filed stage instance build failure. Fubar also increased the frequency of the builds to every 6 hours.
+ * Made many, many [UX polishings](https://github.com/mozilla/dxr/pull/231), far beyond that link. Redid color scheme. Condensed code. 
+ * Tons of ticket gardening. [Many](https://bugzilla.mozilla.org/show_bug.cgi?id=965522) [UI](https://bugzilla.mozilla.org/show_bug.cgi?id=965665) [nits](https://bugzilla.mozilla.org/show_bug.cgi?id=965652) [filed](https://bugzilla.mozilla.org/show_bug.cgi?id=965650).
+
 ## 2014-01-29
 * Tons of ticket gardening. [Many](https://bugzilla.mozilla.org/show_bug.cgi?id=965522) [UI](https://bugzilla.mozilla.org/show_bug.cgi?id=965665) [nits](https://bugzilla.mozilla.org/show_bug.cgi?id=965652) [filed](https://bugzilla.mozilla.org/show_bug.cgi?id=965650).
 * Did QA on the UI branch. Found some [blockers](https://bugzilla.mozilla.org/show_bug.cgi?id=965659).
