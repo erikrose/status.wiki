@@ -18,6 +18,8 @@ Done
 ====
 
 ## 2014-01-29
+* Tons of ticket gardening. [Many](https://bugzilla.mozilla.org/show_bug.cgi?id=965522) [UI](https://bugzilla.mozilla.org/show_bug.cgi?id=965665) [nits](https://bugzilla.mozilla.org/show_bug.cgi?id=965652) [filed](https://bugzilla.mozilla.org/show_bug.cgi?id=965650).
+* Did QA on the UI branch. Found some [blockers](https://bugzilla.mozilla.org/show_bug.cgi?id=965659).
 * Much UI polish. Such usabilty. Wow.
 * Reviewed https://github.com/mozilla/dxr/pull/229 again again. Got it merged.
 * Seth Fowler wants to contribute. He's rewriting our indexing pipeline to use a local socket instead of blowing out GB of CSVs. That will let us build our SQL DB in parallel with running clang, saving indexing time.
