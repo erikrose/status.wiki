@@ -22,7 +22,8 @@ Done
 * Did QA on the UI branch. Found some [blockers](https://bugzilla.mozilla.org/show_bug.cgi?id=965659).
 * Much UI polish. Such usabilty. Wow.
 * Reviewed https://github.com/mozilla/dxr/pull/229 again again. Got it merged.
-* Seth Fowler wants to contribute. He's rewriting our indexing pipeline to use a local socket instead of blowing out GB of CSVs. That will let us build our SQL DB in parallel with running clang, saving indexing time.
+* Seth Fowler wants to contribute. He's rewriting our indexing pipeline to use a local socket instead of blowing out GB of CSVs. That will let us build our SQL DB in parallel with running clang, saving indexing time. He also has incremental builds working in his own indexing project.
+* Warned fubar that more trees are coming within a week.
 
 ## 2014-01-28
 * Fixed index controller to tolerate new dict-like tree config.
