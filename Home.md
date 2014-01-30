@@ -17,6 +17,10 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-01-30
+* Reviewed [anchor-showing](https://github.com/mozilla/dxr/pull/233).
+* 2 intern interviews
+
 ## Weekly Highlights
 * New [DXR blog article](https://blog.mozilla.org/webdev/2014/01/16/dxr-gets-more-correct-less-case-sensitive/).
 * Preparing to take UI branch live:
