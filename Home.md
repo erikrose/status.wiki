@@ -20,6 +20,7 @@ Done
 ## 2014-01-30
 * Reviewed [anchor-showing](https://github.com/mozilla/dxr/pull/233).
 * 2 intern interviews
+* Submitted OSCON tutorial proposal with Laura.
 
 ## Weekly Highlights
 * New [DXR blog article](https://blog.mozilla.org/webdev/2014/01/16/dxr-gets-more-correct-less-case-sensitive/).
