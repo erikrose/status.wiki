@@ -19,6 +19,7 @@ Done
 
 ## 2014-01-31
 * Reviewed the [URL-update-on-search pull](https://github.com/mozilla/dxr/pull/232), finding an infinite load loop.
+* Re-reviewed [anchor-scrolling-into-view patch](https://github.com/mozilla/dxr/pull/233).
 
 ## 2014-01-30
 * Reviewed [anchor-showing](https://github.com/mozilla/dxr/pull/233).
