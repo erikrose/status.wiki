@@ -19,6 +19,7 @@ Done
 
 ## 2014-02-03
 * Reviewed, patched, and merged nrc's [URL-updating-as-you-type patch](https://github.com/mozilla/dxr/pull/232). That fixes 2 old bugs. Woohoo!
+* Finished Filters menu. Figured out what all the filters do and write one-liner docs for the menu.
 
 ## 2014-01-31
 * Reviewed the [URL-update-on-search pull](https://github.com/mozilla/dxr/pull/232), finding an infinite load loop.
