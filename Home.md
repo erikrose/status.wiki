@@ -12,7 +12,6 @@ I work on this roughly from the bottom up.
 * Book PyCon flights.
 * Blog about DXR's new region resolver, which led to valid markup for all. Link to the roadmap. Send it to communication@mozilla or stick it on https://wiki.mozilla.org/WeeklyUpdates/2013-12-16 for the 2013 wrap-up.
 * Make sure we have sufficient UI for direct results on the ui branch.
-* [Dynamically generate filter menu](https://bugzilla.mozilla.org/show_bug.cgi?id=956362).
 
 Done
 ====
