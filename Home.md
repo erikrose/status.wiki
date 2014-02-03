@@ -25,6 +25,7 @@ Done
 * Re-reviewed [anchor-scrolling-into-view patch](https://github.com/mozilla/dxr/pull/233).
 * Reviewed other things.
 * Got the Filters menu generating dynamically. Next, writing a one-liner doc for each filter.
+* The Filters menu shouldn't have checkmarks. Removed them.
 
 ## 2014-01-30
 * Reviewed [anchor-showing](https://github.com/mozilla/dxr/pull/233).
