@@ -22,6 +22,8 @@ Done
 * [Finished Filters menu](https://github.com/mozilla/dxr/commit/c3d53bfeefec007430ad9d41d756f7471ce8c029). Figured out what all the filters do and write one-liner docs for the menu.
 * [Restyled the menus](https://github.com/mozilla/dxr/commit/3bb968a887668a350b9390f303a1fc2770dc55ba).
 * [Reordered the filters for easier use](https://github.com/mozilla/dxr/commit/13374184bed9bd4a60a5c5a7d00328d1af987c4f).
+* Turned off autocomplete in the search field. It was obscuring search-as-you-type results.
+* Gave the case-sensitivity checkbox an accesskey.
 
 ## 2014-01-31
 * Reviewed the [URL-update-on-search pull](https://github.com/mozilla/dxr/pull/232), finding an infinite load loop.
