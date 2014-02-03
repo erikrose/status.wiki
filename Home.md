@@ -17,6 +17,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-02-03
+* Reviewed, patched, and merged nrc's [URL-updating-as-you-type patch](https://github.com/mozilla/dxr/pull/232). That fixes 2 old bugs. Woohoo!
+
 ## 2014-01-31
 * Reviewed the [URL-update-on-search pull](https://github.com/mozilla/dxr/pull/232), finding an infinite load loop.
 * Re-reviewed [anchor-scrolling-into-view patch](https://github.com/mozilla/dxr/pull/233).
