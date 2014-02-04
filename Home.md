@@ -9,7 +9,6 @@ I work on this roughly from the bottom up.
 * https://bugzilla.mozilla.org/show_bug.cgi?id=915209
 * Can Shiva recover if you screw up and make your deploy script unrunnable?
 * Book PyCon flights.
-* Release peep 0.9.
 * Make sure we have sufficient UI for direct results on the ui branch.
 
 Done
@@ -19,6 +18,7 @@ Done
 * Researched how to repeatably install Node dependencies. Found [lockdown](https://github.com/mozilla/npm-lockdown), which the Identity team wrote.
 * Start using peep for deployment.
 * [Remove Python 2.6 setup](https://bugzilla.mozilla.org/show_bug.cgi?id=829854) from the Vagrant box, mostly just as an arbitrary commit to test the new peep-based deployment.
+* Released [peep 0.9](https://pypi.python.org/pypi/peep/).
 
 ## 2014-02-03
 * Reviewed, patched, and merged nrc's [URL-updating-as-you-type patch](https://github.com/mozilla/dxr/pull/232). That fixes 2 old bugs. Woohoo!
