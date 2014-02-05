@@ -17,6 +17,7 @@ Done
 
 ## 2014-02-05
 * Reviewed [first-line-checkbox](https://github.com/mozilla/dxr/pull/235) patch.
+* Designed [a place to put error messages](https://people.mozilla.org/~erose/error-bubble.png) and a spinner.
 
 ## 2014-02-04
 * Researched how to repeatably install Node dependencies. Found [lockdown](https://github.com/mozilla/npm-lockdown), which the Identity team wrote.
