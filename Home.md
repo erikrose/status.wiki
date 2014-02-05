@@ -15,6 +15,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-02-05
+* Reviewed [first-line-checkbox](https://github.com/mozilla/dxr/pull/235) patch.
+
 ## 2014-02-04
 * Researched how to repeatably install Node dependencies. Found [lockdown](https://github.com/mozilla/npm-lockdown), which the Identity team wrote.
 * Start using peep for deployment.
