@@ -15,6 +15,12 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-02-06
+* Merged [Lonnen's Vagrant compatibility patch](https://github.com/mozilla/dxr/pull/237).
+* Approved Schalk's [single-line-layout patch](https://github.com/mozilla/dxr/pull/235).
+* Approved Schalk's menu-scrolling patch.
+* Chased Vagrant/Saucy misbehavior all over the map. Finally gave up, checked the compiled nunjucks templates into source control, and pushed that. So we'll need to remember to recompile manually after changing HTML for awhile, and we'll need to install npm, the node modules, and run `grunt precompile` on the host machine, because the guest is too old. Onward we go, right through the crash barriers!
+
 # Weekly Highlights
 * Interviews galore
 * Reviewed a dozen things
@@ -25,11 +31,6 @@ Done
 * Researched how to repeatably install Node dependencies. Found [lockdown](https://github.com/mozilla/npm-lockdown), which the Identity team wrote. Set it up on the VM.
 * Redid most of our VM and CI infra so we can deploy this npm stuff.
 * Designed [a place to put error messages](https://people.mozilla.org/~erose/error-bubble.png) and a spinner.
-
-## 2014-02-06
-* Merged [Lonnen's Vagrant compatibility patch](https://github.com/mozilla/dxr/pull/237).
-* Approved Schalk's [single-line-layout patch](https://github.com/mozilla/dxr/pull/235).
-* Approved Schalk's menu-scrolling patch.
 
 ## 2014-02-05
 * Reviewed [first-line-checkbox](https://github.com/mozilla/dxr/pull/235) patch.
