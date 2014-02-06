@@ -15,9 +15,28 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-02-06
+* Merged [Lonnen's Vagrant compatibility patch](https://github.com/mozilla/dxr/pull/237).
+* Approved Schalk's [single-line-layout patch](https://github.com/mozilla/dxr/pull/235).
+
 ## 2014-02-05
 * Reviewed [first-line-checkbox](https://github.com/mozilla/dxr/pull/235) patch.
 * Designed [a place to put error messages](https://people.mozilla.org/~erose/error-bubble.png) and a spinner.
+* Beat the tar out of https://github.com/mozilla/dxr/pull/234 cum https://github.com/mozilla/dxr/pull/236. Shaved a dozen yaks:
+ * Nunjucks does sync calls if you don't compile your templates, causing us to lose keystrokes in the query field.
+ * The template compiler needs Grunt to run it.
+ * Grunt is 32MB of npm packages and needs to be fetched securely at deploy time, so we need npm-lockdown.
+ * Grunt needs a newer node than is available on our Vagrant box's OS.
+ * A newer OS on the Vagrant box no longer works with the LLVM we've been downloading.
+ * Puppet freezes when doing `vagrant up` in the new OS.
+ * So now we have...
+  * Template compilation at deploy time
+  * npm support in the makefile and deploy script
+  * npm-lockdown to authenticate the npm downloads
+  * Saucy on the Vagrant VM, complete with stock LLVM and clang packages
+  * LLVM and clang 3.3 (up from 3.2)
+  * Use of peep rather than pip on the VM
+  * Simple, shell-script-based provisioning on the VM instead of a Puppet setup 3 times as long
 
 ## 2014-02-04
 * Researched how to repeatably install Node dependencies. Found [lockdown](https://github.com/mozilla/npm-lockdown), which the Identity team wrote.
