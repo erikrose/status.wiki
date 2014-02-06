@@ -15,9 +15,21 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+# Weekly Highlights
+* Interviews galore
+* Reviewed a dozen things
+* Made the Filters menu, documented all the filters
+* Start using peep for deployment.
+* Released [peep 0.9](https://pypi.python.org/pypi/peep/).
+* Fixed many UI bugs.
+* Researched how to repeatably install Node dependencies. Found [lockdown](https://github.com/mozilla/npm-lockdown), which the Identity team wrote. Set it up on the VM.
+* Redid most of our VM and CI infra so we can deploy this npm stuff.
+* Designed [a place to put error messages](https://people.mozilla.org/~erose/error-bubble.png) and a spinner.
+
 ## 2014-02-06
 * Merged [Lonnen's Vagrant compatibility patch](https://github.com/mozilla/dxr/pull/237).
 * Approved Schalk's [single-line-layout patch](https://github.com/mozilla/dxr/pull/235).
+* Approved Schalk's menu-scrolling patch.
 
 ## 2014-02-05
 * Reviewed [first-line-checkbox](https://github.com/mozilla/dxr/pull/235) patch.
