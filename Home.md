@@ -9,8 +9,6 @@ I work on this roughly from the bottom up.
 * https://bugzilla.mozilla.org/show_bug.cgi?id=915209
 * Can Shiva recover if you screw up and make your deploy script unrunnable?
 * Book PyCon flights.
-* Make sure we have sufficient UI for direct results on the ui branch.
-* See if we eat search keystrokes on Release.
 
 Done
 ====
