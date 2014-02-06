@@ -30,13 +30,13 @@ Done
  * A newer OS on the Vagrant box no longer works with the LLVM we've been downloading.
  * Puppet freezes when doing `vagrant up` in the new OS.
  * So now we have...
-  * Template compilation at deploy time
-  * npm support in the makefile and deploy script
-  * npm-lockdown to authenticate the npm downloads
-  * Saucy on the Vagrant VM, complete with stock LLVM and clang packages
-  * LLVM and clang 3.3 (up from 3.2)
-  * Use of peep rather than pip on the VM
-  * Simple, shell-script-based provisioning on the VM instead of a Puppet setup 3 times as long
+    * Template compilation at deploy time
+    * npm support in the makefile and deploy script
+    * npm-lockdown to authenticate the npm downloads
+    * Saucy on the Vagrant VM, complete with stock LLVM and clang packages
+    * LLVM and clang 3.3 (up from 3.2)
+    * Use of peep rather than pip on the VM
+    * Simple, shell-script-based provisioning on the VM instead of a Puppet setup 3 times as long
 
 ## 2014-02-04
 * Researched how to repeatably install Node dependencies. Found [lockdown](https://github.com/mozilla/npm-lockdown), which the Identity team wrote.
