@@ -15,6 +15,7 @@ Done
 
 ## 2014-02-07
 * Wrote [a release announcement for the DXR UI branch](https://blog.mozilla.org/webdev/2014/02/07/dxr-gets-a-huge-ui-refresh/)!
+* Tagged a bunch of bugs "easy" to handle the influx of new contribs after the big release.
 
 ## 2014-02-06
 * Merged [Lonnen's Vagrant compatibility patch](https://github.com/mozilla/dxr/pull/237).
