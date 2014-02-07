@@ -13,11 +13,15 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-02-07
+* Wrote [a release announcement for the DXR UI branch](https://blog.mozilla.org/webdev/2014/02/07/dxr-gets-a-huge-ui-refresh/)!
+
 ## 2014-02-06
 * Merged [Lonnen's Vagrant compatibility patch](https://github.com/mozilla/dxr/pull/237).
 * Approved Schalk's [single-line-layout patch](https://github.com/mozilla/dxr/pull/235).
 * Approved Schalk's menu-scrolling patch.
 * Chased Vagrant/Saucy misbehavior all over the map. Finally gave up, checked the compiled nunjucks templates into source control, and pushed that. So we'll need to remember to recompile manually after changing HTML for awhile, and we'll need to install npm, the node modules, and run `grunt precompile` on the host machine, because the guest is too old. Onward we go, right through the crash barriers!
+* Push UI branch into production!
 
 # Weekly Highlights
 * Interviews galore
