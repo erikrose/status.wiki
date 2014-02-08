@@ -19,6 +19,7 @@ Done
 * Added a spinner to indicate when a search request is in progress.
 * Keep the Filters menu from falling out of the query field when the window is narrower than 320px.
 * Merge filters.html with layout.html. That's the only place it's used.
+* Noticed at 2am that the root page of DXR was redirecting to a 404 due to a bad config file. Burrowed into the server and fixed that.
 
 ## 2014-02-06
 * Merged [Lonnen's Vagrant compatibility patch](https://github.com/mozilla/dxr/pull/237).
