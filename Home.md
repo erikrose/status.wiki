@@ -17,6 +17,7 @@ Done
 * Crossed out finished items on https://wiki.mozilla.org/DXR_UI_Refresh, in preparation for making new roadmap.
 * Talked to fubar about Switch Tree menu and keeping serial builds for now.
 * Reviewed and merged [plugins-from-env-var patch](https://github.com/mozilla/dxr/pull/240).
+* Reviewed and merged [case-sensitive context menu search](https://github.com/mozilla/dxr/pull/241).
 
 ## 2014-02-08
 * Added a spinner to indicate when a search request is in progress.
