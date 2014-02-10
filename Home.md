@@ -13,6 +13,11 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-02-10
+* Crossed out finished items on https://wiki.mozilla.org/DXR_UI_Refresh, in preparation for making new roadmap.
+* Talked to fubar about Switch Tree menu and keeping serial builds for now.
+* Reviewed and merged [plugins-from-env-var patch](https://github.com/mozilla/dxr/pull/240).
+
 ## 2014-02-08
 * Added a spinner to indicate when a search request is in progress.
 * Keep the Filters menu from falling out of the query field when the window is narrower than 320px.
