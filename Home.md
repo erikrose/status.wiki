@@ -19,6 +19,8 @@ Done
 * Reviewed and merged [plugins-from-env-var patch](https://github.com/mozilla/dxr/pull/240).
 * Reviewed and merged [case-sensitive context menu search](https://github.com/mozilla/dxr/pull/241).
 * [Stop wrapping search-result lines](https://bugzilla.mozilla.org/show_bug.cgi?id=968368).
+* Do nav panel hiding (and showing) server-side, which means we no longer have to wait for the whole page to draw to see the nav. Speed up the open/close transitions as well. Remove some unnecessary code.
+* Make ARIA attrs actually update.
 
 ## 2014-02-08
 * Added a spinner to indicate when a search request is in progress.
