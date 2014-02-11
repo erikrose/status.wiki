@@ -14,7 +14,7 @@ Done
 ====
 
 ## 2014-02-11
-* It looks like my work on the nav pane yesterday accidentally fixed some of https://bugzilla.mozilla.org/show_bug.cgi?id=965659. Huh.
+* It looks like my work on the nav pane yesterday accidentally fixed [the nav pane](https://bugzilla.mozilla.org/show_bug.cgi?id=965659). Told Taras.
 * Reviewed patch saving the value of the case-sensitive checkbox from page load to page load.
 * Fix bug wherein nav panel couldn't be fully collapsed.
 * Now you can copy and paste code out of file views without skipped lines creeping in.
@@ -23,7 +23,6 @@ Done
 * Made the [DXR roadmap](https://wiki.mozilla.org/DXR_Roadmap).
 * [Responded to Reed](https://groups.google.com/d/msg/mozilla.dev.platform/_c4LkMm_CLQ/p1ggJdxHbf8J).
 * Don't let long query text get hidden behind the Filters menu or the spinner.
-* Looks like I accidentally fixed [the nav pane](https://bugzilla.mozilla.org/show_bug.cgi?id=965659) yesterday. Told Taras.
 
 ## 2014-02-10
 * Crossed out finished items on https://wiki.mozilla.org/DXR_UI_Refresh, in preparation for making new roadmap.
