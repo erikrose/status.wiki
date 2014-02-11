@@ -21,6 +21,7 @@ Done
 * Make alignment of line numbers and lines of code more elegant. It was really a mess, and it's amazing it worked at all. Tighten up line height in file views a little, too.
 * Chased [nav pane missing links](https://bugzilla.mozilla.org/show_bug.cgi?id=965659).
 * Made the [DXR roadmap](https://wiki.mozilla.org/DXR_Roadmap).
+* Don't let long query text get hidden behind the Filters menu or the spinner.
 
 ## 2014-02-10
 * Crossed out finished items on https://wiki.mozilla.org/DXR_UI_Refresh, in preparation for making new roadmap.
