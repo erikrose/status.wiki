@@ -13,6 +13,15 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-02-11
+* It looks like my work on the nav pane yesterday accidentally fixed some of https://bugzilla.mozilla.org/show_bug.cgi?id=965659. Huh.
+* Reviewed patch saving the value of the case-sensitive checkbox from page load to page load.
+* Fix bug wherein nav panel couldn't be fully collapsed.
+* Now you can copy and paste code out of file views without skipped lines creeping in.
+* Make alignment of line numbers and lines of code more elegant. It was really a mess, and it's amazing it worked at all. Tighten up line height in file views a little, too.
+* Chased [nav pane missing links](https://bugzilla.mozilla.org/show_bug.cgi?id=965659).
+* Worked on roadmap.
+
 ## 2014-02-10
 * Crossed out finished items on https://wiki.mozilla.org/DXR_UI_Refresh, in preparation for making new roadmap.
 * Talked to fubar about Switch Tree menu and keeping serial builds for now.
