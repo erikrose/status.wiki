@@ -13,6 +13,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-02-12
+* Fixed [file size misreporting](https://bugzilla.mozilla.org/show_bug.cgi?id=965773) in directory listings.
+
 ## 2014-02-11
 * It looks like my work on the nav pane yesterday accidentally fixed [the nav pane](https://bugzilla.mozilla.org/show_bug.cgi?id=965659). Told Taras.
 * Reviewed patch saving the value of the case-sensitive checkbox from page load to page load.
