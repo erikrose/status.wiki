@@ -15,6 +15,8 @@ Done
 
 ## 2014-02-13
 * Polished and merged patch to [preserve value of Case-sensitive checkbox](https://bugzilla.mozilla.org/show_bug.cgi?id=961840).
+* Tried to repro a nav panel scrolling bug. Nope.
+* Made the [error bubble](https://people.mozilla.org/~erose/error-bubble.png) in CSS.
 
 ## 2014-02-12
 * Fixed [file size misreporting](https://bugzilla.mozilla.org/show_bug.cgi?id=965773) in directory listings.
