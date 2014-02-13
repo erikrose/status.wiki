@@ -13,6 +13,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-02-13
+* Merged patch to [preserve value of Case-sensitive checkbox](https://bugzilla.mozilla.org/show_bug.cgi?id=961840).
+
 ## 2014-02-12
 * Fixed [file size misreporting](https://bugzilla.mozilla.org/show_bug.cgi?id=965773) in directory listings.
 * [Pin the nav pane](https://github.com/mozilla/dxr/commit/060d377bb5382481a3f2abdfcb9a0b652e9944ec). Yay, CSS calc.
