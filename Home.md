@@ -14,7 +14,7 @@ Done
 ====
 
 ## 2014-02-13
-* Merged patch to [preserve value of Case-sensitive checkbox](https://bugzilla.mozilla.org/show_bug.cgi?id=961840).
+* Polished and merged patch to [preserve value of Case-sensitive checkbox](https://bugzilla.mozilla.org/show_bug.cgi?id=961840).
 
 ## 2014-02-12
 * Fixed [file size misreporting](https://bugzilla.mozilla.org/show_bug.cgi?id=965773) in directory listings.
