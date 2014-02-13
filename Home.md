@@ -16,6 +16,8 @@ Done
 ## 2014-02-12
 * Fixed [file size misreporting](https://bugzilla.mozilla.org/show_bug.cgi?id=965773) in directory listings.
 * [Pin the nav pane](https://github.com/mozilla/dxr/commit/060d377bb5382481a3f2abdfcb9a0b652e9944ec). Yay, CSS calc.
+* Interviewed an intern.
+* Reviewed [patch](https://github.com/mozilla/dxr/pull/243) saving the value of the case-sensitive checkbox from page load to page load.
 
 ## 2014-02-11
 * It looks like my work on the nav pane yesterday accidentally fixed [the nav pane](https://bugzilla.mozilla.org/show_bug.cgi?id=965659). Told Taras.
