@@ -18,6 +18,7 @@ Done
 * [Moved the indirect-results link to the bubble](https://bugzilla.mozilla.org/show_bug.cgi?id=970489) so it isn't immediately hidden by the jump to the found anchor.
 * [Finished implementing the bubble and moved error messages to it.](https://bugzilla.mozilla.org/show_bug.cgi?id=972947)
 * Started exploring line-based searching.
+* Accidentally came up with the beginnings of a UI plan for search-result-type mixing: smarter, wider behavior for free searches.
 
 ## 2014-02-13
 * Polished and merged patch to [preserve value of Case-sensitive checkbox](https://bugzilla.mozilla.org/show_bug.cgi?id=961840).
