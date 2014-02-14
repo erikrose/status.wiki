@@ -15,6 +15,8 @@ Done
 
 ## 2014-02-14
 * We decided to index comm-central as if building Thunderbird, not SeaMonkey. The overlap is huge—only 16 files not intersecting—and Thunderbird gets more use and more development.
+* [Moved the indirect-results link to the bubble](https://bugzilla.mozilla.org/show_bug.cgi?id=970489) so it isn't immediately hidden by the jump to the found anchor.
+* [Finished implementing the bubble and moved error messages to it.](https://bugzilla.mozilla.org/show_bug.cgi?id=972947)
 
 ## 2014-02-13
 * Polished and merged patch to [preserve value of Case-sensitive checkbox](https://bugzilla.mozilla.org/show_bug.cgi?id=961840).
