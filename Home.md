@@ -13,6 +13,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-02-14
+* We decided to index comm-central as if building Thunderbird, not SeaMonkey. The overlap is huge—only 16 files not intersecting—and Thunderbird gets more use and more development.
+
 ## 2014-02-13
 * Polished and merged patch to [preserve value of Case-sensitive checkbox](https://bugzilla.mozilla.org/show_bug.cgi?id=961840).
 * Tried to repro a nav panel scrolling bug. Nope.
