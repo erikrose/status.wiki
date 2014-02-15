@@ -19,6 +19,7 @@ Done
 * [Finished implementing the bubble and moved error messages to it.](https://bugzilla.mozilla.org/show_bug.cgi?id=972947)
 * Started exploring line-based searching.
 * Accidentally came up with the beginnings of a UI plan for search-result-type mixing: smarter, wider behavior for free searches.
+* [Made the no-results message more subtle.](https://bugzilla.mozilla.org/show_bug.cgi?id=965650)
 
 ## 2014-02-13
 * Polished and merged patch to [preserve value of Case-sensitive checkbox](https://bugzilla.mozilla.org/show_bug.cgi?id=961840).
