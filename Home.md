@@ -13,6 +13,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-02-18
+* [Replied](https://bugzilla.mozilla.org/show_bug.cgi?id=969873) [to](https://bugzilla.mozilla.org/show_bug.cgi?id=973588) [several](https://bugzilla.mozilla.org/show_bug.cgi?id=972430) [bugs](https://bugzilla.mozilla.org/show_bug.cgi?id=941860).
+
 ## 2014-02-14
 * We decided to index comm-central as if building Thunderbird, not SeaMonkey. The overlap is huge—only 16 files not intersecting—and Thunderbird gets more use and more development.
 * [Moved the indirect-results link to the bubble](https://bugzilla.mozilla.org/show_bug.cgi?id=970489) so it isn't immediately hidden by the jump to the found anchor.
