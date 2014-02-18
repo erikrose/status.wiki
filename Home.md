@@ -15,6 +15,9 @@ Done
 
 ## 2014-02-18
 * [Replied](https://bugzilla.mozilla.org/show_bug.cgi?id=969873) [to](https://bugzilla.mozilla.org/show_bug.cgi?id=973588) [several](https://bugzilla.mozilla.org/show_bug.cgi?id=972430) [bugs](https://bugzilla.mozilla.org/show_bug.cgi?id=941860).
+* [Autofocus the query field at the root of each tree (only).](https://github.com/mozilla/dxr/commit/b3a1cce5aa0f46e0f61602644c2153ab608e207e).
+* [Remove a bunch of unused Jinja blocks and markup from the templates.](https://github.com/mozilla/dxr/commit/https://github.com/mozilla/dxr/commit/6fe4ea3ca312d2d10177a6dc4eaf9dcbe031bc9d)
+* Horror of horrors: trilite is a virtual table, with its schema hard-coded. I can't just add a "line" column.
 
 ## 2014-02-14
 * We decided to index comm-central as if building Thunderbird, not SeaMonkey. The overlap is huge—only 16 files not intersecting—and Thunderbird gets more use and more development.
