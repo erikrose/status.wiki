@@ -13,8 +13,11 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-02-20
+* Made a backward-compatibility fix so we can deploy our XSS fix despite a failing comm-central build.
+
 ## 2014-02-19
-* Fixed a security bug.
+* Fixed [a security bug](https://bugzilla.mozilla.org/show_bug.cgi?id=974626).
 * [Held hands](https://github.com/mozilla/dxr/pull/246) with a new contrib.
 
 ## 2014-02-18
