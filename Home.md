@@ -15,6 +15,7 @@ Done
 
 ## Weekly Highlights
 * Push UI branch into production! [Release announcement](https://blog.mozilla.org/webdev/2014/02/07/dxr-gets-a-huge-ui-refresh/)
+* comm-central is now indexing! (fubar)
 * Try to upgrade Vagrant box to Saucy for about 16 reasons, including nodejs support and packaged LLVM. Works great locally but fails on CI. Here be yaks.
 * Lots of UI tweaks:
  * Single-line layout (Schalk)
@@ -34,7 +35,6 @@ Done
 * Accidentally came up with the beginnings of a UI plan for search-result-type mixing: smarter, wider behavior for free searches.
 * Started exploring line-based searching.
 * Fixed a big ol' XSS.
-* comm-central is now indexing! (fubar)
 
 ## 2014-02-20
 * Made a backward-compatibility fix so we can deploy our XSS fix despite a failing comm-central build.
