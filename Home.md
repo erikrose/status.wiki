@@ -13,6 +13,10 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-02-19
+* Fixed a security bug.
+* [Held hands](https://github.com/mozilla/dxr/pull/246) with a new contrib.
+
 ## 2014-02-18
 * [Replied](https://bugzilla.mozilla.org/show_bug.cgi?id=969873) [to](https://bugzilla.mozilla.org/show_bug.cgi?id=973588) [several](https://bugzilla.mozilla.org/show_bug.cgi?id=972430) [bugs](https://bugzilla.mozilla.org/show_bug.cgi?id=941860).
 * [Autofocus the query field at the root of each tree (only).](https://github.com/mozilla/dxr/commit/b3a1cce5aa0f46e0f61602644c2153ab608e207e).
