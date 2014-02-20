@@ -9,9 +9,17 @@ I work on this roughly from the bottom up.
 * https://bugzilla.mozilla.org/show_bug.cgi?id=915209
 * Can Shiva recover if you screw up and make your deploy script unrunnable?
 * Book PyCon flights.
+* Blog about why DXR is so successful at attracting contributors.
 
 Done
 ====
+
+## 2014-02-20
+* Made a backward-compatibility fix so we can deploy our XSS fix despite a failing comm-central build.
+* Got Bruno Schneider started on some easy bugs.
+* Chased [wrong/confusing callers: behavior](https://bugzilla.mozilla.org/show_bug.cgi?id=969748).
+* Chased broken comm-central build. Turns out it will take care of itself; it's a bug upstream due to disagreeing c-c and m-c heads.
+* Figured out what to do about [search result link behavior](https://bugzilla.mozilla.org/show_bug.cgi?id=965649#c2).
 
 ## Weekly Highlights
 * Push UI branch into production! [Release announcement](https://blog.mozilla.org/webdev/2014/02/07/dxr-gets-a-huge-ui-refresh/)
@@ -35,13 +43,6 @@ Done
 * Accidentally came up with the beginnings of a UI plan for search-result-type mixing: smarter, wider behavior for free searches.
 * Started exploring line-based searching.
 * Fixed a big ol' XSS.
-
-## 2014-02-20
-* Made a backward-compatibility fix so we can deploy our XSS fix despite a failing comm-central build.
-* Got Bruno Schneider started on some easy bugs.
-* Chased [wrong/confusing callers: behavior](https://bugzilla.mozilla.org/show_bug.cgi?id=969748).
-* Chased broken comm-central build. Turns out it will take care of itself; it's a bug upstream due to disagreeing c-c and m-c heads.
-* Figured out what to do about [search result link behavior](https://bugzilla.mozilla.org/show_bug.cgi?id=965649#c2).
 
 ## 2014-02-19
 * Fixed [a security bug](https://bugzilla.mozilla.org/show_bug.cgi?id=974626).
