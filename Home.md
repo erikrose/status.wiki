@@ -13,8 +13,35 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## Weekly Highlights
+* Push UI branch into production! [Release announcement](https://blog.mozilla.org/webdev/2014/02/07/dxr-gets-a-huge-ui-refresh/)
+* Try to upgrade Vagrant box to Saucy for about 16 reasons, including nodejs support and packaged LLVM. Works great locally but fails on CI. Here be yaks.
+* Lots of UI tweaks:
+ * Single-line layout (Schalk)
+ * Menu scrolling (Schalk)
+ * Spinner during search requests
+ * [Remove spurious padding around anchors in file views' code](https://bugzilla.mozilla.org/show_bug.cgi?id=969887).
+ * [Keep code from jumping to the right when a line number is clicked](https://bugzilla.mozilla.org/show_bug.cgi?id=969884).
+ * Do nav panel hiding (and showing) server-side, which means we no longer have to wait for the whole page to draw to see the nav. Speed up the open/close transitions as well. Remove some unnecessary code. This solves the big bug Taras was having where most of his nav pane was missing.
+ * Make ARIA attrs actually update.
+ * Reviewed and merged [case-sensitive context menu search](https://github.com/mozilla/dxr/pull/241).
+ * Make alignment of line numbers and lines of code more elegant. It was really a mess, and it's amazing it worked at all. Tighten up line height in file views a little, too. Also, now you can copy and paste code out of file views without skipped lines creeping in.
+ * Case-insensitive box now holds its state from page load to page load (somebody else)
+ * [Made the no-results message more subtle.](https://bugzilla.mozilla.org/show_bug.cgi?id=965650)
+ * [Finished implementing the bubble and moved error messages and all-results link to it.](https://bugzilla.mozilla.org/show_bug.cgi?id=972947)
+ * [Autofocus the query field at the root of each tree (only).](https://github.com/mozilla/dxr/commit/b3a1cce5aa0f46e0f61602644c2153ab608e207e).
+* Made our [new roadmap](https://wiki.mozilla.org/DXR_Roadmap). Crossed out finished items on https://wiki.mozilla.org/DXR_UI_Refresh.
+* Accidentally came up with the beginnings of a UI plan for search-result-type mixing: smarter, wider behavior for free searches.
+* Started exploring line-based searching.
+* Fixed a big ol' XSS.
+* comm-central is now indexing! (fubar)
+
 ## 2014-02-20
 * Made a backward-compatibility fix so we can deploy our XSS fix despite a failing comm-central build.
+* Got Bruno Schneider started on some easy bugs.
+* Chased [wrong/confusing callers: behavior](https://bugzilla.mozilla.org/show_bug.cgi?id=969748).
+* Chased broken comm-central build. Turns out it will take care of itself; it's a bug upstream due to disagreeing c-c and m-c heads.
+* Figured out what to do about [search result link behavior](https://bugzilla.mozilla.org/show_bug.cgi?id=965649#c2).
 
 ## 2014-02-19
 * Fixed [a security bug](https://bugzilla.mozilla.org/show_bug.cgi?id=974626).
@@ -70,7 +97,6 @@ Done
 * Added a spinner to indicate when a search request is in progress.
 * Keep the Filters menu from falling out of the query field when the window is narrower than 320px.
 * Merge filters.html with layout.html. That's the only place it's used.
-* Added a spinner to indicate when a search is in flight.
 * Noticed at 2am that the root page of DXR was redirecting to a 404 due to a bad config file. Burrowed into the server and fixed that.
 * [Remove spurious padding around anchors in file views' code](https://bugzilla.mozilla.org/show_bug.cgi?id=969887).
 * [Keep code from jumping to the right when a line number is clicked](https://bugzilla.mozilla.org/show_bug.cgi?id=969884).
@@ -86,7 +112,7 @@ Done
 * Chased Vagrant/Saucy misbehavior all over the map. Finally gave up, checked the compiled nunjucks templates into source control, and pushed that. So we'll need to remember to recompile manually after changing HTML for awhile, and we'll need to install npm, the node modules, and run `grunt precompile` on the host machine, because the guest is too old. Onward we go, right through the crash barriers!
 * Push UI branch into production!
 
-# Weekly Highlights
+## Weekly Highlights
 * Interviews galore
 * Reviewed a dozen things
 * Made the Filters menu, documented all the filters
