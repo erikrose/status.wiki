@@ -22,6 +22,7 @@ Done
 * Figured out what to do about [search result link behavior](https://bugzilla.mozilla.org/show_bug.cgi?id=965649#c2).
 * Reviewed https://github.com/mozilla/dxr/pull/246#issuecomment-35667326 a bit more.
 * Posted a brief sketch of possible [future search-result-mixing behavior](https://wiki.mozilla.org/DXR_Result_Mixing).
+* Started first test implementation of line-based searching.
 
 ## Weekly Highlights
 * Push UI branch into production! [Release announcement](https://blog.mozilla.org/webdev/2014/02/07/dxr-gets-a-huge-ui-refresh/)
