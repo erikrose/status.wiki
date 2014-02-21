@@ -16,7 +16,8 @@ Done
 
 ## 2014-02-21
 * Learned a frightening amount about Python's regex implementation.
-* Talked to the Lucene experts at ES. Came up with [a crazy way to use ES in DXR](https://wiki.mozilla.org/DXR_Language-Independent_Schema#Elasticsearch_As_A_Storage).
+* Talked to the Lucene experts at ES. Came up with [a crazy way to use ES in DXR](https://wiki.mozilla.org/DXR_Storages). Made some pro/con lists of various storages.
+* Welcomed Marcell. Gave him some reading.
 
 ## 2014-02-20
 * Made a backward-compatibility fix so we can deploy our XSS fix despite a failing comm-central build.
