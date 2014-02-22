@@ -18,6 +18,8 @@ Done
 * Learned a frightening amount about Python's regex implementation.
 * Talked to the Lucene experts at ES. Came up with [a crazy way to use ES in DXR](https://wiki.mozilla.org/DXR_Storages). Made some pro/con lists of various storages.
 * Welcomed Marcell. Gave him some reading.
+* Basically approved the approach on [SQLite connection method merging](https://bugzilla.mozilla.org/show_bug.cgi?id=941860#c4).
+* Reviewed [tree-sorting](https://github.com/mozilla/dxr/pull/246) again.
 
 ## 2014-02-20
 * Made a backward-compatibility fix so we can deploy our XSS fix despite a failing comm-central build.
