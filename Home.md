@@ -14,6 +14,16 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-02-24
+* DXR and ES
+ * Added a [tentative roadmap](https://wiki.mozilla.org/DXR_Storages).
+ * Floated the idea to DXR contributors. Java is One More Darn Thing, but people seem pretty on board. (No trilite is One Less Darn Thing, so it balances out.)
+ * Put fubar on to figuring out where we can find an ES tenancy (ours or shared).
+* Showed off DXR at the project meeting: new UI and comm-central indexing.
+* Fixed a [JS type error](https://github.com/mozilla/dxr/commit/ef18d8397d34ad43f9e42e30be0422dc665e99d5) that was causing the direct-search bubble to not appear for empty files.
+* [Fixed the JS querystring param-parsing regex](https://github.com/mozilla/dxr/commit/174dc7721c938f844f165e6b89befeb625407ae4).
+* Reviewed again and merged https://github.com/mozilla/dxr/pull/246 (tree ordering).
+
 ## 2014-02-21
 * Learned a frightening amount about Python's regex implementation.
 * Talked to the Lucene experts at ES. Came up with [a crazy way to use ES in DXR](https://wiki.mozilla.org/DXR_Storages). Made some pro/con lists of various storages.
