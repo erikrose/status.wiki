@@ -23,6 +23,7 @@ Done
 * Fixed a [JS type error](https://github.com/mozilla/dxr/commit/ef18d8397d34ad43f9e42e30be0422dc665e99d5) that was causing the direct-search bubble to not appear for empty files.
 * [Fixed the JS querystring param-parsing regex](https://github.com/mozilla/dxr/commit/174dc7721c938f844f165e6b89befeb625407ae4).
 * Reviewed again and merged https://github.com/mozilla/dxr/pull/246 (tree ordering).
+* Started building regex trigram extractor so we can do fast regex searches on ES.
 
 ## 2014-02-21
 * Learned a frightening amount about Python's regex implementation.
