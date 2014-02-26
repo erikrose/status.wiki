@@ -14,6 +14,11 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-02-25
+* Decided to go with the FREE trigram extraction method first, so we can get something working sooner. We can go full-on Cox later if needed.
+* Fixed a prod config problem that was making comm-central the default tree.
+* After trying to make sense of the output of Python's internal regex parser, decided it would be less work (and, as a bonus, more future-proof) to write my own. Worked on that. Lucene takes slightly different regex syntax than the civilized world, so let's take the normal syntax and emit the Lucene one behind the scenes.
+
 ## 2014-02-24
 * DXR and ES
  * Added a [tentative roadmap](https://wiki.mozilla.org/DXR_Storages).
