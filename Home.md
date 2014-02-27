@@ -14,6 +14,13 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-02-27
+* Worked on basic trigram-extracting visitor.
+
+## 2014-02-26
+* Got custom regex parser working.
+* Worked on basic trigram-extracting visitor.
+
 ## 2014-02-25
 * Decided to go with the FREE trigram extraction method first, so we can get something working sooner. We can go full-on Cox later if needed.
 * Fixed a prod config problem that was making comm-central the default tree.
