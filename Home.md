@@ -14,6 +14,28 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## Weekly Highlights
+### DXR and ES
+* Added a [tentative roadmap](https://wiki.mozilla.org/DXR_Storages).
+* Talked to the Lucene experts at ES. Came up with [a crazy way to use ES in DXR](https://wiki.mozilla.org/DXR_Storages). Made some pro/con lists of various storages.
+* Floated ES to DXR contributors. Java is One More Darn Thing, but people seem pretty on board. (Removing trilite is One Less Darn Thing, so it balances out.)
+* Put fubar on to figuring out where we can find an ES tenancy (ours or shared).
+* Learned a frightening amount about Python's regex implementation.
+* Started building regex trigram extractor so we can do fast regex searches on ES.
+* After trying to make sense of the output of Python's internal regex parser, decided it would be less work (and, as a bonus, more future-proof) to write my own. Worked on that. Lucene takes slightly different regex syntax than the civilized world, so let's take the normal syntax and emit the Lucene one behind the scenes.
+* Got custom regex parser working.
+* Got basic regex string extraction working. Cleverness to come.
+
+### Other DXR stuff
+* Showed off DXR at the project meeting: new UI and comm-central indexing.
+* Posted a brief sketch of possible [future search-result-mixing behavior](https://wiki.mozilla.org/DXR_Result_Mixing).
+* Basically approved the approach on [SQLite connection method merging](https://bugzilla.mozilla.org/show_bug.cgi?id=941860#c4).
+* Welcomed intern Marcell. Gave him some reading.
+* Reviewed again and merged https://github.com/mozilla/dxr/pull/246 (tree ordering).
+* [Fixed the JS querystring param-parsing regex](https://github.com/mozilla/dxr/commit/174dc7721c938f844f165e6b89befeb625407ae4).
+* Fixed a [JS type error](https://github.com/mozilla/dxr/commit/ef18d8397d34ad43f9e42e30be0422dc665e99d5) that was causing the direct-search bubble to not appear for empty files.
+* Fixed a prod config problem that was making comm-central the default tree.
+
 ## 2014-02-27
 * Worked on basic trigram-extracting visitor.
 
