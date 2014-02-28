@@ -15,6 +15,8 @@ Done
 ====
 
 ## 2014-02-28
+* Reviewed [DB connection method consolidation](https://github.com/mozilla/dxr/pull/248).
+* Reviewed and merged [some puppet tidying](https://github.com/mozilla/dxr/pull/249).
 * Released peep 0.9.1.
 
 ## Weekly Highlights
