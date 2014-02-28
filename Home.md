@@ -14,6 +14,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-02-28
+* Released peep 0.9.1.
+
 ## Weekly Highlights
 ### DXR and ES
 * Added a [tentative roadmap](https://wiki.mozilla.org/DXR_Storages).
@@ -38,6 +41,7 @@ Done
 
 ## 2014-02-27
 * Worked on basic trigram-extracting visitor.
+* Got basic string extraction happening and boolean trees built.
 
 ## 2014-02-26
 * Got custom regex parser working.
