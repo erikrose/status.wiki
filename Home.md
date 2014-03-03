@@ -18,6 +18,7 @@ Done
 * Helped syst3mw0rm (new user) get his Vagrant box working.
 * Advised jamon (new contrib) on the shift-to-select-multiple-lines bug.
 * Looked for an ES index structure that let us do compound by-line searches that also filter by file attributes.
+    **Nested docs** aren't great. We can do the queries we need, but we can't get the results we need: there's never any indication which children (lines) contributed to the parent's matching. They are thinking about this for the future, however: https://github.com/elasticsearch/elasticsearch/issues/3022. Also, highlighting doesn't work on inner objects, though it wouldn't be too much trouble to redo that app-side.
 
 ## 2014-02-28
 * Reviewed [DB connection method consolidation](https://github.com/mozilla/dxr/pull/248).
