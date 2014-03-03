@@ -14,6 +14,11 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-03-03
+* Helped syst3mw0rm (new user) get his Vagrant box working.
+* Advised jamon (new contrib) on the shift-to-select-multiple-lines bug.
+* Looked for an ES index structure that let us do compound by-line searches that also filter by file attributes.
+
 ## 2014-02-28
 * Reviewed [DB connection method consolidation](https://github.com/mozilla/dxr/pull/248).
 * Reviewed and merged [some puppet tidying](https://github.com/mozilla/dxr/pull/249).
