@@ -14,6 +14,11 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-03-04
+* Talked about peep 0.9.1 at the Webdev Extravaganza.
+* Looked for an ES index structure that let us do compound by-line searches that also filter by file attributes.
+    **Parent-child** queries look good. I got a proof of concept query that filters both on attributes of parents and children and returns the interesting children.
+
 ## 2014-03-03
 * Helped syst3mw0rm (new user) get his Vagrant box working.
 * Advised jamon (new contrib) on the shift-to-select-multiple-lines bug.
