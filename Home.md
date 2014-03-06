@@ -14,6 +14,10 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-03-05
+* Reviewed SQLite connector merging again.
+* Made a backend storage pro/con matrix. Looked at how clang indexer works and whether it would be hard to port to ES (no). Fought with sorting by file path in ES parent-child scheme (space-intensive).
+
 ## 2014-03-04
 * Talked about peep 0.9.1 at the Webdev Extravaganza.
 * Looked for an ES index structure that let us do compound by-line searches that also filter by file attributes.
