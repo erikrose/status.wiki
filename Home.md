@@ -17,6 +17,7 @@ Done
 ## 2014-03-05
 * Reviewed SQLite connector merging again.
 * Made a backend storage pro/con matrix. Looked at how clang indexer works and whether it would be hard to port to ES (no). Fought with sorting by file path in ES parent-child scheme (space-intensive).
+* I don't want to slip the line-based search goal for an unknown period, so let's try to get it running on SQLite. It shouldn't be a huge matter, though it's kind of ugly and might not perform spectacularly.
 
 ## 2014-03-04
 * Talked about peep 0.9.1 at the Webdev Extravaganza.
