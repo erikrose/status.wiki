@@ -13,6 +13,13 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-03-07
+* Rewrote full-text indexing and HTML building to use line-based indices. At a should-work state.
+* Worked on rewriting full-text search to use line-based indices.
+
+## 2014-03-06
+* Worked on line-based search on SQLite.
+
 ## 2014-03-05
 * Reviewed SQLite connector merging again.
 * Reviewed [line-highlighting PR](https://github.com/mozilla/dxr/pull/250/).
