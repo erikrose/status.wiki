@@ -13,6 +13,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-03-11
+* Reviewed [multi-line selection](https://github.com/mozilla/dxr/pull/254) one more (last?) time.
+
 ## 2014-03-10
 * Reviewed [DB connection method merging](https://github.com/mozilla/dxr/pull/248) again.
 * Reviewed and merged [fix for reloads on anchor clicks](https://github.com/mozilla/dxr/pull/253).
