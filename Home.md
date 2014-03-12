@@ -15,6 +15,9 @@ Done
 
 ## 2014-03-12
 * Merged [multi-line selection](https://github.com/mozilla/dxr/pull/254).
+* Landed [DB connection method merging](https://github.com/mozilla/dxr/pull/248). Merged our 2 redundant utility modules and killed a dead logging routine.
+* Wrote [Q2 goals](https://etherpad.mozilla.org/webeng-q22014).
+* Came up with [lots of other concrete near-future features ES lets us do](https://wiki.mozilla.org/DXR_Storages#Elasticsearch).
 
 ## 2014-03-11
 * Reviewed [multi-line selection](https://github.com/mozilla/dxr/pull/254) one more (last?) time.
