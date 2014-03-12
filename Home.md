@@ -13,8 +13,12 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-03-12
+* Merged [multi-line selection](https://github.com/mozilla/dxr/pull/254).
+
 ## 2014-03-11
 * Reviewed [multi-line selection](https://github.com/mozilla/dxr/pull/254) one more (last?) time.
+* Designed line-based search queries.
 
 ## 2014-03-10
 * Reviewed [DB connection method merging](https://github.com/mozilla/dxr/pull/248) again.
