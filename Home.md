@@ -13,6 +13,16 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## Weekly Highlights
+* DB connection methods are unified (alberskib)
+* There's one utility module instead of two.
+* Rewrote full-text indexing and HTML building to use line-based indices.
+* Reviewed and merged [fix for reloads on anchor clicks](https://github.com/mozilla/dxr/pull/253).
+* Merged [multi-line selection](https://github.com/mozilla/dxr/pull/254).
+* Wrote [Q2 goals](https://etherpad.mozilla.org/webeng-q22014).
+* Came up with [lots of other concrete near-future features ES lets us do](https://wiki.mozilla.org/DXR_Storages#Elasticsearch).
+* Rewriting query machinery to do line-based querying.
+
 ## 2014-03-12
 * Merged [multi-line selection](https://github.com/mozilla/dxr/pull/254).
 * Landed [DB connection method merging](https://github.com/mozilla/dxr/pull/248). Merged our 2 redundant utility modules and killed a dead logging routine.
@@ -35,12 +45,17 @@ Done
 ## 2014-03-06
 * Worked on line-based search on SQLite.
 
+## Weekly Highlights
+* Released peep 0.9.1.
+* Shopped for suitable ES index structures for line-based searching.
+* Made a [backend storage pro/con matrix](https://wiki.mozilla.org/DXR_Storages#Pro.2FCon_Matrix). Looked at how clang indexer works and whether it would be hard to port to ES (no). Fought with sorting by file path in ES parent-child schema (space-intensive).
+* Decided to first implement line-based searching on top of SQLite, since that unearths the fewest devils we don't know. After we ship that, we can circle back and pick up ES, after that's had more of a chance to bake in my head.
+
 ## 2014-03-05
 * Reviewed SQLite connector merging again.
 * Reviewed [line-highlighting PR](https://github.com/mozilla/dxr/pull/250/).
 * Reviewed [overlapping operator overload ref patch](https://github.com/mozilla/dxr/pull/251).
 * Made a [backend storage pro/con matrix](https://wiki.mozilla.org/DXR_Storages#Pro.2FCon_Matrix). Looked at how clang indexer works and whether it would be hard to port to ES (no). Fought with sorting by file path in ES parent-child schema (space-intensive).
-* I don't want to slip the line-based search goal for an unknown period, so let's try to get it running on SQLite. It shouldn't be a huge matter, though it's kind of ugly and might not perform spectacularly.
 * Decided to first implement line-based searching on top of SQLite, since that unearths the fewest devils we don't know. After we ship that, we can circle back and pick up ES, after that's had more of a chance to bake in my head. It's hard to estimate how long an ES port may take, so it'd be nice to ship something in the interrim. Brought the Storages page [up to date with the current state of my implementation](https://wiki.mozilla.org/DXR_Storages#Challenge:_Fast_Regex_Matching) of regex trigram extraction.
 
 ## 2014-03-04
