@@ -13,6 +13,10 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-03-14
+* Cleaned up and merged the upgrade to Saucy, the upgrade to clang/LLVM 3.3, deploy-time building of the nunjucks templates, the removal of Puppet.
+* Troubleshot deployment with fubar. It was just that it was using the deploy script out of the deployed version, which didn't know to run `make templates`. Making one more commit fixed it. Need to finish Shiva.
+
 ## Weekly Highlights
 * DB connection methods are unified (alberskib)
 * There's one utility module instead of two.
