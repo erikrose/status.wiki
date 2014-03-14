@@ -16,6 +16,7 @@ Done
 ## 2014-03-14
 * Cleaned up and merged the upgrade to Saucy, the upgrade to clang/LLVM 3.3, deploy-time building of the nunjucks templates, the removal of Puppet.
 * Troubleshot deployment with fubar. It was just that it was using the deploy script out of the deployed version, which didn't know to run `make templates`. Making one more commit fixed it. Need to finish Shiva.
+* Responded to nrc's design proposal about multi-language querying: https://bugzilla.mozilla.org/show_bug.cgi?id=983472#c2.
 
 ## Weekly Highlights
 * DB connection methods are unified (alberskib)
