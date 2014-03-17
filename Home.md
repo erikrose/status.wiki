@@ -14,6 +14,7 @@ Done
 ====
 
 ## 2014-03-17
+* Reviewed [port of docs to Sphinx](https://github.com/mozilla/dxr/pull/260).
 * [Responded](https://bugzilla.mozilla.org/show_bug.cgi?id=983472#c4) to nrc's Rust plans.
 
 ## 2014-03-14
