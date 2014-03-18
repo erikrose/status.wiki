@@ -14,9 +14,13 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-03-18
+* Tracked down a DXR indexing failure to a bad link in the moz-central tree. Made DXR [tolerate bad symlinks](https://github.com/mozilla/dxr/commit/2a72a0dcb52a7cb6e65b7b28538551ba52da303f).
+
 ## 2014-03-17
 * Reviewed [port of docs to Sphinx](https://github.com/mozilla/dxr/pull/260). [DXR docs are now on readthedocs.org.](http://dxr.readthedocs.org/)
 * [Responded](https://bugzilla.mozilla.org/show_bug.cgi?id=983472#c4) to nrc's Rust plans.
+* Got a pipeline sketched out for turning our new one-SQL-query query engine's results into something useful.
 
 ## 2014-03-14
 * Cleaned up and merged the upgrade to Saucy, the upgrade to clang/LLVM 3.3, deploy-time building of the nunjucks templates, the removal of Puppet.
