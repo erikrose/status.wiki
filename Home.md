@@ -17,6 +17,15 @@ Done
 ## 2014-03-18
 * Tracked down a DXR indexing failure to a bad link in the moz-central tree. Made DXR [tolerate bad symlinks](https://github.com/mozilla/dxr/commit/2a72a0dcb52a7cb6e65b7b28538551ba52da303f).
 * Reviewed [double-slash fix](https://github.com/mozilla/dxr/pull/261).
+* Huge conference call with abbeyj and nrc about Rust, multi-language support, and future features and UI. We [resolved to land the Rust support ASAP](https://bugzilla.mozilla.org/show_bug.cgi?id=983472#c5), in the dirtiest way possible, turning DXR temporarily into a 2-headed monster which shows C++ filters for one instance and Rust ones for another: no multi-language-at-once support at the moment. Then I'll come along and rewrite everything for ES, and we'll do proper multilanguage support at that time.
+
+My wacky ideas that were validated as not-insane during the call:
+* Having a generic id: kind of query. Hiding some of the less-used queries a bit. (https://wiki.mozilla.org/DXR_Query_Language_Refresh)
+* Result mixing and interactive filtering (https://wiki.mozilla.org/DXR_Result_Mixing)
+* Syntax-colored results with the ability to context-click (or something) refs directly therein. (We'll see how useful/annoying the refs are; we don't want them turning into a click minefield. We might limit it to just coloring.)
+* We weren't able to come up with anything unrepresentable or unqueryable in ES, though ES doesn't magically remove the problem of having to come up with DB representations for each new language's stuff.
+* We really want a cleaner, better documented plugin API.
+
 
 ## 2014-03-17
 * Reviewed [port of docs to Sphinx](https://github.com/mozilla/dxr/pull/260). [DXR docs are now on readthedocs.org.](http://dxr.readthedocs.org/)
