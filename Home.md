@@ -16,6 +16,7 @@ Done
 
 ## 2014-03-18
 * Tracked down a DXR indexing failure to a bad link in the moz-central tree. Made DXR [tolerate bad symlinks](https://github.com/mozilla/dxr/commit/2a72a0dcb52a7cb6e65b7b28538551ba52da303f).
+* Reviewed [double-slash fix](https://github.com/mozilla/dxr/pull/261).
 
 ## 2014-03-17
 * Reviewed [port of docs to Sphinx](https://github.com/mozilla/dxr/pull/260). [DXR docs are now on readthedocs.org.](http://dxr.readthedocs.org/)
