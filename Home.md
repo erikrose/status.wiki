@@ -15,7 +15,7 @@ Done
 
 ## 2014-03-19
 * Headed off disaster on a dev-platform thread about permalinking.
-* Reviewed https://github.com/mozilla/dxr/pull/261/ again.
+* Reviewed and merged [double-slash fix](https://github.com/mozilla/dxr/pull/261/).
 * [Delete a custom SQLite collation which no one was using.](https://github.com/mozilla/dxr/commit/9c1cf8ec101aad7b3ada7a08fa5bdf30e5d3f547)
 * Review and merge [jumpPosition JS fix](https://github.com/mozilla/dxr/pull/262).
 * Review and merge [fix for missing highlighted lines](https://github.com/mozilla/dxr/pull/263).
