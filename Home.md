@@ -16,6 +16,7 @@ Done
 
 ## 2014-03-19
 * Headed off disaster on a dev-platform thread about permalinking.
+* Reviewed https://github.com/mozilla/dxr/pull/261/ again.
 
 ## 2014-03-18
 * Tracked down a DXR indexing failure to a bad link in the moz-central tree. Made DXR [tolerate bad symlinks](https://github.com/mozilla/dxr/commit/2a72a0dcb52a7cb6e65b7b28538551ba52da303f).
