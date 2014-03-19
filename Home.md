@@ -18,6 +18,7 @@ Done
 * Headed off disaster on a dev-platform thread about permalinking.
 * Reviewed https://github.com/mozilla/dxr/pull/261/ again.
 * [Delete a custom SQLite collation which no one was using.](https://github.com/mozilla/dxr/commit/9c1cf8ec101aad7b3ada7a08fa5bdf30e5d3f547)
+* Review and merge [jumpPosition JS fix](https://github.com/mozilla/dxr/pull/262).
 
 ## 2014-03-18
 * Tracked down a DXR indexing failure to a bad link in the moz-central tree. Made DXR [tolerate bad symlinks](https://github.com/mozilla/dxr/commit/2a72a0dcb52a7cb6e65b7b28538551ba52da303f).
