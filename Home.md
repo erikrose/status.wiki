@@ -22,6 +22,7 @@ Done
 * Give abbeyj hints about why annotations aren't showing up.
 
 ## 2014-03-18
+* [Improved speed of the dictionary iterator routine shims in `six` by 20%](https://bitbucket.org/gutworth/six/pull-request/31/select-the-implementations-of-dictionary/diff).
 * Tracked down a DXR indexing failure to a bad link in the moz-central tree. Made DXR [tolerate bad symlinks](https://github.com/mozilla/dxr/commit/2a72a0dcb52a7cb6e65b7b28538551ba52da303f).
 * Reviewed [double-slash fix](https://github.com/mozilla/dxr/pull/261).
 * Huge conference call with abbeyj and nrc about Rust, multi-language support, and future features and UI. We [resolved to land the Rust support ASAP](https://bugzilla.mozilla.org/show_bug.cgi?id=983472#c5), in the dirtiest way possible, turning DXR temporarily into a 2-headed monster which shows C++ filters for one instance and Rust ones for another: no multi-language-at-once support at the moment. Then I'll come along and rewrite everything for ES, and we'll do proper multilanguage support at that time.
