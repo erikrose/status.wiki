@@ -13,6 +13,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-03-20
+* Reviewed [language pref patch](https://github.com/mozilla/dxr/pull/264), a temporary solution to multi-language support that will let us merge Rust support with minimal changes to DXR, so we don't have to redo those changes when ES lands.
+
 ## 2014-03-19
 * Headed off disaster on a dev-platform thread about permalinking.
 * Reviewed and merged [double-slash fix](https://github.com/mozilla/dxr/pull/261/).
@@ -20,6 +23,7 @@ Done
 * Review and merge [jumpPosition JS fix](https://github.com/mozilla/dxr/pull/262).
 * Review and merge [fix for missing highlighted lines](https://github.com/mozilla/dxr/pull/263).
 * Give abbeyj hints about why annotations aren't showing up.
+* Got line-based query pipeline laid out, I think. Holy iterators, Batman.
 
 ## 2014-03-18
 * [Improved speed of the dictionary iterator routine shims in `six` by 20%](https://bitbucket.org/gutworth/six/pull-request/31/select-the-implementations-of-dictionary/diff).
