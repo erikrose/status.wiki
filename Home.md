@@ -13,10 +13,14 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-03-21
+* Replied to [peep secreview](https://bugzilla.mozilla.org/show_bug.cgi?id=968385#c8) by opsec.
+
 ## 2014-03-20
 * Reviewed [language pref patch](https://github.com/mozilla/dxr/pull/264), a temporary solution to multi-language support that will let us merge Rust support with minimal changes to DXR, so we don't have to redo those changes when ES lands.
 * Welcomed Marcell to the IRC channel. Introduced him.
 * Got query pipeline to a should-work state (rejiggered highlight_line() to take single-line content, rewrote the SQL in the trilite filter to be line-based). Began debugging.
+* Got the first successful line-based queries working! So far, so good.
 
 ## 2014-03-19
 * Headed off disaster on a dev-platform thread about permalinking.
