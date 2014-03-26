@@ -13,6 +13,16 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-03-26
+* Merged [wheel support](https://github.com/erikrose/peep/pull/27) for peep.
+
+## 2014-03-25
+* Got official blessing to use peep for deploys. Let the Playdoh fixing begin.
+* Wrote the talk [Why The DXR Community Works](https://people.mozilla.com/~erose/Why%20the%20DXR%20Community%20Works.mov).
+
+## 2014-03-23
+* Wrote the talk [DXR: Now 75% More Tolerable](https://speakerdeck.com/erikrose/dxr-now-75-percent-more-tolerable).
+
 ## 2014-03-21
 * Replied to [peep secreview](https://bugzilla.mozilla.org/show_bug.cgi?id=968385#c8) by opsec.
 
