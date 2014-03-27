@@ -13,6 +13,11 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-03-27
+* Released peep 1.0.
+* Merged [fix for highlighting around warnings](https://github.com/mozilla/dxr/pull/266).
+* Started reviewing [Rust support](https://github.com/mozilla/dxr/pull/270).
+
 ## 2014-03-26
 * Merged [wheel support](https://github.com/erikrose/peep/pull/27) for peep.
 
