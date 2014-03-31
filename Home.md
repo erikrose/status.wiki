@@ -13,6 +13,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-03-31
+* Released peep 1.0.1. Peep is now used to deploy gittip.
+
 ## 2014-03-27
 * Released peep 1.0.
 * Merged [fix for highlighting around warnings](https://github.com/mozilla/dxr/pull/266).
