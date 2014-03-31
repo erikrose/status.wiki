@@ -14,7 +14,7 @@ Done
 ====
 
 ## 2014-03-31
-* Released peep 1.0.1. Peep is now used to deploy gittip.
+* Released peep 1.0.1. Peep is now used to deploy Socorro and DXR and will soon be used by gittip, webwewant.mo, and everything Playdoh-based.
 * Prepared to run the new Rust DXR plugin over the Rust codebase on stage. We shut down the staging build job for now so the two don't collide while at the same format version.
 * Reviewed [Rust support](https://github.com/mozilla/dxr/pull/270) some more.
 
