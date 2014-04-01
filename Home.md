@@ -15,6 +15,7 @@ Done
 
 ## 2014-04-01
 * Reviewed and merged [a Vagrant fix](https://github.com/mozilla/dxr/pull/272).
+* Merged [peep support for .tar.bz2 archives](https://github.com/erikrose/peep/pull/32).
 
 ## 2014-03-31
 * Released peep 1.0.1. Peep is now used to deploy Socorro and DXR and will soon be used by gittip, webwewant.mo, and everything Playdoh-based.
