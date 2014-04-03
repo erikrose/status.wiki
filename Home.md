@@ -13,7 +13,7 @@ I work on this roughly from the bottom up.
 Done
 ====
 
-## 2014-04-03
+## 2014-04-02
 * Released peep 1.0.2.
 * Got a sketch of ExistsLikeFilter done enough to represent the "function" filter's needs.
 
