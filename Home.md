@@ -13,6 +13,10 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-04-03
+* Released peep 1.0.2.
+* Got a sketch of ExistsLikeFilter done enough to represent the "function" filter's needs.
+
 ## 2014-04-01
 * Reviewed and merged [a Vagrant fix](https://github.com/mozilla/dxr/pull/272).
 * Merged [peep support for .tar.bz2 archives](https://github.com/erikrose/peep/pull/32).
