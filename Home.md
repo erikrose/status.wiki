@@ -13,6 +13,20 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## Highlights
+
+* [Improved speed of the dictionary iterator routine shims in `six` by 20%](https://bitbucket.org/gutworth/six/pull-request/31/select-the-implementations-of-dictionary/diff).
+* Huge conference call with abbeyj and nrc about Rust, multi-language support, and future features and UI. We [resolved to land the Rust support ASAP](https://bugzilla.mozilla.org/show_bug.cgi?id=983472#c5), in the dirtiest way possible, turning DXR temporarily into a 2-headed monster which shows C++ filters for one instance and Rust ones for another: no multi-language-at-once support at the moment. Then I'll come along and rewrite everything for ES, and we'll do proper multilanguage support at that time.
+* Reviewed [port of docs to Sphinx](https://github.com/mozilla/dxr/pull/260). [DXR docs are now on readthedocs.org.](http://dxr.readthedocs.org/)
+* [Responded](https://bugzilla.mozilla.org/show_bug.cgi?id=983472#c4) to nrc's Rust plans.
+* Cleaned up and merged the upgrade to Saucy, the upgrade to clang/LLVM 3.3, deploy-time building of the nunjucks templates, the removal of Puppet.
+* Released peep 1.0, 1.0.1, and 1.0.2.
+* Got official blessing to use peep for deploys. Let the Playdoh fixing begin.
+* Lots of Rust plugin reviews
+* Wrote the talk [Why The DXR Community Works](https://people.mozilla.com/~erose/Why%20the%20DXR%20Community%20Works.mov).
+* Wrote the talk [DXR: Now 75% More Tolerable](https://speakerdeck.com/erikrose/dxr-now-75-percent-more-tolerable).
+* Got the first successful line-based queries working! So far, so good.
+
 ## 2014-04-02
 * Released peep 1.0.2.
 * Got a sketch of ExistsLikeFilter done enough to represent the "function" filter's needs.
