@@ -13,6 +13,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-04-03
+* Reviewed and merged [multi-region highlighting](https://github.com/mozilla/dxr/pull/267).
+
 ## Highlights
 
 * [Improved speed of the dictionary iterator routine shims in `six` by 20%](https://bitbucket.org/gutworth/six/pull-request/31/select-the-implementations-of-dictionary/diff).
