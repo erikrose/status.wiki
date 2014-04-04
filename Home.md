@@ -13,6 +13,11 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-04-04
+* Reviewed GSOC proposal.
+* Commented on [willkg's proposed method](https://github.com/erikrose/peep/issues/19) of doing tarball installs in peep.
+* Made a suggestion to close [the pip-path-from-env-var peep issue](https://github.com/erikrose/peep/issues/33).
+
 ## 2014-04-03
 * Reviewed and merged [multi-region highlighting](https://github.com/mozilla/dxr/pull/267).
 * Reviewed warning icon restoration and flex width again.
