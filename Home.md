@@ -15,6 +15,8 @@ Done
 
 ## 2014-04-03
 * Reviewed and merged [multi-region highlighting](https://github.com/mozilla/dxr/pull/267).
+* Reviewed warning icon restoration and flex width again.
+* Worked on rewriting remaining structural filters for line-based search.
 
 ## Highlights
 
