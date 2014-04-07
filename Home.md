@@ -15,6 +15,7 @@ Done
 
 ## 2014-04-07
 * Worked on Poetic APIs talk for PyCon.
+* Merged [flexbox-based search panel](https://github.com/mozilla/dxr/pull/271).
 
 ## 2014-04-04
 * Reviewed GSOC proposal.
