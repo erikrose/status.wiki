@@ -13,6 +13,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-04-07
+* Worked on Poetic APIs talk for PyCon.
+
 ## 2014-04-04
 * Reviewed GSOC proposal.
 * Commented on [willkg's proposed method](https://github.com/erikrose/peep/issues/19) of doing tarball installs in peep.
