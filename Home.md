@@ -17,7 +17,7 @@ Done
 * Polished Poetic APIs.
 
 ## 2014-04-08
-* Reworked Poetic APIs intro talk for PyCon.
+* Worked on Poetic APIs. Reworked intro. Rehearsed.
 
 ## 2014-04-07
 * Worked on Poetic APIs talk for PyCon.
