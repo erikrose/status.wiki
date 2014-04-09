@@ -13,8 +13,11 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-04-09
+* Polished Poetic APIs.
+
 ## 2014-04-08
-* Worked on Poetic APIs talk for PyCon.
+* Reworked Poetic APIs intro talk for PyCon.
 
 ## 2014-04-07
 * Worked on Poetic APIs talk for PyCon.
