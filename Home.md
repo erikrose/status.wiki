@@ -13,6 +13,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-04-08
+* Worked on Poetic APIs talk for PyCon.
+
 ## 2014-04-07
 * Worked on Poetic APIs talk for PyCon.
 * Merged [flexbox-based search panel](https://github.com/mozilla/dxr/pull/271).
