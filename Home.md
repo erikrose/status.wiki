@@ -13,6 +13,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-04-17
+* Designed pip's requirements.txt 2.0 format. Surveyed some existing files. Sketched some possibilities.
+
 ## 2014-04-09
 * Polished Poetic APIs.
 
