@@ -15,6 +15,8 @@ Done
 
 ## 2014-04-17
 * Designed pip's requirements.txt 2.0 format. Surveyed some existing files. Sketched some possibilities.
+* Reviewed Jamon's initial proposal for DXR permalinks.
+* Asked fubar if a releng helper would help with tree indexing.
 
 ## 2014-04-09
 * Polished Poetic APIs.
