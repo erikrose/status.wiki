@@ -13,6 +13,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-04-21
+* Discussed permalink strategy with jamon. He's going to try to get local permalinking working, and then we'll figure out what URL to park it at. We'll probably start with some explicit button to link to it, and maybe later we'll make *every* DXR URL contain a rev.
+
 ## 2014-04-17
 * Designed pip's requirements.txt 2.0 format. Surveyed some existing files. Sketched some possibilities.
 * Reviewed Jamon's initial proposal for DXR permalinks.
