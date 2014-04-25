@@ -15,7 +15,8 @@ Done
 ====
 
 ## 2014-04-25
-* Helped mhoye get his DXR Vagrant box up. Shared folder failures galore.
+* Helped mhoye get his DXR Vagrant box up. Shared folder failures galore. 4.3.10 is a bad Virtualbox release. Avoid it. Also, we need instructions in the DXR docs about how to set it up with a real repo. The tests are lousy examples because they have that extra ".in" step and don't involve a VCS checkout.
+* Loaded line-based searching back into my head and tried to figure out UnionFilters with left joins: how to compose them out of ExistsFilters.
 
 ## 2014-04-21
 * Discussed permalink strategy with jamon. He's going to try to get local permalinking working, and then we'll figure out what URL to park it at. We'll probably start with some explicit button to link to it, and maybe later we'll make *every* DXR URL contain a rev.
