@@ -13,6 +13,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-04-25
+* Helped mhoye get his DXR Vagrant box up. Shared folder failures galore.
+
 ## 2014-04-21
 * Discussed permalink strategy with jamon. He's going to try to get local permalinking working, and then we'll figure out what URL to park it at. We'll probably start with some explicit button to link to it, and maybe later we'll make *every* DXR URL contain a rev.
 
