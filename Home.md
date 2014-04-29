@@ -14,6 +14,13 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-04-29
+* Gave Schalk some ideas of things to work on.
+* With jcranmer and jamon, designed permalink handling of VCS storages.
+
+## 2014-04-28
+* Worked on line-based search.
+
 ## 2014-04-25
 * Helped mhoye get his DXR Vagrant box up. Shared folder failures galore. 4.3.10 is a bad Virtualbox release. Avoid it. Also, we need instructions in the DXR docs about how to set it up with a real repo. The tests are lousy examples because they have that extra ".in" step and don't involve a VCS checkout.
 * Loaded line-based searching back into my head and tried to figure out UnionFilters with left joins: how to compose them out of ExistsFilters.
