@@ -14,6 +14,12 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-05-01
+* Added DXR to the [GetInvolved](https://wiki.mozilla.org/Webdev/GetInvolved) page.
+
+## 2014-04-30
+* Got a UnionFilter (for positive queries) to a should-work state.
+
 ## 2014-04-29
 * Gave Schalk some ideas of things to work on.
 * With jcranmer and jamon, designed permalink handling of VCS storages.
