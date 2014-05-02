@@ -14,6 +14,15 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-05-02
+
+Turn the whole query system right-side-out.
+
+* DXR's query machinery has been inside out from the moment it was born. Rather than looping through all existing filters and asking each to take its bite out of the query, we now loop over query terms and dispatch to each filter based on the filter name the parser detects. This enables us to write a UnionFilter without going crazy. So `filters` becomes a dict, the `param` moves into the dict key, filters deal with only a term at a time, and filter() returns one tuple rather than yielding several.
+* Have QueryVisitor spit out a list of term dicts rather than nesting them all into a bigger dict by filter type.
+* Break TrigramSearchFilter into 2 classes: one for text and one for regexes.
+* Teach results() about join clauses.
+
 ## 2014-05-01
 * Added DXR to the [GetInvolved](https://wiki.mozilla.org/Webdev/GetInvolved) page.
 
