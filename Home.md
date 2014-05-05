@@ -16,6 +16,7 @@ Done
 
 ## 2014-05-05
 * Talk to phrawzty about DXR ES cluster needs. He'll give me a strawman. Also brought him up to speed on Shiva as a possible component to the rethought Socorro deployment process.
+* Rewrote all DXR's filters to conform to the new filter machinery: line-based, shorter, probably faster, and an order of magnitude fewer queries.
 
 ## 2014-05-02
 
