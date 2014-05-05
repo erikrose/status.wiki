@@ -14,6 +14,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-05-05
+* Talk to phrawzty about DXR ES cluster needs. He'll give me a strawman. Also brought him up to speed on Shiva as a possible component to the rethought Socorro deployment process.
+
 ## 2014-05-02
 
 Turn the whole query system right-side-out.
