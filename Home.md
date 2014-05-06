@@ -14,9 +14,16 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-05-06
+* Compensate for clang have 1-based column indices while trilite is 0-based.
+* UnionFilters didn't work out like I thought they would. Came up with a different solution using independent subqueries.
+
 ## 2014-05-05
 * Talk to phrawzty about DXR ES cluster needs. He'll give me a strawman. Also brought him up to speed on Shiva as a possible component to the rethought Socorro deployment process.
 * Rewrote all DXR's filters to conform to the new filter machinery: line-based, shorter, probably faster, and an order of magnitude fewer queries.
+* Debugged
+ * Made LocalNamer a Formatter.
+ * Convinced HTML builder that line breaks are in fact not in the DB anymore.
 
 ## 2014-05-02
 
