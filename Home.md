@@ -15,7 +15,7 @@ Done
 ====
 
 ## 2014-05-06
-* Compensate for clang have 1-based column indices while trilite is 0-based.
+* Compensate for clang having 1-based column indices while trilite is 0-based.
 * UnionFilters didn't work out like I thought they would. Came up with a different solution using independent subqueries.
 
 ## 2014-05-05
