@@ -14,6 +14,11 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-05-07
+* Plugged DXR and outlined its roadmap on the Yammer thread about internal tooling.
+* Got UnionFilters working with both single- and multi-table subfilters. Bent SQL to do things I never knew it could do.
+* Line-based search no longer a joke: 119 of 139 tests passing.
+
 ## 2014-05-06
 * Compensate for clang having 1-based column indices while trilite is 0-based.
 * UnionFilters didn't work out like I thought they would. Came up with a different solution using independent subqueries.
