@@ -14,6 +14,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-05-08
+* Squash test failures.
+
 ## 2014-05-07
 * Plugged DXR and outlined its roadmap on the Yammer thread about internal tooling.
 * Got UnionFilters working with both single- and multi-table subfilters. Bent SQL to do things I never knew it could do.
