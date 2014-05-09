@@ -9,13 +9,14 @@ I work on this roughly from the bottom up.
 * Can Shiva recover if you screw up and make your deploy script unrunnable?
 * Blog about why DXR is so successful at attracting contributors.
 * Put up repo with ES tutorial outline.
+* Do a test moz-central build to see what the difference in speed and DB size is.
 
 Done
 ====
 
 ## 2014-05-09
 * Line-by-line search is now passing all tests!
-* Doing a test moz-central build to see what the difference in speed and DB size is.
+* Merged master into line-by-line. Chasing a warnings test failure, probably coming out of the clang plugin.
 
 ## Highlights
 * Reviewed and merged [multi-region highlighting](https://github.com/mozilla/dxr/pull/267).
