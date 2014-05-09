@@ -13,6 +13,10 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-05-09
+* Line-by-line search is now passing all tests!
+* Doing a test moz-central build to see what the difference in speed and DB size is.
+
 ## Highlights
 * Reviewed and merged [multi-region highlighting](https://github.com/mozilla/dxr/pull/267).
 # [Designing Poetic APIs](http://pyvideo.org/video/2647/designing-poetic-apis) talk
