@@ -9,10 +9,13 @@ I work on this roughly from the bottom up.
 * Can Shiva recover if you screw up and make your deploy script unrunnable?
 * Blog about why DXR is so successful at attracting contributors.
 * Put up repo with ES tutorial outline.
-* Do a test moz-central build to see what the difference in speed and DB size is.
 
 Done
 ====
+
+## 2014-05-12
+* Fixed warnings test failures. This brings line-by-line up to date with master with no test failures.
+* Did a test moz-central build to see what the difference in speed and DB size was.
 
 ## 2014-05-09
 * Line-by-line search is now passing all tests!
