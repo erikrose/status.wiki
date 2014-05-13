@@ -17,6 +17,7 @@ Done
 ## 2014-05-13
 * Marcell's going to work on JS analysis.
 * Found the missing index that was slowing down HTML building in line-by-line branch.
+* Chased slow structural queries on line-by-line branch.
 
 ## 2014-05-12
 * Fixed warnings test failures. This brings line-by-line up to date with master with no test failures.
