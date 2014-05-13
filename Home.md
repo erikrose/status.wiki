@@ -9,9 +9,14 @@ I work on this roughly from the bottom up.
 * Can Shiva recover if you screw up and make your deploy script unrunnable?
 * Blog about why DXR is so successful at attracting contributors.
 * Put up repo with ES tutorial outline.
+* Run a new build of a large project to make sure the FOREIGN KEY specification causes a useful index to be created.
 
 Done
 ====
+
+## 2014-05-13
+* Marcell's going to work on JS analysis.
+* Found the missing index that was slowing down HTML building in line-by-line branch.
 
 ## 2014-05-12
 * Fixed warnings test failures. This brings line-by-line up to date with master with no test failures.
