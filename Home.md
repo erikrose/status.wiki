@@ -17,6 +17,7 @@ Done
 * Fixed warnings test failures. This brings line-by-line up to date with master with no test failures.
 * Did a test moz-central build to see what the difference in speed and DB size was.
 * Merged [peep support for GitHub archives](https://github.com/erikrose/peep/pull/38), so we can have secure installs of things that are from hash-pinned GitHub checkouts.
+* Homed in on what Marcell wants to work on. Sent some mails.
 
 ## 2014-05-09
 * Line-by-line search is now passing all tests!
