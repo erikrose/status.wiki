@@ -14,6 +14,10 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-05-14
+* Found a fast way to do structural queries (and intersections and exclusions of them).
+* Started looking at how to get the relevant extents under this scheme.
+
 ## 2014-05-13
 * Marcell's going to work on JS analysis.
 * Found the missing index that was slowing down HTML building in line-by-line branch.
