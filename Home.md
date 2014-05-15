@@ -14,6 +14,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-05-15 (continued)
+* Debated [our anonymous function guidelines for JS](https://github.com/mozilla/webdev-bootcamp/pull/41).
+
 ## Weekly Highlights
 * Finished line-based searching. Got it passing all tests and brought up to date with master. Decided not to deploy it due to poor performance. We'll switch straight to ES, benching first to make sure it'll suit.
 * Got clang plugin to emit proper line-based extents for warnings.
