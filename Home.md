@@ -14,6 +14,15 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## Weekly Highlights
+* Finished line-based searching. Got it passing all tests and brought up to date with master. Decided not to deploy it due to poor performance. We'll switch straight to ES, benching first to make sure it'll suit.
+* Got clang plugin to emit proper line-based extents for warnings.
+* Merged [peep support for GitHub archives](https://github.com/erikrose/peep/pull/38), so we can have secure installs of things that are from hash-pinned GitHub checkouts.
+* Marcell is going to work on JS analysis.
+
+## 2014-05-15
+* Found more slow cases of structural queries. Tried various other possible query shapes. Concluded that [SQLite just can't handle line-based searching with a schema like this one](https://bugzilla.mozilla.org/show_bug.cgi?id=956849#c9). Let's go straight to ES and do benchmarking as the first thing.
+
 ## 2014-05-14
 * Found a fast way to do structural queries (and intersections and exclusions of them).
 * Started looking at how to get the relevant extents under this scheme.
