@@ -9,7 +9,7 @@ I work on this roughly from the bottom up.
 * Can Shiva recover if you screw up and make your deploy script unrunnable?
 * Blog about why DXR is so successful at attracting contributors.
 * Put up repo with ES tutorial outline.
-* Run a new build of a large project to make sure the FOREIGN KEY specification causes a useful index to be created.
+
 
 Done
 ====
