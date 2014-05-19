@@ -14,6 +14,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-05-16
+* Knocked together a rough ES mapping for DXR data.
+
 ## 2014-05-15 (continued)
 * Debated [our anonymous function guidelines for JS](https://github.com/mozilla/webdev-bootcamp/pull/41).
 
