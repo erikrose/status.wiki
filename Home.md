@@ -16,6 +16,7 @@ Done
 
 ## 2014-05-19
 * Revised and merged [new anonymous function guidelines for JS](https://github.com/mozilla/webdev-bootcamp/pull/41).
+* Filed a [bunch](https://bugzilla.mozilla.org/show_bug.cgi?id=1012772) [of](https://bugzilla.mozilla.org/show_bug.cgi?id=795764#c7) [bugs](https://bugzilla.mozilla.org/show_bug.cgi?id=996036) on the new in-content prefs.
 
 ## 2014-05-16
 * Knocked together a rough ES mapping for DXR data.
