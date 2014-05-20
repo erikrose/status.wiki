@@ -14,6 +14,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-05-20
+* Figured out query shapes for trigram-accelerated phrase matching, glob matching.
+
 ## 2014-05-19
 * Revised and merged [new anonymous function guidelines for JS](https://github.com/mozilla/webdev-bootcamp/pull/41).
 * Filed a [bunch](https://bugzilla.mozilla.org/show_bug.cgi?id=1012772) [of](https://bugzilla.mozilla.org/show_bug.cgi?id=795764#c7) [bugs](https://bugzilla.mozilla.org/show_bug.cgi?id=996036) on the new in-content prefs.
