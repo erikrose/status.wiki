@@ -15,7 +15,9 @@ Done
 ====
 
 ## 2014-05-20
-* Figured out query shapes for trigram-accelerated phrase matching, glob matching.
+* Figured out query shapes for trigram-accelerated phrase matching, glob matching, regex searching.
+* Determined we'll probably have to do our own highlighting app-side.
+* Hit OOM errors indexing with elasticsearch-py. Spent some time optimizing pyelasticsearch's bulk indexing, which is several orders of magnitude slower, to see if it leaks RAM too.
 
 ## 2014-05-19
 * Revised and merged [new anonymous function guidelines for JS](https://github.com/mozilla/webdev-bootcamp/pull/41).
