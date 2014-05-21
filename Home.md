@@ -14,6 +14,10 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-05-21
+* Adapted pyelasticsearch to use elasticsearch-py's transport layer.
+* Found that the mem leak was due to wrapping the bulk-index in nosetests.
+
 ## 2014-05-20
 * Figured out query shapes for trigram-accelerated phrase matching, glob matching, regex searching.
 * Determined we'll probably have to do our own highlighting app-side.
