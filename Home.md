@@ -18,7 +18,7 @@ Done
 * Adapted pyelasticsearch to use elasticsearch-py's transport layer.
 * Found that the mem leak was due to wrapping the bulk-index in nosetests.
 * Got docs loading at 10,833/s.
-* Discovered ES's query planner isn't very smart. Tried to force it to run the wildcard query last with `post_filter`. That didn't work.
+* Discovered ES's query planner isn't very smart. Tried to force it to run the wildcard query last with `post_filter` and a bunch of other tricks. That didn't work. Let's see if [anybody else has any ideas](https://groups.google.com/forum/#!topic/elasticsearch/OINfxL6hIK8).
 
 ## 2014-05-20
 * Figured out query shapes for trigram-accelerated phrase matching, glob matching, regex searching.
