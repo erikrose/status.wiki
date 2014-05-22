@@ -14,6 +14,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-05-22
+* Spoke with Martijn over at ES. He has no idea why the `and` pipeline is so slow either, and now we're both confused. Yay!
+
 ## 2014-05-21
 * Adapted pyelasticsearch to use elasticsearch-py's transport layer.
 * Found that the mem leak was due to wrapping the bulk-index in nosetests.
