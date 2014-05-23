@@ -15,7 +15,7 @@ Done
 ====
 
 ## 2014-05-23
-* Worked on landing Rust support.
+* Worked on landing [Rust support](https://github.com/mozilla/dxr/pull/270). Made a few clean-up commits and asked for at least smoke tests.
 * Sketched first design of [moving language-specific filters to plugins](https://bugzilla.mozilla.org/show_bug.cgi?id=1015411).
 
 ## 2014-05-22
