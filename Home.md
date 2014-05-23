@@ -16,6 +16,7 @@ Done
 
 ## 2014-05-23
 * Worked on landing Rust support.
+* Sketched first design of [moving language-specific filters to plugins](https://bugzilla.mozilla.org/show_bug.cgi?id=1015411).
 
 ## 2014-05-22
 * Spoke with Martijn over at ES. He has no idea why the `and` pipeline is so slow either, and now we're both confused. Yay! But, in retrospect, I actually have this going about as fast as trilite does in production, and I'm doing it line-based instead of file-based. So really, it's quite impressive, and it beats the pants off the SQLite-base line-based searching. I can do any regex query on the 16M lines of moz-central code in <500ms. Substring matches take <20ms. So let's put the fact that it *should* be even faster on a shelf, call this a success, and go forward. And maybe one of these days I'll figure out what's going on and make everything 20ms. The upside is I don't have to finish my trigram extractor before going live, because ES runs naive regex queries just as fast as trigram-filtered ones. So that saves dev time. It's algorithmically unsatisfying, but there you go. So I think I'll take a day or two and merge some of the outstanding PRs, like Rust, and, if I don't have any further brilliant ideas while showering, proceed with the ES port.
