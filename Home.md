@@ -16,6 +16,12 @@ Done
 
 ## 2014-05-27
 * Helped Jamon with his Stripe Open-Source Retreat proposal.
+* Redesigned DXR's plugin interface to...
+ * [Split out language-specific (and potentially other) filters](https://bugzilla.mozilla.org/show_bug.cgi?id=1015411) so the work on Rust and JS aren't blocked on the ES transition (and for general modularity)
+ * Make indexing storage-format-agnostic and querying somewhat so
+ * Elminate global vars
+ * Be made of actual packages so you can import them, improving testability and ultimately letting us have third-party plugins, registered with entrypoints or some other mechanism.
+ * Have less boilerplate
 
 ## 2014-05-23
 * Worked on landing [Rust support](https://github.com/mozilla/dxr/pull/270). Made a few clean-up commits and asked for at least smoke tests.
