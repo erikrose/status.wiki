@@ -22,6 +22,7 @@ Done
  * Elminate global vars
  * Be made of actual packages so you can import them, improving testability and ultimately letting us have third-party plugins, registered with entrypoints or some other mechanism.
  * Have less boilerplate
+* Got sant0sh spun up working on some CSS bugs.
 
 ## 2014-05-23
 * Worked on landing [Rust support](https://github.com/mozilla/dxr/pull/270). Made a few clean-up commits and asked for at least smoke tests.
