@@ -14,6 +14,10 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-05-28
+* Worked more on plugin API redesign. Now it also...
+ * Enables the transition to request-time rendering
+
 ## 2014-05-27
 * Helped Jamon with his Stripe Open-Source Retreat proposal.
 * Redesigned DXR's plugin interface to...
