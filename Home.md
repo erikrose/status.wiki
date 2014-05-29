@@ -14,9 +14,13 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-05-29
+* [External links fail to open in Firefox](https://bugzilla.mozilla.org/show_bug.cgi?id=1017595).
+
 ## 2014-05-28
 * Worked more on plugin API redesign. Now it also...
  * Enables the transition to request-time rendering
+* Coordinated Marcell's first day.
 
 ## 2014-05-27
 * Helped Jamon with his Stripe Open-Source Retreat proposal.
