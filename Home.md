@@ -14,6 +14,15 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## Highlights
+* Loaded mozilla-central into ES. Optimized so we can do it in half an hour rather than 5 hours (11K docs/sec).
+* Worked out ES analyzers and query shapes for trigram-accelerated phrase matching, glob matching, and regex searching. Benchmarked. Substring matches take 20ms.
+* Noticed ES wasn't using the trigrams to speed the regexes. After confounding one of ES's search consultants, came up with [a way to speed regex and glob matching from 500ms to 100ms](https://groups.google.com/d/msg/elasticsearch/OINfxL6hIK8/E5aSd1qA4tsJ).
+* Moved [Rust support](https://github.com/mozilla/dxr/pull/270) toward landing. Made a few clean-up commits and asked for at least smoke tests.
+* Designed [new plugin API](https://github.com/erikrose/dxr/blob/86fb88c17b8a3a81895ec4a56b5c1f1bf4c205b5/DXR%20plugin%20redesign.py), which enables Marcell's JS work and the ES work.
+* Coordinated Marcell's first day.
+
+
 ## 2014-05-29
 * [External links fail to open in Firefox](https://bugzilla.mozilla.org/show_bug.cgi?id=1017595).
 * Worked on plugin API some more.
