@@ -16,7 +16,9 @@ Done
 
 ## 2014-05-29
 * [External links fail to open in Firefox](https://bugzilla.mozilla.org/show_bug.cgi?id=1017595).
-* Worked on plugin API some more. Htmlifiers are going away, to be replaced with realtime property generators, which will allow us to syntax-color code out of a VCS at request time.
+* Worked on plugin API some more.
+ * Htmlifiers are going away, to be replaced with realtime property generators, which will allow us to syntax-color code out of a VCS at request time.
+ * We'll be able to parallelize tree building thanks to no shared on-disk state.
 
 ## 2014-05-28
 * Worked more on plugin API redesign. Now it also...
