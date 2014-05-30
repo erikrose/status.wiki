@@ -14,6 +14,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-05-30
+* Improved documentation, a Q2 goal.
+
 ## Highlights
 * Loaded mozilla-central into ES. Optimized so we can do it in half an hour rather than 5 hours (11K docs/sec).
 * Worked out ES analyzers and query shapes for trigram-accelerated phrase matching, glob matching, and regex searching. Benchmarked. Substring matches take 20ms.
