@@ -17,6 +17,8 @@ Done
 ## 2014-05-30
 * Improved documentation, a Q2 goal.
  * Merged [a third-party rewrite of the deployment docs](https://github.com/mozilla/dxr/pull/278).
+ * Wrote a Getting Started doc.
+ * Rewrote Deployment docs.
 
 ## Highlights
 * Loaded mozilla-central into ES. Optimized so we can do it in half an hour rather than 5 hours (11K docs/sec).
