@@ -8,8 +8,6 @@ I work on this roughly from the bottom up.
 * https://bugzilla.mozilla.org/show_bug.cgi?id=915209
 * Can Shiva recover if you screw up and make your deploy script unrunnable?
 * Blog about why DXR is so successful at attracting contributors.
-* Put up repo with ES tutorial outline.
-
 
 Done
 ====
@@ -19,6 +17,7 @@ Done
  * Merged [a third-party rewrite of the deployment docs](https://github.com/mozilla/dxr/pull/278).
  * Wrote a Getting Started doc.
  * Rewrote Deployment docs.
+* Put up repo with ES tutorial outline.
 
 ## Highlights
 * Loaded mozilla-central into ES. Optimized so we can do it in half an hour rather than 5 hours (11K docs/sec).
