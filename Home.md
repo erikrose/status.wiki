@@ -12,6 +12,10 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-06-02
+* Spun up Marcell.
+* Merged [warning message for badly formed URL-based requirements](https://github.com/erikrose/peep/pull/41).
+
 ## 2014-05-30
 * Improved documentation, a Q2 goal.
  * Merged [a third-party rewrite of the deployment docs](https://github.com/mozilla/dxr/pull/278).
