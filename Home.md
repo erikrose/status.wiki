@@ -13,7 +13,7 @@ Done
 ====
 
 ## 2014-06-02
-* Spun up Marcell.
+* Spun up Marcell. Did DXR brain dump, housing, set up 1:1s, lappie setup.
 * Merged [warning message for badly formed URL-based requirements](https://github.com/erikrose/peep/pull/41).
 
 ## 2014-05-30
