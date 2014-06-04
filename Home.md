@@ -12,6 +12,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-06-03
+* Worked on Configuration documentation.
+
 ## 2014-06-02
 * Spun up Marcell. Did DXR brain dump, housing, set up 1:1s, lappie setup.
 * Merged [warning message for badly formed URL-based requirements](https://github.com/erikrose/peep/pull/41).
