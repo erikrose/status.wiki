@@ -12,7 +12,7 @@ I work on this roughly from the bottom up.
 Done
 ====
 
-## 2014-06-05
+## 2014-06-04
 * Finished Configuration documentation.
 * Morphed the highlighting docs into general end-user docs.
 * Started Development chapter.
