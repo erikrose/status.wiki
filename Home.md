@@ -13,7 +13,9 @@ Done
 ====
 
 ## 2014-06-05
-* Finished Configuration documentation. Started Development chapter.
+* Finished Configuration documentation.
+* Morphed the highlighting docs into general end-user docs.
+* Started Development chapter.
 
 ## 2014-06-03
 * Worked on Configuration documentation.
