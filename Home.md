@@ -12,6 +12,15 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## Weekly Highlights
+* Merged [a third-party rewrite of the deployment docs](https://github.com/mozilla/dxr/pull/278).
+* Started rewriting and bringing up to date the rest of the docs. Finished so far:
+ * Getting Started (completely new)
+ * Configuration (now true and with proper grammar)
+ * Deployment (true and simpler)
+ * End-User docs
+* To come: Development, Architecture
+
 ## 2014-06-04
 * Finished Configuration documentation.
 * Morphed the highlighting docs into general end-user docs.
