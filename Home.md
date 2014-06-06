@@ -5,9 +5,9 @@ I work on this roughly from the bottom up.
 * Maybe unify config files (or formats, at least), and then we can make make_app() work during the build process, and then we can use url_for() everywhere instead of cobbling together our own paths. [This will probably happen at the same time as switching to request-time rendering.]
 * [Revise DXR's plugin API to require less boilerplate and fewer singletons](https://bugzilla.mozilla.org/show_bug.cgi?id=883363).
 * `_all` index so we can query multiple indices at once: https://github.com/rhec/pyelasticsearch/issues/127. I've messed with concat. NEXT, make sure all callers of concat can accept '_all'.
-* https://bugzilla.mozilla.org/show_bug.cgi?id=915209
 * Can Shiva recover if you screw up and make your deploy script unrunnable?
 * Blog about why DXR is so successful at attracting contributors.
+* Clean up es branch, and push it so Marcell can base stuff on it.
 
 Done
 ====
