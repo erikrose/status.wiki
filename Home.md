@@ -12,6 +12,10 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-06-06
+* Reviewed and merged Marcell's 2nd PR: [the factoring out of the no-results message](https://github.com/mozilla/dxr/pull/284).
+* Made an official #peep channel, due to popular demand.
+
 ## 2014-06-05
 * Planned the world with Marcell. Now we know how we're going to attack JS analysis. Step one: Marcell reviews existing work. Then he chases searching by function name.
 
