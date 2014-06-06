@@ -12,6 +12,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-06-05
+* Planned the world with Marcell. Now we know how we're going to attack JS analysis. Step one: Marcell reviews existing work. Then he chases searching by function name.
+
 ## Weekly Highlights
 * Merged [a third-party rewrite of the deployment docs](https://github.com/mozilla/dxr/pull/278).
 * Started rewriting and bringing up to date the rest of the docs. Finished so far:
