@@ -11,6 +11,10 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-06-09
+* Finished up the big doc rewrite.
+* Chased a callers: bug jwatt found, with abbeyj.
+
 ## 2014-06-06
 * Reviewed and merged Marcell's 2nd PR: [the factoring out of the no-results message](https://github.com/mozilla/dxr/pull/284).
 * Made an official #peep channel, due to popular demand.
