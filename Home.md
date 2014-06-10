@@ -11,6 +11,12 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-06-10
+* Answered/filed 666 emails, mostly.
+* Booked travel and hotel for OSCON.
+* Helped a new DXR contrib [get set up](https://github.com/mozilla/dxr/issues/286#issuecomment-45553495).
+* Miscellaneous intern questions
+
 ## 2014-06-09
 * Finished up the [big doc rewrite](https://dxr.readthedocs.org/).
 * Chased a `callers:` bug jwatt found, with abbeyj.
