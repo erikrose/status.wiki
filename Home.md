@@ -11,8 +11,12 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-06-11
+* Reviewed [AST refactor on spiderfluky](https://github.com/erikrose/spiderflunky/pull/3).
+* Talked with Marcell about JS fuzzers for testing and autogenerating our Node subclasses from the [JS parser spec](https://developer.mozilla.org/en-US/docs/Mozilla/Projects/SpiderMonkey/Parser_API).
+
 ## 2014-06-10
-* Answered/filed 666 emails, mostly.
+* Started shoveling through my 666 emails, mostly.
 * Booked travel and hotel for OSCON.
 * Helped a new DXR contrib [get set up](https://github.com/mozilla/dxr/issues/286#issuecomment-45553495).
 * Miscellaneous intern questions
