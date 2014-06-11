@@ -14,6 +14,7 @@ Done
 ## 2014-06-11
 * Reviewed [AST refactor on spiderfluky](https://github.com/erikrose/spiderflunky/pull/3).
 * Talked with Marcell about JS fuzzers for testing and autogenerating our Node subclasses from the [JS parser spec](https://developer.mozilla.org/en-US/docs/Mozilla/Projects/SpiderMonkey/Parser_API).
+* Caught up on expenses.
 
 ## 2014-06-10
 * Started shoveling through my 666 emails, mostly.
