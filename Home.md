@@ -12,6 +12,7 @@ Done
 ## 2014-06-12
 * Inbox 0! Started making toothier mail filters.
 * Reviewed [macro corner case fix](https://github.com/mozilla/dxr/pull/287/files).
+* Reviewed the beginning of a [JS-grammar-parsing grammar](https://gist.github.com/mvcisback/e7d6315e12b3a8cd50a7).
 
 ## 2014-06-11
 * Reviewed [AST refactor on spiderfluky](https://github.com/erikrose/spiderflunky/pull/3).
