@@ -7,6 +7,7 @@ I work on this roughly from the bottom up.
 * `_all` index so we can query multiple indices at once: https://github.com/rhec/pyelasticsearch/issues/127. I've messed with concat. NEXT, make sure all callers of concat can accept '_all'.
 * Can Shiva recover if you screw up and make your deploy script unrunnable?
 * Blog about why DXR is so successful at attracting contributors.
+* Solicit some feedback-cycle feedback.
 
 Done
 ====
