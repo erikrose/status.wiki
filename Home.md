@@ -12,6 +12,10 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-06-12
+* Inbox 0! Started making toothier mail filters.
+* Reviewed [macro corner case fix](https://github.com/mozilla/dxr/pull/287/files).
+
 ## 2014-06-11
 * Reviewed [AST refactor on spiderfluky](https://github.com/erikrose/spiderflunky/pull/3).
 * Talked with Marcell about JS fuzzers for testing and autogenerating our Node subclasses from the [JS parser spec](https://developer.mozilla.org/en-US/docs/Mozilla/Projects/SpiderMonkey/Parser_API).
