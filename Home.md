@@ -9,12 +9,14 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-06-12
+* DXR documentation and query language limitations: https://bugzilla.mozilla.org/show_bug.cgi?id=813516#c6
+
 ## Weekly Highlights
 * Marcell is doing great. He got a couple of DXR patches in just to orient himself. We have a plan to attack JS analysis, and it's forward-compatible if we get ambitious and try for multi-file analysis someday. He's taking ownership of spiderflunky, cleaned it up, and ported it to optionally use acorn.js.
 * Completed the [big doc rewrite](https://dxr.readthedocs.org/) (Q2 goal).
 * Made an official #peep channel, due to popular demand.
 * Put [new plugin API sketch](https://github.com/mozilla/dxr/blob/es/dxr/plugins.py#L44) in place on a branch so Marcell can base stuff on it. (Next: use it.)
-
 
 ## 2014-06-12
 * Inbox 0! Started making toothier mail filters.
