@@ -9,6 +9,10 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-06-13
+* Rename DxrPlugin to Plugin. Factor out the methods that are the same between FileIndexer and FileSkimmer. Make some vocab more consistent (file vs. doc, 2 different kinds of "path").
+* Design and implement (but not test yet) a plugin registration system based on setuptools entry points.
+
 ## 2014-06-12
 * DXR documentation and query language limitations: https://bugzilla.mozilla.org/show_bug.cgi?id=813516#c6
 
