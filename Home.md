@@ -9,6 +9,12 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## Upcoming highlights
+* Plugin API work:
+ * We can have third-party plugins now, living outside the codebase, registered with entry points.
+ * The DB is no longer coupled to the plugins.
+ * Plugins are now shorter. Simple ones are 1 file instead of 3 files and a folder.
+
 ## 2014-06-14
 * Do urllink in the new plugin API. Correct some of the problems it revealed.
 * Correct docs of plugin API. Materialize a TreeIndexer out of thin air if a plugin lacks one: less boilerplate for simple things like urllink.
