@@ -9,6 +9,10 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-06-14
+* Do urllink in the new plugin API. Correct some of the problems it revealed.
+* Correct docs of plugin API. Materialize a TreeIndexer out of thin air if a plugin lacks one: less boilerplate for simple things like urllink.
+
 ## 2014-06-13
 * Rename DxrPlugin to Plugin. Factor out the methods that are the same between FileIndexer and FileSkimmer. Make some vocab more consistent (file vs. doc, 2 different kinds of "path").
 * Design and implement (but not test yet) a plugin registration system based on setuptools entry points.
