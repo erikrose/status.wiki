@@ -9,6 +9,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-06-17
+* Reviewed [Marcell's autogeneration of an analysis framework from the JS parser spec](https://github.com/erikrose/spiderflunky/pull/12).
+
 ## Upcoming highlights
 * Plugin API work:
  * We can have third-party plugins now, living outside the codebase, registered with entry points.
