@@ -10,7 +10,9 @@ Done
 ====
 
 ## 2014-06-17
-* Reviewed [Marcell's autogeneration of an analysis framework from the JS parser spec](https://github.com/erikrose/spiderflunky/pull/12).
+* Reviewed [Marcell's autogeneration of an analysis framework from the JS parser spec](https://github.com/erikrose/spiderflunky/pull/12). Clarified some things about the plugin system for him.
+* [Shopped for a new config system.](https://bugzilla.mozilla.org/show_bug.cgi?id=959728#c6)
+* Moved spiderflunky repo to the mozilla org, as it's starting to get attention (and I want notification mails to go to the right account). Got perms sorted out.
 
 ## Upcoming highlights
 * Plugin API work:
