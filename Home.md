@@ -9,6 +9,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-06-18
+* Thought long and hard about functional plugin API possibilities. It doesn't look good. (https://etherpad.mozilla.org/dxr-functional-plugins)
+
 ## 2014-06-17
 * Reviewed [Marcell's autogeneration of an analysis framework from the JS parser spec](https://github.com/erikrose/spiderflunky/pull/12). Clarified some things about the plugin system for him.
 * [Shopped for a new config system.](https://bugzilla.mozilla.org/show_bug.cgi?id=959728#c6)
