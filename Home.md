@@ -9,6 +9,10 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-06-19
+* Refined the plugin API based on our functional-inspired discussions. Sketched multiprocessing approach.
+* Came up with [what do do after caller queries for JS](https://github.com/mozilla/spiderflunky/issues/15): property ones.
+
 ## Weekly Highlights
 * Plugin API work:
  * We can have third-party plugins now, living outside the codebase, registered with entry points.
