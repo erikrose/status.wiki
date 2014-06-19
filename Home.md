@@ -9,6 +9,16 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## Weekly Highlights
+* Plugin API work:
+ * We can have third-party plugins now, living outside the codebase, registered with entry points.
+ * The DB is no longer coupled to the plugins.
+ * Plugins are now shorter. Simple ones are 1 file instead of 3 files and a folder.
+ * Parallelism for free
+* Moved spiderflunky repo to the mozilla org, as it's starting to get attention (and I want notification mails to go to the right account). Got perms sorted out.
+* [Shopped for a new config system.](https://bugzilla.mozilla.org/show_bug.cgi?id=959728#c6)
+* Port buglink and urllink to new plugin API.
+
 ## 2014-06-18
 * Thought long and hard about functional plugin API possibilities. It doesn't look good. (https://etherpad.mozilla.org/dxr-functional-plugins)
 
@@ -17,12 +27,6 @@ Done
 * [Shopped for a new config system.](https://bugzilla.mozilla.org/show_bug.cgi?id=959728#c6)
 * Moved spiderflunky repo to the mozilla org, as it's starting to get attention (and I want notification mails to go to the right account). Got perms sorted out.
 * [Played with recasting plugin arch in more functional terms.](https://etherpad.mozilla.org/dxr-functional-plugins)
-
-## Upcoming highlights
-* Plugin API work:
- * We can have third-party plugins now, living outside the codebase, registered with entry points.
- * The DB is no longer coupled to the plugins.
- * Plugins are now shorter. Simple ones are 1 file instead of 3 files and a folder.
 
 ## 2014-06-16
 * Do urllink in the new plugin API. Correct some of the problems it revealed.
