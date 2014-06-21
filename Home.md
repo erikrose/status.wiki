@@ -9,7 +9,7 @@ I work on this roughly from the bottom up.
 Done
 ====
 
-## 2014-06-21
+## 2014-06-20
 * Refactored plugin base classes. It began while trying to figure out how to detect text vs. binary files, guess encodings, and provide file contents efficiently to the plugins. That led to a cascading minor restructuring of the FileToIndex and FileToSkim constructors, which FINALLY gave them symmetry (at last!) and enabled us to completely do away with the vexatiously difficult to conceptualize FileViewData abstract class. Now FileToIndex is a kind of FileToSkim, method implementations are shared, and all is right with the world. This plugin architecture is now starting to have pretensions of elegance.
 * Figuring out the text vs. binary condundrum opens the door to plugins which process binary files. So, for example, we could search for JPEGs by dimension or EXIF data or turn up debug-build binary blobs that reference certain symbols.
 * Sketched in fine detail the framework that calls into the plugins and handles parallelization of work. This shook out the specs for many plugin base class methods, telling plugin authors what to expect with regard to process boundaries and the resulting consequences of large objects.
