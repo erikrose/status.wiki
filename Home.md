@@ -9,6 +9,11 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-06-23
+* Landed the plugin base class refactor.
+* Passed the tree config into skimmers. The plugin API is stable enough to write against now.
+* Gave review-cycle feedback to Laura, Kendall, Schalk. Solicited some more.
+
 ## 2014-06-20
 * Refactored plugin base classes. It began while trying to figure out how to detect text vs. binary files, guess encodings, and provide file contents efficiently to the plugins. That led to a cascading minor restructuring of the FileToIndex and FileToSkim constructors, which FINALLY gave them symmetry (at last!) and enabled us to completely do away with the vexatiously difficult to conceptualize FileViewData abstract class. Now FileToIndex is a kind of FileToSkim, method implementations are shared, and all is right with the world. This plugin architecture is now starting to have pretensions of elegance.
 * Figuring out the text vs. binary condundrum opens the door to plugins which process binary files. So, for example, we could search for JPEGs by dimension or EXIF data or turn up debug-build binary blobs that reference certain symbols.
