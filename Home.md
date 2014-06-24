@@ -12,6 +12,9 @@ Done
 ## 2014-06-24
 * Thought a bit more about a new config system. I would really prefer not to fix that right now before landing ES, unless it drastically cleans up the code I have to write for that.
 * Port pygmentize plugin to new API.
+* Port omniglot to new plugin API.
+* Merge master into es, just to get up to date (new docs, woo).
+* Chose with Marcell to do a spike of the DXR JS plugin using ternjs to see where that takes us. Should be only a day or two. The downside is tern wants to be asked specifically about each function, so we still have to parse the source ourselves to come up with the list. We'll see how much of a drag that is. Our other frontrunner is doing it ourselves in spiderflunky. We'll see how we feel after trying it the tern way.
 
 ## 2014-06-23
 * Landed the plugin base class refactor.
