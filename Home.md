@@ -9,6 +9,10 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-06-24
+* Thought a bit more about a new config system. I would really prefer not to fix that right now before landing ES, unless it drastically cleans up the code I have to write for that.
+* Port pygmentize plugin to new API.
+
 ## 2014-06-23
 * Landed the plugin base class refactor.
 * Passed the tree config into skimmers. The plugin API is stable enough to write against now.
