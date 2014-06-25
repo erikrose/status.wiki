@@ -9,6 +9,10 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-06-25
+* Files [bugs for remainder of ES port](https://bugzilla.mozilla.org/show_bug.cgi?id=1030307).
+* Designed two new deployment processes: one to support our initial ES deployment, and a parallel one for later, after we switch to request-time rendering.
+
 ## 2014-06-24
 * Thought a bit more about a new config system. I would really prefer not to fix that right now before landing ES, unless it drastically cleans up the code I have to write for that.
 * Port pygmentize plugin to new API.
