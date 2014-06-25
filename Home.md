@@ -10,7 +10,7 @@ Done
 ====
 
 ## 2014-06-25
-* Files [bugs for remainder of ES port](https://bugzilla.mozilla.org/show_bug.cgi?id=1030307).
+* Filed [bugs for remainder of ES port](https://bugzilla.mozilla.org/show_bug.cgi?id=1030307).
 * Designed two new deployment processes: one to support our initial ES deployment, and a parallel one for later, after we switch to request-time rendering.
 
 ## 2014-06-24
