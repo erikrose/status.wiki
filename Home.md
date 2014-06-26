@@ -9,6 +9,15 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## Weekly Highlights
+* Lots of discussion with Marcell. He's off chasing caller-finding algorithms like CFA2 and weighing their implementation difficulty against ready-made but not quite suitable projects like ternjs.
+* Refactored plugin base classes. It began while trying to figure out how to detect text vs. binary files, guess encodings, and provide file contents efficiently to the plugins. That led to a cascading minor restructuring of the FileToIndex and FileToSkim constructors, which FINALLY gave them symmetry (at last!) and enabled us to completely do away with the vexatiously difficult to conceptualize FileViewData abstract class. Now FileToIndex is a kind of FileToSkim, method implementations are shared, and all is right with the world. This plugin architecture is now starting to have pretensions of elegance.
+* Figuring out the text vs. binary condundrum opens the door to plugins which process binary files. So, for example, we could search for JPEGs by dimension or EXIF data or turn up debug-build binary blobs that reference certain symbols.
+* Sketched in fine detail the framework that calls into the plugins and handles parallelization of work.
+* Port pygmentize and omniglot plugins to the new API.
+* Designed two new deployment processes: [one to support our initial ES deployment](https://bugzilla.mozilla.org/show_bug.cgi?id=1030309#c2), and [a parallel one for later, after we switch to request-time rendering](https://wiki.mozilla.org/DXR_Parallel_Tree_Indexing).
+* Filed [bugs for remainder of ES port](https://bugzilla.mozilla.org/show_bug.cgi?id=1030307).
+
 ## 2014-06-25
 * Filed [bugs for remainder of ES port](https://bugzilla.mozilla.org/show_bug.cgi?id=1030307).
 * Designed two new deployment processes: [one to support our initial ES deployment](https://bugzilla.mozilla.org/show_bug.cgi?id=1030309#c2), and [a parallel one for later, after we switch to request-time rendering](https://wiki.mozilla.org/DXR_Parallel_Tree_Indexing).
