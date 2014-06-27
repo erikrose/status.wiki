@@ -9,6 +9,13 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-06-27
+* Reviewed [Rust support](https://github.com/mozilla/dxr/pull/270).
+
+## 2014-06-26
+* Meetings galore
+* Sketch index-building process, focusing on the details of ES indices are created and aliased.
+
 ## Weekly Highlights
 * Lots of discussion with Marcell. He's off chasing caller-finding algorithms like CFA2 and weighing their implementation difficulty against ready-made but not quite suitable projects like ternjs.
 * Refactored plugin base classes. It began while trying to figure out how to detect text vs. binary files, guess encodings, and provide file contents efficiently to the plugins. That led to a cascading minor restructuring of the FileToIndex and FileToSkim constructors, which FINALLY gave them symmetry (at last!) and enabled us to completely do away with the vexatiously difficult to conceptualize FileViewData abstract class. Now FileToIndex is a kind of FileToSkim, method implementations are shared, and all is right with the world. This plugin architecture is now starting to have pretensions of elegance.
