@@ -9,6 +9,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-06-30
+* Post to m.d.platform thread about adding JS dynamic analysis hooks. We'd love to add dynamic possibilities to DXR.
+
 ## 2014-06-27
 * Reviewed [Rust support](https://github.com/mozilla/dxr/pull/270).
 
