@@ -11,6 +11,8 @@ Done
 
 ## 2014-06-30
 * Post to m.d.platform thread about adding JS dynamic analysis hooks. We'd love to add dynamic possibilities to DXR.
+* Write deep dict merging for mapping and analyzer registration.
+* Half port build system to ES. Looking like we'll lay down static HTML for files but build folder listings dynamically. It's too much of a pain to arrange the parallelism so all the members of a folder are in the same child. Plus, this way, we pilot request-time page generation on fairly small documents.
 
 ## 2014-06-27
 * Reviewed [Rust support](https://github.com/mozilla/dxr/pull/270).
