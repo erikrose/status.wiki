@@ -8,6 +8,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-07-01
+* Reviewed [marcell's tern work](https://github.com/mozilla/spiderflunky/pull/18). Decided to split it into a separate project or suck it into a DXR plugin. Talked more about project plans.
+
 ## 2014-06-30
 * Post to m.d.platform thread about adding JS dynamic analysis hooks. We'd love to add dynamic possibilities to DXR.
 * Write deep dict merging for mapping and analyzer registration.
