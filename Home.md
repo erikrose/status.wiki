@@ -9,6 +9,11 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-07-02
+* Implemented framework for link-gathering.
+* Played with map-reduce idea with Marcell.
+* Worked on framework for combining refs and regions.
+
 ## 2014-07-01
 * Reviewed [marcell's tern work](https://github.com/mozilla/spiderflunky/pull/18). Decided to split it into a separate project or suck it into a DXR plugin. Talked more about project plans.
 * Ran WebDev Extravaganza. Talked about setuptools entry points and concurrent.futures.
