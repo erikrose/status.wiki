@@ -4,7 +4,6 @@ I work on this roughly from the bottom up.
 
 * Blog about why DXR is so successful at attracting contributors.
 * Make DXR run on ES.
-* Q3 goals
 
 Done
 ====
@@ -13,6 +12,7 @@ Done
 * Implemented framework for link-gathering.
 * Played with map-reduce idea with Marcell. Another (the final, I hope) [marathon plugin API discussion](https://etherpad.mozilla.org/dxr-coroutines).
 * Worked on framework for combining refs and regions.
+* Came up with DXR Q3 goals
 
 ## 2014-07-01
 * Reviewed [marcell's tern work](https://github.com/mozilla/spiderflunky/pull/18). Decided to split it into a separate project or suck it into a DXR plugin. Talked more about project plans.
