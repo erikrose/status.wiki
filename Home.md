@@ -11,7 +11,7 @@ Done
 
 ## 2014-07-02
 * Implemented framework for link-gathering.
-* Played with map-reduce idea with Marcell.
+* Played with map-reduce idea with Marcell. Another (the final, I hope) [marathon plugin API discussion](https://etherpad.mozilla.org/dxr-coroutines).
 * Worked on framework for combining refs and regions.
 
 ## 2014-07-01
