@@ -13,6 +13,7 @@ Done
 ## 2014-07-08
 * Worked on ES tutorial.
 * Facilitated some of the porting work on the clang plugin.
+* Reviewed https://github.com/mozilla/dxr/pull/288/ (JS plugin).
 
 ## 2014-07-02
 * Implemented framework for link-gathering.
