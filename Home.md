@@ -4,9 +4,15 @@ I work on this roughly from the bottom up.
 
 * Blog about why DXR is so successful at attracting contributors.
 * Make DXR run on ES.
+* Debug Rust PR failing tests.
+* Review marcell's PRs.
 
 Done
 ====
+
+## 2014-07-08
+* Worked on ES tutorial.
+* Facilitated some of the porting work on the clang plugin.
 
 ## 2014-07-02
 * Implemented framework for link-gathering.
