@@ -10,6 +10,10 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-07-09
+* Merged [clang 3.5 compatibility](https://github.com/mozilla/dxr/pull/290).
+* Helped marcell understand where CSVs are created by the clang compiler plugin.
+
 ## 2014-07-08
 * Worked on ES tutorial.
 * Facilitated some of the porting work on the clang plugin.
