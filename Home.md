@@ -14,6 +14,7 @@ Done
 * Merged [clang 3.5 compatibility](https://github.com/mozilla/dxr/pull/290).
 * Helped marcell understand where CSVs are created by the clang compiler plugin.
 * Finished reviewing https://github.com/mozilla/dxr/pull/288/ (JS plugin).
+* Reviewed [Marcell's work on the clang plugin port](https://github.com/mozilla/dxr/pull/289).
 
 ## 2014-07-08
 * Worked on ES tutorial.
