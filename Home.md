@@ -15,6 +15,7 @@ Done
  * It's a quarterly goal of his. He'll do some of [the releng ones](https://bugzilla.mozilla.org/show_bug.cgi?id=820531#c3) first, because they're easy (no build step) and they'll make our teammates happy (and those teammates know how to build everything else, it so happens).
  * Stage box will be ready at some point, with completely separate storage, to stage ES on. He thinks all that's left to do is to get the processor building at it.
  * Shared my far-future dreams about getting back onto releng infra before we have more builds to do than our 1 processor box can handle in 1 day. It will be easier when there are no FS artifacts to tar up and throw around, and hopefully the DXR CLI will be stabilized by then (no more ".py" in the commands, etc.).
+ * Shared https://wiki.mozilla.org/DXR_Parallel_Tree_Indexing with him. First, we'll move to ES but keep building in series. Then, we'll think about parallel. We may end up with a Jenkins or something on our processor box to manage builds.
 
 ## Weekly Highlights
 * DXR ES framework implementation:
