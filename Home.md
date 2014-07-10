@@ -10,6 +10,12 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-07-10
+* Met with Fubar about indexing more trees.
+ * It's a quarterly goal of his. He'll do some of [the releng ones](https://bugzilla.mozilla.org/show_bug.cgi?id=820531#c3) first, because they're easy (no build step) and they'll make our teammates happy (and those teammates know how to build everything else, it so happens).
+ * Stage box will be ready at some point, with completely separate storage, to stage ES on. He thinks all that's left to do is to get the processor building at it.
+ * Shared my far-future dreams about getting back onto releng infra before we have more builds to do than our 1 processor box can handle in 1 day. It will be easier when there are no FS artifacts to tar up and throw around, and hopefully the DXR CLI will be stabilized by then (no more ".py" in the commands, etc.).
+
 ## Weekly Highlights
 * DXR ES framework implementation:
  * Implemented framework for link-gathering.
