@@ -10,6 +10,17 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## Weekly Highlights
+* DXR ES framework implementation:
+ * Implemented framework for link-gathering.
+ * Played with map-reduce idea with Marcell. Another (the final, I hope) [marathon plugin API discussion](https://etherpad.mozilla.org/dxr-coroutines).
+ * Worked on framework for combining refs and regions.
+* Came up with DXR Q3 goals
+* Merged [clang 3.5 compatibility](https://github.com/mozilla/dxr/pull/290).
+* Reviewed https://github.com/mozilla/dxr/pull/288/ (JS plugin).
+* Reviewed [Marcell's work on the clang plugin port](https://github.com/mozilla/dxr/pull/289). Helped him understand what's going on in the current one.
+* Worked on OSCON ES tutorial.
+
 ## 2014-07-09
 * Merged [clang 3.5 compatibility](https://github.com/mozilla/dxr/pull/290).
 * Helped marcell understand where CSVs are created by the clang compiler plugin.
@@ -27,6 +38,15 @@ Done
 * Worked on framework for combining refs and regions.
 * Came up with DXR Q3 goals
 
+## Weekly Highlights
+* Sketch ES-based index-building process.
+* Post to m.d.platform thread about adding JS dynamic analysis hooks. We'd love to add dynamic possibilities to DXR.
+* Write deep dict merging for mapping and analyzer registration.
+* Half port build system to ES. Looking like we'll lay down static HTML for files but build folder listings dynamically. It's too much of a pain to arrange the parallelism so all the members of a folder are in the same child. Plus, this way, we pilot request-time page generation on fairly small documents.
+* Got top level of build system ported. Added ES indexing. Wrote util routines for merging ES data from plugins. Still have to port some rendering pipeline segments.
+* Restored error reporting for workers.
+* Reviewed [marcell's tern work](https://github.com/mozilla/spiderflunky/pull/18). Decided to split it into a separate project or suck it into a DXR plugin. Talked more about project plans.
+
 ## 2014-07-01
 * Reviewed [marcell's tern work](https://github.com/mozilla/spiderflunky/pull/18). Decided to split it into a separate project or suck it into a DXR plugin. Talked more about project plans.
 * Ran WebDev Extravaganza. Talked about setuptools entry points and concurrent.futures.
@@ -43,7 +63,7 @@ Done
 
 ## 2014-06-26
 * Meetings galore
-* Sketch index-building process, focusing on the details of ES indices are created and aliased.
+* Sketch index-building process, focusing on the details of when ES indices are created and aliased.
 
 ## Weekly Highlights
 * Lots of discussion with Marcell. He's off chasing caller-finding algorithms like CFA2 and weighing their implementation difficulty against ready-made but not quite suitable projects like ternjs.
