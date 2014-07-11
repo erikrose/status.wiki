@@ -12,6 +12,7 @@ Done
 
 ## 2014-07-11
 * Worked on ES indexing.
+* Replied to several DXR bugs: people having trouble getting started developing.
 
 ## 2014-07-10
 * Met with Fubar about indexing more trees.
