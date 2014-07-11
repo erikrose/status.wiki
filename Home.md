@@ -10,6 +10,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-07-11
+* Worked on ES indexing.
+
 ## 2014-07-10
 * Met with Fubar about indexing more trees.
  * It's a quarterly goal of his. He'll do some of [the releng ones](https://bugzilla.mozilla.org/show_bug.cgi?id=820531#c3) first, because they're easy (no build step) and they'll make our teammates happy (and those teammates know how to build everything else, it so happens).
