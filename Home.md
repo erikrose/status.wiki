@@ -10,6 +10,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-07-15
+* Helped Bob Silverberg with MySQL autoincrement weirdness.
+
 ## 2014-07-11
 * Worked on ES indexing.
 * Replied to several DXR bugs: people having trouble getting started developing.
