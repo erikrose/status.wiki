@@ -10,8 +10,13 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-07-16
+* Suggested some bugs to new DXR contrib Gerard.
+* Prepared OSCON ES tutorial.
+
 ## 2014-07-15
 * Helped Bob Silverberg with MySQL autoincrement weirdness.
+* Prepared OSCON ES tutorial.
 
 ## 2014-07-11
 * Worked on ES indexing.
