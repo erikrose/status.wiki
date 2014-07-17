@@ -10,9 +10,14 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-07-17
+* Reviewed [clang call graph support](https://github.com/mozilla/dxr/pull/291).
+* Prepared OSCON ES tutorial.
+
 ## 2014-07-16
 * Suggested some bugs to new DXR contrib Gerard.
 * Prepared OSCON ES tutorial.
+* We found out what's wrong with omniglot that's making the Rust PR fail tests for me.
 
 ## 2014-07-15
 * Helped Bob Silverberg with MySQL autoincrement weirdness.
