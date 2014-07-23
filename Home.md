@@ -4,8 +4,8 @@ I work on this roughly from the bottom up.
 
 * Blog about why DXR is so successful at attracting contributors.
 * Make DXR run on ES.
+* That peep patch
 * Merge or port Rust PR.
-* Prepare OSCON ES tutorial.
 
 Done
 ====
