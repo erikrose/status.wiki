@@ -13,6 +13,7 @@ Done
 ## 2014-07-24
 * Reviewed [clang tests and fixes PR](https://github.com/mozilla/dxr/pull/292).
 * Expanded docs of refs_by_line().
+* Came up with [a way to keep app-side joins correct in the face of ES index swaps](https://bugzilla.mozilla.org/show_bug.cgi?id=813516#c7).
 
 ## 2014-07-17
 * Reviewed [clang call graph support](https://github.com/mozilla/dxr/pull/291).
