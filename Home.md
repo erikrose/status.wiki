@@ -10,6 +10,13 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-07-28
+* [Let's have Google Analytics](https://bugzilla.mozilla.org/show_bug.cgi?id=1045204) so we can see if DXR's usage is increasing.
+* Ticketed [request-time rendering](https://bugzilla.mozilla.org/show_bug.cgi?id=1045183) and did some benchmarks to determine its feasibility. So far, so good.
+* Finished reviewing [clang tests PR](https://github.com/mozilla/dxr/pull/292).
+
+*OSCON happened here.*
+
 ## 2014-07-24
 * Reviewed [clang tests and fixes PR](https://github.com/mozilla/dxr/pull/292).
 * Expanded docs of refs_by_line().
