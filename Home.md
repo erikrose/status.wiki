@@ -16,6 +16,7 @@ Done
 * Render feedback about multi-datacenter ES for Marketplace.
 * Give peterbe ideas on how to find slow PG queries.
 * Work on getting ES onto the Vagrant box so we can run integration tests.
+* Removed networkx dependency, which was broken under peep anyway.
 
 ## 2014-07-28
 * [Let's have Google Analytics](https://bugzilla.mozilla.org/show_bug.cgi?id=1045204) so we can see if DXR's usage is increasing.
