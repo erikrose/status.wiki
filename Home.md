@@ -10,6 +10,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-07-30
+* Get ES on the Vagrant box.
+
 ## 2014-07-29
 * Port build system to new plugin API. test_build now passes again.
 * Fix crasher in all_plugins(). test_plugins now passes again.
