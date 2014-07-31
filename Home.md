@@ -10,8 +10,26 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## Weekly Highlights
+* comm-central will be reindexed soon. We're pinning to a version that actually built; the tree itself is unstable atm.
+* Get ES on the Vagrant box so we can run integration tests.
+* Did some benchmarks to determine the feasibility of request-time rendering. So far, so good. Fetching all 2M lines of sqlite3.c from ES takes 1.4s. 700ms is query time, 700ms is transfer plus JSON serialization. Then add whatever Python spinning is necessary, which should be fast based on how fast index-time HTML-building is.
+* Port build system to new plugin API. test_build now passes again.
+* Fix crasher in all_plugins(). test_plugins now passes again.
+* Helping people
+ * Render feedback about multi-datacenter ES for Marketplace.
+ * Give peterbe ideas on how to find slow PG queries.
+* Reviews and support:
+ * Finished reviewing [clang tests PR](https://github.com/mozilla/dxr/pull/292).
+ * Fed back on [Windows checkout difficulties](https://github.com/mozilla/dxr/issues/297).
+ * Reviewed [clang needles patch](https://github.com/mozilla/dxr/pull/295).
+ * Helped Naveen get DXR up on a non-Vagrant (via email).
+* [Let's have Google Analytics](https://bugzilla.mozilla.org/show_bug.cgi?id=1045204) so we can see if DXR's usage is increasing.
+
 ## 2014-07-30
 * Get ES on the Vagrant box.
+* Fed back on [Windows checkout difficulties](https://github.com/mozilla/dxr/issues/297).
+* Reviewed [clang needles patch](https://github.com/mozilla/dxr/pull/295).
 
 ## 2014-07-29
 * Port build system to new plugin API. test_build now passes again.
@@ -27,6 +45,19 @@ Done
 * Finished reviewing [clang tests PR](https://github.com/mozilla/dxr/pull/292).
 
 *OSCON happened here.*
+
+## Weekly Highlights
+* Reviewed [clang tests and fixes PR](https://github.com/mozilla/dxr/pull/292).
+* Reviewed [clang call graph support](https://github.com/mozilla/dxr/pull/291).
+* Came up with [a way to keep app-side joins correct in the face of ES index swaps](https://bugzilla.mozilla.org/show_bug.cgi?id=813516#c7).
+* Prepared OSCON ES tutorial.
+* We found out what's wrong with omniglot that's making the Rust PR fail tests for me.
+* Helped Bob Silverberg with MySQL autoincrement weirdness.
+* Met with Fubar about indexing more trees.
+ * It's a quarterly goal of his. He'll do some of [the releng ones](https://bugzilla.mozilla.org/show_bug.cgi?id=820531#c3) first, because they're easy (no build step) and they'll make our teammates happy (and those teammates know how to build everything else, it so happens).
+ * Stage box will be ready at some point, with completely separate storage, to stage ES on. He thinks all that's left to do is to get the processor building at it.
+ * Shared my far-future dreams about getting back onto releng infra before we have more builds to do than our 1 processor box can handle in 1 day. It will be easier when there are no FS artifacts to tar up and throw around, and hopefully the DXR CLI will be stabilized by then (no more ".py" in the commands, etc.).
+ * Shared https://wiki.mozilla.org/DXR_Parallel_Tree_Indexing with him. First, we'll move to ES but keep building in series. Then, we'll think about parallel. We may end up with a Jenkins or something on our processor box to manage builds.
 
 ## 2014-07-24
 * Reviewed [clang tests and fixes PR](https://github.com/mozilla/dxr/pull/292).
