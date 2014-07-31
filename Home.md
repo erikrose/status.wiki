@@ -11,7 +11,7 @@ Done
 ====
 
 ## Weekly Highlights
-* comm-central will be reindexed soon. We're pinning to a version that actually built; the tree itself is unstable atm.
+* comm-central [will be reindexed](https://bugzilla.mozilla.org/show_bug.cgi?id=1042403) soon. We're pinning to a version that actually built; the tree itself is unstable atm.
 * Get ES on the Vagrant box so we can run integration tests.
 * Did some benchmarks to determine the feasibility of request-time rendering. So far, so good. Fetching all 2M lines of sqlite3.c from ES takes 1.4s. 700ms is query time, 700ms is transfer plus JSON serialization. Then add whatever Python spinning is necessary, which should be fast based on how fast index-time HTML-building is.
 * Port build system to new plugin API. test_build now passes again.
