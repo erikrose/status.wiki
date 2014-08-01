@@ -10,6 +10,10 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-08-01
+* Refactored build process to make testing under ES possible.
+* Reviewed https://github.com/mozilla/dxr/pull/295 again.
+
 ## Weekly Highlights
 * comm-central [will be reindexed](https://bugzilla.mozilla.org/show_bug.cgi?id=1042403) soon. We're pinning to a version that actually built; the tree itself is unstable atm.
 * Get ES on the Vagrant box so we can run integration tests.
