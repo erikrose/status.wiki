@@ -12,6 +12,7 @@ Done
 
 ## 2014-08-01
 * Refactored build process to make testing under ES possible.
+* Figured out who's going to swap ES aliases and where. Figured out intermediate deployment strategy, for the period during which an FS instance persists.
 * Reviewed https://github.com/mozilla/dxr/pull/295 again.
 
 ## Weekly Highlights
