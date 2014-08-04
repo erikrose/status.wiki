@@ -12,6 +12,7 @@ Done
 
 ## 2014-08-04
 * Reviewed and merged fix for [not being able to check out DXR on Windows](https://github.com/mozilla/dxr/issues/297).
+* Scheduled 1:1s with willkg.
 
 ## 2014-08-01
 * Refactored build process to make testing under ES possible.
