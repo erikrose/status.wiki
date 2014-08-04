@@ -6,6 +6,7 @@ I work on this roughly from the bottom up.
 * Make DXR run on ES.
 * That peep patch
 * Merge or port Rust PR.
+* https://github.com/rhec/pyelasticsearch/pull/116
 
 Done
 ====
