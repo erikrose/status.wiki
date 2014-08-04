@@ -10,6 +10,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-08-04
+* Reviewed and merged fix for [not being able to check out DXR on Windows](https://github.com/mozilla/dxr/issues/297).
+
 ## 2014-08-01
 * Refactored build process to make testing under ES possible.
 * Figured out who's going to swap ES aliases and where. Figured out intermediate deployment strategy, for the period during which an FS instance persists.
