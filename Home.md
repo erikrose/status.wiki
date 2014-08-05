@@ -10,11 +10,15 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-08-05
+* Spun up new contrib: vedad. We talked about bad search.html markup nesting, nunjucks, and polishing the search result.
+* Helped peterbe with peep multiple hashes. (He didn't know about them.)
+* [Made peep Python 3.4 compatible.](https://github.com/erikrose/peep/issues/44)
+
 ## 2014-08-04
 * Reviewed and merged fix for [not being able to check out DXR on Windows](https://github.com/mozilla/dxr/issues/297).
 * Scheduled 1:1s with willkg.
 * Reviewed Pike's peep patch. Rewrote it. Peep 1.3 will pass things like ``--install-options`` through to the pip invocation that actually installs the downloaded archives, so you can do things like target the installation to some vendor folder.
-* Spun up new contrib: vedad.
 
 ## 2014-08-01
 * Refactored build process to make testing under ES possible.
