@@ -10,6 +10,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-08-06
+* Spun up new contrib: Anmol.
+
 ## 2014-08-05
 * Spun up new contrib: vedad. We talked about bad search.html markup nesting, nunjucks, and polishing the search result.
 * Helped peterbe with peep multiple hashes. (He didn't know about them.)
