@@ -12,11 +12,16 @@ Done
 
 ## 2014-08-06
 * Spun up new contrib: Anmol.
+* Worked on moving DXR's ES-based build pipeline from "should work" to "does work".
+* Helped Naveen fix macro direct-result bug.
+* Helped marcell with regex flags.
+* Took a quick look at why moz-central build is failing.
 
 ## 2014-08-05
 * Spun up new contrib: vedad. We talked about bad search.html markup nesting, nunjucks, and polishing the search result.
 * Helped peterbe with peep multiple hashes. (He didn't know about them.)
 * [Made peep Python 3.4 compatible.](https://github.com/erikrose/peep/issues/44). Made it name scripts with the python version included. Released peep 1.3.
+* Got ES build pipeline in DXR to a "should work" state.
 
 ## 2014-08-04
 * Reviewed and merged fix for [not being able to check out DXR on Windows](https://github.com/mozilla/dxr/issues/297).
