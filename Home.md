@@ -10,6 +10,20 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## Weekly Highlights
+* DXR
+ * Refactored build process to make testing under ES possible.
+ * Figured out who's going to swap ES aliases and where. Figured out intermediate deployment strategy, for the period during which an FS instance persists.
+ * Fixed a million little bugs and unfinished things in new ES-based build pipeline. Headed toward builds working and integration tests passing.
+ * We may switch regions and refs to be sparse in the plugin API. It'll save work and CPU.
+* Peep
+ * Reviewed Pike's peep patch. Rewrote it. Peep 1.3 will pass things like ``--install-options`` through to the pip invocation that actually installs the downloaded archives, so you can do things like target the installation to some vendor folder.
+ * [Made peep Python 3.4 compatible.](https://github.com/erikrose/peep/issues/44).
+ * Made it name scripts with the python version included.
+ * Released peep 1.3.
+* New DXR contribs: Anmol, Naveen, Vedad
+* Helped peterbe with peep multiple hashes. (He didn't know about them.)
+
 ## 2014-08-07
 * Reviewed [search-results polish patch](https://github.com/mozilla/dxr/pull/304).
 
