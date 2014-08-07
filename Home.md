@@ -12,7 +12,7 @@ Done
 
 ## 2014-08-06
 * Spun up new contrib: Anmol.
-* Worked on moving DXR's ES-based build pipeline from "should work" to "does work".
+* Worked on moving DXR's ES-based build pipeline from "should work" to "does work". Fix a million little bugs.
 * Helped Naveen fix macro direct-result bug.
 * Helped marcell with regex flags.
 * Took a quick look at why moz-central build is failing.
