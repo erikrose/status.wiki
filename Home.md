@@ -10,6 +10,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-08-07
+* Reviewed [search-results polish patch](https://github.com/mozilla/dxr/pull/304).
+
 ## 2014-08-06
 * Spun up new contrib: Anmol.
 * Worked on moving DXR's ES-based build pipeline from "should work" to "does work". Fix a million little bugs.
