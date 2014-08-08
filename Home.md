@@ -15,6 +15,7 @@ Done
  * [Type search needles](https://github.com/mozilla/dxr/pull/298)
  * [Inheritance needles](https://github.com/mozilla/dxr/pull/300)
  * [Search result polish](https://github.com/mozilla/dxr/pull/304)
+ * [Overrides, overridden, and member needles](https://github.com/mozilla/dxr/pull/302)
 
 ## Weekly Highlights
 * DXR
