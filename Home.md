@@ -23,6 +23,7 @@ Done
  * Released peep 1.3.
 * New DXR contribs: Anmol, Naveen, Vedad
 * Helped peterbe with peep multiple hashes. (He didn't know about them.)
+* Helped troubleshoot hg.mozilla.org spins.
 
 ## 2014-08-07
 * Reviewed [search-results polish patch](https://github.com/mozilla/dxr/pull/304).
