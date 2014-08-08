@@ -10,6 +10,12 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-08-08
+* Reviewed:
+ * [Type search needles](https://github.com/mozilla/dxr/pull/298)
+ * [Inheritance needles](https://github.com/mozilla/dxr/pull/300)
+ * [Search result polish](https://github.com/mozilla/dxr/pull/304)
+
 ## Weekly Highlights
 * DXR
  * Refactored build process to make testing under ES possible.
