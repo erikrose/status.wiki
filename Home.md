@@ -26,6 +26,7 @@ Done
 
 ## 2014-08-07
 * Reviewed [search-results polish patch](https://github.com/mozilla/dxr/pull/304).
+* Helped troubleshoot hg.mozilla.org spins.
 
 ## 2014-08-06
 * Spun up new contrib: Anmol.
