@@ -10,6 +10,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-08-11
+* Reviewed [search results CSS revamp](https://github.com/mozilla/dxr/pull/304/files).
+
 ## 2014-08-08
 * Reviewed:
  * [Type search needles](https://github.com/mozilla/dxr/pull/298)
