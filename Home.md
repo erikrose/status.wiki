@@ -12,6 +12,8 @@ Done
 
 ## 2014-08-12
 * Help averi over at Gnome get his DXR installation running.
+* Released pyelasticsearch 0.7 and 0.7.1.
+* Put up [ES test harness and framework PR](https://github.com/mozilla/dxr/pull/308).
 
 ## 2014-08-11
 * Reviewed [search results CSS revamp](https://github.com/mozilla/dxr/pull/304/files).
