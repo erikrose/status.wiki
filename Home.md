@@ -10,8 +10,13 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-08-12
+* Help averi over at Gnome get his DXR installation running.
+
 ## 2014-08-11
 * Reviewed [search results CSS revamp](https://github.com/mozilla/dxr/pull/304/files).
+* Cleaned up last couple weeks' commit history.
+* Got test_basic building!
 
 ## 2014-08-08
 * Reviewed:
