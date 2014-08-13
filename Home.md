@@ -10,6 +10,14 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-08-13
+* Merge ES port of test harness and indexing framework.
+* Add multifields to mappings.
+* Help Marcell get started implementing filters.
+* Help vedad get started on some nav pane and context menu bugs.
+* Help bkero and friends chase hg spins.
+* Work on request-time folder listings.
+
 ## 2014-08-12
 * Help averi over at Gnome get his DXR installation running.
 * Released pyelasticsearch 0.7 and 0.7.1.
