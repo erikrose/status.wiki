@@ -10,8 +10,18 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## Weekly Highlights
+* Zillions of reviews
+* 3 new contribs! Already they've [redone our search result presentation](https://github.com/mozilla/dxr/pull/304/files) and added macro and typedef direct-search.
+* ES indexing pipeline now works. We can build test_basic!
+* Released pyelasticsearch 0.7 and 0.7.1.
+* Ported test harness to ES.
+* Help Marcell get started implementing filters.
+* Help bkero and friends chase hg spins.
+* Work on request-time folder listings.
+
 ## 2014-08-14
-* Did final review of [inheritance needles](https://github.com/mozilla/dxr/pull/300).
+* Did final review of [inheritance needles](https://github.com/mozilla/dxr/pull/300). Looked at [clang needles](https://github.com/mozilla/dxr/pull/302) again to wake it up. Reviewed [refs and annotations](https://github.com/mozilla/dxr/pull/303).
 
 ## 2014-08-13
 * Merge ES port of test harness and indexing framework.
