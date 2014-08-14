@@ -10,6 +10,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-08-14
+* Did final review of [inheritance needles](https://github.com/mozilla/dxr/pull/300).
+
 ## 2014-08-13
 * Merge ES port of test harness and indexing framework.
 * Add multifields to mappings.
