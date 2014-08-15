@@ -10,6 +10,10 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-08-14
+* Explained query machinery to Marcell.
+* Huge changeset: [implement request-time folder views](https://github.com/mozilla/dxr/commit/ccd1a709fd849c6519afc798c2a3da2c1122d68f).
+
 ## Weekly Highlights
 * Zillions of reviews
 * 3 new contribs! Already they've [redone our search result presentation](https://github.com/mozilla/dxr/pull/304/files) and added macro and typedef direct-search.
