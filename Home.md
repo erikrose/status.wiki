@@ -10,6 +10,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-08-15
+* Reviewed [macro and typedef direct search](https://github.com/mozilla/dxr/pull/306).
+
 ## 2014-08-14
 * Explained query machinery to Marcell.
 * Huge changeset: [implement request-time folder views](https://github.com/mozilla/dxr/commit/ccd1a709fd849c6519afc798c2a3da2c1122d68f).
