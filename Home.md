@@ -12,6 +12,7 @@ Done
 
 ## 2014-08-15
 * Reviewed [macro and typedef direct search](https://github.com/mozilla/dxr/pull/306).
+* Helped fubar with peep.
 
 ## 2014-08-14
 * Explained query machinery to Marcell.
