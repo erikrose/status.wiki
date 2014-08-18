@@ -6,6 +6,7 @@ I work on this roughly from the bottom up.
 * Make DXR run on ES.
 * Merge or port Rust PR.
 * https://github.com/rhec/pyelasticsearch/pull/116
+* Read try-bundles etherpad.
 * Mail lists about Marcell's preso.
 
 Done
