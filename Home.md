@@ -15,6 +15,7 @@ Done
 ## 2014-08-18
 * Reviewed Marcell's intern presentation.
 * Made a DXR module so we have an official paper trail for reviews. willkg is module peer.
+* Got query building working, toward displaying ES-based search results.
 
 ## 2014-08-15
 * Reviewed [macro and typedef direct search](https://github.com/mozilla/dxr/pull/306).
