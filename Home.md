@@ -12,6 +12,11 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-08-19
+* Got basic text searches working! Query machinery, highlighting, etc.
+* Helped Marcell plan type search.
+* Helped rhelmer figure out why inserting arbitrary JSON docs into ES was failing. (It had previously guessed an incompatible mapping.)
+
 ## 2014-08-18
 * Reviewed Marcell's intern presentation.
 * Made a DXR module so we have an official paper trail for reviews. willkg is module peer.
