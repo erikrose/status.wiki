@@ -7,10 +7,15 @@ I work on this roughly from the bottom up.
 * Merge or port Rust PR.
 * https://github.com/rhec/pyelasticsearch/pull/116
 * Read try-bundles etherpad.
-* Mail lists about Marcell's preso.
 
 Done
 ====
+
+## 2014-08-20
+* [Improve highlighting API](https://github.com/mozilla/dxr/commit/846c82ef680249e0fc99b4fac75616bf12531ec4) by implementing separate fields' highlighting as separate methods.
+* [Make the build env the union of all the tree-indexers' envs](https://github.com/mozilla/dxr/commit/0f66bd07655753c967769f91dc6688bd53bba890).
+* Implement negation for TextFilter.
+* Implement case-insensitive text searching.
 
 ## 2014-08-19
 * Got basic text searches working! Query machinery, highlighting, etc.
