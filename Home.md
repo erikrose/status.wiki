@@ -11,6 +11,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-08-22
+* Start bringing DXR dev docs up to date with new plugin API.
+
 ## 2014-08-20
 * [Improve highlighting API](https://github.com/mozilla/dxr/commit/846c82ef680249e0fc99b4fac75616bf12531ec4) by implementing separate fields' highlighting as separate methods.
 * [Make the build env the union of all the tree-indexers' envs](https://github.com/mozilla/dxr/commit/0f66bd07655753c967769f91dc6688bd53bba890).
