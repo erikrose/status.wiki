@@ -13,6 +13,7 @@ Done
 
 ## 2014-08-26
 * Went shopping for JS test frameworks because vedad wants to work on that bug next. [Picked some.](https://bugzilla.mozilla.org/show_bug.cgi?id=937568#c2)
+* [Finished developer documentation for the new plugin API.](https://github.com/mozilla/dxr/commit/6fb5c2d83c004e3005aa33ccd3dc7a1ac61d934f)
 
 ## 2014-08-22
 * Start bringing DXR dev docs up to date with new plugin API.
