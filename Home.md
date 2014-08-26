@@ -12,7 +12,7 @@ Done
 ====
 
 ## 2014-08-26
-* Went shopping for JS test frameworks. [Picked some.](https://bugzilla.mozilla.org/show_bug.cgi?id=937568#c2)
+* Went shopping for JS test frameworks because vedad wants to work on that bug next. [Picked some.](https://bugzilla.mozilla.org/show_bug.cgi?id=937568#c2)
 
 ## 2014-08-22
 * Start bringing DXR dev docs up to date with new plugin API.
