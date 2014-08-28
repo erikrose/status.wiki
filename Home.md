@@ -15,6 +15,7 @@ Done
 * Reviewed [highlighter and line number fixes](https://github.com/mozilla/dxr/pull/319).
 * Merged willkg's [locale fix](https://github.com/mozilla/dxr/pull/316).
 * Reviewed [direct results for macros and typedefs](https://github.com/mozilla/dxr/pull/306).
+* Reviewed [separation of sig: from type:](https://github.com/mozilla/dxr/pull/320).
 
 ## 2014-08-26
 * Went shopping for JS test frameworks because vedad wants to work on that bug next. [Picked some.](https://bugzilla.mozilla.org/show_bug.cgi?id=937568#c2)
