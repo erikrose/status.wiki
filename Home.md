@@ -11,6 +11,11 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-08-28
+* Chased OSCON reimbursements.
+* Emptied email box.
+* Wrote PathFilter.
+
 ## 2014-08-27
 * Reviewed [highlighter and line number fixes](https://github.com/mozilla/dxr/pull/319).
 * Merged willkg's [locale fix](https://github.com/mozilla/dxr/pull/316).
