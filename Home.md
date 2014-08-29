@@ -11,10 +11,29 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## Highlights
+* Huge changeset: [implement request-time folder views](https://github.com/mozilla/dxr/commit/ccd1a709fd849c6519afc798c2a3da2c1122d68f).
+* Helping
+ * Helped fubar with peep, which he was trying to use to deploy reviewboard.
+ * Helped Marcell plan type search.
+ * Helped rhelmer figure out why inserting arbitrary JSON docs into ES was failing. (It had previously guessed an incompatible mapping.)
+* Got query building working, toward displaying ES-based search results.
+* Made a DXR module so we have an official paper trail for reviews. willkg is module peer.
+* [Improve highlighting API](https://github.com/mozilla/dxr/commit/846c82ef680249e0fc99b4fac75616bf12531ec4) by implementing separate fields' highlighting as separate methods.
+* [Make the build env the union of all the tree-indexers' envs](https://github.com/mozilla/dxr/commit/0f66bd07655753c967769f91dc6688bd53bba890).
+* Implement negation for TextFilter.
+* Implement case-insensitive text searching.
+* [Wrote developer documentation for the new plugin API.](https://github.com/mozilla/dxr/commit/6fb5c2d83c004e3005aa33ccd3dc7a1ac61d934f)
+* Went shopping for JS test frameworks because vedad wants to work on that bug next. [Picked some.](https://bugzilla.mozilla.org/show_bug.cgi?id=937568#c2)
+* Reviews
+ * [macro and typedef direct search](https://github.com/mozilla/dxr/pull/306).
+ * Reviewed [separation of sig: from type:](https://github.com/mozilla/dxr/pull/320).
+ * Reviewed [highlighter and line number fixes](https://github.com/mozilla/dxr/pull/319).
+
 ## 2014-08-28
 * Chased OSCON reimbursements.
 * Emptied email box.
-* Wrote PathFilter.
+* Started PathFilter.
 
 ## 2014-08-27
 * Reviewed [highlighter and line number fixes](https://github.com/mozilla/dxr/pull/319).
