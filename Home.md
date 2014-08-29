@@ -11,6 +11,11 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-08-29
+* Started arranging PyCon Argentina trip.
+* Merged [highlighter and line number fixes](https://github.com/mozilla/dxr/pull/319).
+* Sent Bob Moss a link to my Why The DXR Community Works recording.
+
 ## Highlights
 * Made a DXR module so we have an official paper trail for reviews. willkg and marcell are module peers.
 * [Implement request-time folder views](https://github.com/mozilla/dxr/commit/ccd1a709fd849c6519afc798c2a3da2c1122d68f).
