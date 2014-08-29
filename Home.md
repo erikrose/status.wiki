@@ -12,13 +12,9 @@ Done
 ====
 
 ## Highlights
-* Huge changeset: [implement request-time folder views](https://github.com/mozilla/dxr/commit/ccd1a709fd849c6519afc798c2a3da2c1122d68f).
-* Helping
- * Helped fubar with peep, which he was trying to use to deploy reviewboard.
- * Helped Marcell plan type search.
- * Helped rhelmer figure out why inserting arbitrary JSON docs into ES was failing. (It had previously guessed an incompatible mapping.)
+* Made a DXR module so we have an official paper trail for reviews. willkg and marcell are module peers.
+* [Implement request-time folder views](https://github.com/mozilla/dxr/commit/ccd1a709fd849c6519afc798c2a3da2c1122d68f).
 * Got query building working, toward displaying ES-based search results.
-* Made a DXR module so we have an official paper trail for reviews. willkg is module peer.
 * [Improve highlighting API](https://github.com/mozilla/dxr/commit/846c82ef680249e0fc99b4fac75616bf12531ec4) by implementing separate fields' highlighting as separate methods.
 * [Make the build env the union of all the tree-indexers' envs](https://github.com/mozilla/dxr/commit/0f66bd07655753c967769f91dc6688bd53bba890).
 * Implement negation for TextFilter.
@@ -29,6 +25,10 @@ Done
  * [macro and typedef direct search](https://github.com/mozilla/dxr/pull/306).
  * Reviewed [separation of sig: from type:](https://github.com/mozilla/dxr/pull/320).
  * Reviewed [highlighter and line number fixes](https://github.com/mozilla/dxr/pull/319).
+* Helping
+ * Helped fubar with peep, which he was trying to use to deploy reviewboard.
+ * Helped Marcell plan type search.
+ * Helped rhelmer figure out why inserting arbitrary JSON docs into ES was failing. (It had previously guessed an incompatible mapping.)
 
 ## 2014-08-28
 * Chased OSCON reimbursements.
