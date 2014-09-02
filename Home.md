@@ -11,6 +11,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-09-01
+* Review and merge https://github.com/mozilla/dxr/pull/323.
+
 ## 2014-08-29
 * Started arranging PyCon Argentina trip.
 * Merged [highlighter and line number fixes](https://github.com/mozilla/dxr/pull/319).
