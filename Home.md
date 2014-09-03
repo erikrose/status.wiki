@@ -11,6 +11,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-09-03
+* Reviewed, polished, and merged [typedef and macro support in direct search](https://github.com/mozilla/dxr/pull/306).
+
 ## 2014-09-01
 * Review and merge https://github.com/mozilla/dxr/pull/323.
 
