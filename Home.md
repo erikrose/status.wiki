@@ -13,6 +13,9 @@ Done
 
 ## 2014-09-03
 * Reviewed, polished, and merged [typedef and macro support in direct search](https://github.com/mozilla/dxr/pull/306).
+* Put [ES-branch docs](http://dxr.readthedocs.org/en/es/development.html#writing-plugins) up on readthedocs.
+* Have Filter base class [remember the term](b8a120be31d0aceb5e8e4df766a2d0d29e48b792).
+* Dust off the regex trigram extraction machinery I started 6 months ago for adaptation to ES.
 
 ## 2014-09-01
 * Review and merge https://github.com/mozilla/dxr/pull/323.
