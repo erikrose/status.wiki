@@ -11,6 +11,11 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-09-04
+* Did Leadership Circle survey.
+* Got a new contrib started on [showing the VCS hash](https://bugzilla.mozilla.org/show_bug.cgi?id=938222).
+* Took [a guess](https://github.com/mozilla/dxr/issues/305#issuecomment-54543642) on someone's deployment problem.
+
 ## Weekly Highlights
 * Started arranging PyCon Argentina trip.
 * Merged [highlighter and line number fixes](https://github.com/mozilla/dxr/pull/319).
