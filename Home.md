@@ -11,6 +11,14 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## Weekly Highlights
+* Started arranging PyCon Argentina trip.
+* Merged [highlighter and line number fixes](https://github.com/mozilla/dxr/pull/319).
+* Sent Bob Moss a link to my Why The DXR Community Works recording.
+* Shared my JS test harness shopping results with Schalk and the webdev list.
+* Reviewed, polished, and merged [typedef and macro support in direct search](https://github.com/mozilla/dxr/pull/306).
+* Put [ES-branch docs](http://dxr.readthedocs.org/en/es/development.html#writing-plugins) up on readthedocs so people like nrc can start developing plugins.
+
 ## 2014-09-04
 * Shared my JS test harness shopping results with Schalk and the webdev list.
 * Reviewed code of a potential hire.
