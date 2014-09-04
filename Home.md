@@ -11,6 +11,10 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-09-04
+* Shared my JS test harness shopping results with Schalk and the webdev list.
+* Reviewed code of a potential hire.
+
 ## 2014-09-03
 * Reviewed, polished, and merged [typedef and macro support in direct search](https://github.com/mozilla/dxr/pull/306).
 * Put [ES-branch docs](http://dxr.readthedocs.org/en/es/development.html#writing-plugins) up on readthedocs so people like nrc can start developing plugins.
