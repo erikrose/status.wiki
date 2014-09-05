@@ -14,6 +14,7 @@ Done
 ## 2014-09-05
 * [Push the trigrammer toward a working implementation of the FREE method.](https://github.com/mozilla/dxr/commit/d0d4132b207b9eef4a3619a8c600495135c1302e)
 * [Sketch a PathFilter that uses the regex machinery to handle globbing.](https://github.com/mozilla/dxr/commit/5497d3e99ff0db48bdc3fb4e4fd0c6258caa68cf)
+* Reviewed [clang filter registration](https://github.com/mozilla/dxr/pull/324).
 
 ## 2014-09-04
 * Did Leadership Circle survey.
