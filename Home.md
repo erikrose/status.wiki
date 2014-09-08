@@ -17,6 +17,7 @@ Done
  * Helped jamon find something to do.
  * Helped Naveen with a changes-not-taking-effect problem.
  * Helped Sritanu with Guest Additions and network interface binding.
+ * Advised Vedad on JS tests. Reviewed some of his pre-PR work.
 * Recommended peep to gps for hg servers.
 * Announced creation of DXR submodule.
 
