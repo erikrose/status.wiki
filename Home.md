@@ -11,6 +11,10 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-09-09
+* Finished proper, full parsing of bracketed character classes.
+* Released Parsimonious 0.6, which adds support for the `unwrapped_exceptions` DXR needed to report bad regexes to the user.
+
 ## 2014-09-08
 * Another 2 rounds of review for [clang filter registration](https://github.com/mozilla/dxr/pull/324)
 * Community:
