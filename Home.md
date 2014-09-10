@@ -11,6 +11,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-09-10
+* Fixed unicode whoops on [char classes](https://github.com/mozilla/dxr/pull/327).
+
 ## 2014-09-09
 * Finished proper, full parsing of bracketed character classes.
 * Released Parsimonious 0.6, which adds support for the `unwrapped_exceptions` DXR needed to report bad regexes to the user.
