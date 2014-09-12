@@ -11,8 +11,12 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-09-11
+* Completed JS regex translation and started and finished Python translation. Now we should be able to both filter and highlight.
+
 ## 2014-09-10
 * Fixed unicode whoops on [char classes](https://github.com/mozilla/dxr/pull/327).
+* Worked on translation of regexes to JS regex dialect.
 
 ## 2014-09-09
 * Finished proper, full parsing of bracketed character classes.
