@@ -13,6 +13,7 @@ Done
 
 ## 2014-09-11
 * Completed JS regex translation and started and finished Python translation. Now we should be able to both filter and highlight.
+* Discovered that fewer shards is faster, as are fewer segments. Lowered shard count and increased refresh interval in response.
 
 ## 2014-09-10
 * Fixed unicode whoops on [char classes](https://github.com/mozilla/dxr/pull/327).
