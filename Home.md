@@ -11,6 +11,15 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-09-15
+* [Address merging of FILE and LINE mappings](https://github.com/mozilla/dxr/pull/331), one of the last ES blockers.
+* Work on PyCon RFPs.
+
+## 2014-09-12
+* Complete path filter.
+* Fix FILE-domain search result machinery. All of test_basic passes except test_structural_and, which awaits a working `function:` filter.
+* Work on PyCon RFPs.
+
 ## 2014-09-11
 * Completed JS regex translation and started and finished Python translation. Now we should be able to both filter and highlight.
 * Discovered that fewer shards is faster, as are fewer segments. Lowered shard count and increased refresh interval in response.
