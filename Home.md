@@ -14,6 +14,7 @@ Done
 ## 2014-09-15
 * [Address merging of FILE and LINE mappings](https://github.com/mozilla/dxr/pull/331), one of the last ES blockers.
 * Work on PyCon RFPs.
+* Arrange PyCon Argentina travel.
 
 ## 2014-09-12
 * Complete path filter.
