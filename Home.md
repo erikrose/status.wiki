@@ -14,7 +14,7 @@ Done
 ## 2014-09-16
 * Reviewed, tweaked, and merged [update to Ubuntu 14.04 for the Vagrant box](https://github.com/mozilla/dxr/pull/326).
 * Merged master into es branch. We hadn't done that in a long time. Got the OS upgrade and lots of features and fixes.
-* Spun up new contrib gvenkat.
+* Spun up new contrib gvenkat. Reviewed [his Google Analytics patch](https://github.com/mozilla/dxr/pull/332).
 * [Teach TextFilter how to punt on terms shorter than 3 chars](https://github.com/mozilla/dxr/commit/ab8067145cca9fc1eedf8aed5d2a49da4bc6411b).
 
 ## 2014-09-15
