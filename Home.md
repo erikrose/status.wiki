@@ -13,6 +13,7 @@ Done
 
 ## 2014-09-16
 * Reviewed, tweaked, and merged [update to Ubuntu 14.04 for the Vagrant box](https://github.com/mozilla/dxr/pull/326).
+* Merged master into es branch. We hadn't done that in a long time. Got the OS upgrade and lots of features and fixes.
 
 ## 2014-09-15
 * [Address merging of FILE and LINE mappings](https://github.com/mozilla/dxr/pull/331), one of the last ES blockers.
