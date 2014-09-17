@@ -16,6 +16,8 @@ Done
 * Merged master into es branch. We hadn't done that in a long time. Got the OS upgrade and lots of features and fixes.
 * Spun up new contrib gvenkat. Reviewed [his Google Analytics patch](https://github.com/mozilla/dxr/pull/332).
 * [Teach TextFilter how to punt on terms shorter than 3 chars](https://github.com/mozilla/dxr/commit/ab8067145cca9fc1eedf8aed5d2a49da4bc6411b).
+* Write RegexFilter.
+* Chase Jinja bytecode cache bug triggered by test_strings.
 
 ## 2014-09-15
 * [Address merging of FILE and LINE mappings](https://github.com/mozilla/dxr/pull/331), one of the last ES blockers.
