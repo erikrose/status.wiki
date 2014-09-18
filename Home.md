@@ -11,6 +11,17 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-09-18
+* Fix crash when indexing zero-length files. This brings failing unskipped tests down to 2.
+* Remove the filter_langage and directory_index config directives, which are obsoleted by the new plugin architecture and request-time folder rendering, respectively.
+* Bump Vagrant RAM to 1GB so contribs are no longer terrorized by the OOM killer when building.
+* Work on refactoring search view so we can nudge the user about bad query terms.
+
+## 2014-09-17
+* Drop the Jinja bytecode cache; it was causing test_strings to fail. Benchmarks showed it didn't make any difference.
+* Finish RegexFilter.
+* Skip the tests whose functionality we haven't implemented yet. This brings failures down to 3 so we can see what we're doing.
+
 ## 2014-09-16
 * Reviewed, tweaked, and merged [update to Ubuntu 14.04 for the Vagrant box](https://github.com/mozilla/dxr/pull/326).
 * Merged master into es branch. We hadn't done that in a long time. Got the OS upgrade and lots of features and fixes.
