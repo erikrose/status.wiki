@@ -11,6 +11,14 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-09-19
+* Totally rewrite search controller (or view, for Django-ites).
+* We now have a publishable, reasonable REST API for searching, triggered by an Accept header of application/json. No more format= querystring param. Bad queries return a 400 so you can detect that easily.
+* Show error messages for regexes that are malformed or unable to be accelerated.
+* In the query machinery, tolerate queries that don't end up filtering anything. (ES would complain before.)
+* Fix bugs on error page wherein (1) part of the content would be hidden behind the search panel and (2) you couldn't do searches from them. (All the attrs of the div tag are necessary.)
+* Catch the right exception in test_build_failure. All unskipped tests now pass!
+
 ## 2014-09-18
 * Fix crash when indexing zero-length files. This brings failing unskipped tests down to 2.
 * Remove the filter_langage and directory_index config directives, which are obsoleted by the new plugin architecture and request-time folder rendering, respectively.
