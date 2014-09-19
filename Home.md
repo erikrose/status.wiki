@@ -12,7 +12,7 @@ Done
 ====
 
 ## 2014-09-19
-* Totally rewrite search controller (or view, for Django-ites).
+* Totally rewrite search controller (or view, for Django-ites). No more incomprehensible spaghetti!
 * We now have a publishable, reasonable REST API for searching, triggered by an Accept header of application/json. No more format= querystring param. Bad queries return a 400 so you can detect that easily.
 * Show error messages for regexes that are malformed or unable to be accelerated.
 * In the query machinery, tolerate queries that don't end up filtering anything. (ES would complain before.)
