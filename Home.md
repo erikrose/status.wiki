@@ -14,6 +14,9 @@ Done
 ## 2014-09-22
 * Give a little sermon on asserts in #webdev.
 * Spin up a contrib on https://bugzilla.mozilla.org/show_bug.cgi?id=1049111.
+* Pointed SUMO to npm-lockdown.
+* Have indexer actually pay attention to file-scoped needles from plugins.
+* Implement ext: filter.
 
 ## 2014-09-19
 * Totally rewrite search controller (or view, for Django-ites). No more incomprehensible spaghetti!
