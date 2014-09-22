@@ -11,6 +11,10 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-09-22
+* Give a little sermon on asserts in #webdev.
+* Spin up a contrib on https://bugzilla.mozilla.org/show_bug.cgi?id=1049111.
+
 ## 2014-09-19
 * Totally rewrite search controller (or view, for Django-ites). No more incomprehensible spaghetti!
 * We now have a publishable, reasonable REST API for searching, triggered by an Accept header of application/json. No more format= querystring param. Bad queries return a 400 so you can detect that easily.
