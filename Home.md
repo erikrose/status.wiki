@@ -11,6 +11,10 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-09-24
+* Chase down latent bugs in clang plugin.
+* Release parsimonious 0.6.1.
+
 ## 2014-09-23
 * Design ES-ified direct search.
 * Discuss dockerization of DXR and config system redo.
