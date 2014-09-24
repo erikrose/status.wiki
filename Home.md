@@ -11,6 +11,11 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-09-23
+* Design ES-ified direct search.
+* Discuss dockerization of DXR and config system redo.
+* Merge search controller rewrite.
+
 ## 2014-09-22
 * Give a little sermon on asserts in #webdev.
 * Spin up a contrib on https://bugzilla.mozilla.org/show_bug.cgi?id=1049111.
