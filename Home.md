@@ -11,6 +11,39 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## Highlights
+* Taught regex parser to understand char classes.
+* Finished regex substring tree extractor (previously trigrammer).
+* Implemented translation of DXR regexes to Python and JS.
+* Wrote path, ext, and regex filters, fully trigram-accelerated.
+* Discovered that fewer shards is faster, as are fewer segments. Lowered shard count and increased refresh interval in response.
+* Released Parsimonious 0.6, which adds support for the `unwrapped_exceptions` DXR needed to report bad regexes to the user.
+* Advising and such
+ * Encouraged gps's leanings toward peep for deploying the hg servers.
+ * Helped jamon find something to do.
+ * Helped Naveen with a changes-not-taking-effect problem.
+ * Helped Sritanu with Guest Additions and network interface binding.
+ * Advised Vedad on JS tests. Reviewed some of his pre-PR work.
+ * Spun up new contrib gvenkat. Reviewed [his Google Analytics patch](https://github.com/mozilla/dxr/pull/332).
+ * Pointed SUMO to npm-lockdown.
+ * Give a little sermon on asserts in #webdev.
+* Fix FILE-domain search result machinery. All of test_basic passes except test_structural_and, which awaits a working `function:` filter.
+* Submitted PyCon proposals.
+* [Address merging of FILE and LINE mappings](https://github.com/mozilla/dxr/pull/331), one of the last ES blockers.
+* Arrange PyCon Argentina travel.
+* Drop the Jinja bytecode cache; it was causing test_strings to fail. Benchmarks showed it didn't make any difference.
+* Reviewed, tweaked, and merged [update to Ubuntu 14.04 for the Vagrant box](https://github.com/mozilla/dxr/pull/326).
+* Skip the tests whose functionality we haven't implemented yet, and fix a few broken ones. Now the ES tree is green, and we can see what we're doing.
+* Bump Vagrant RAM to 1GB so contribs are no longer terrorized by the OOM killer when building.
+* In the query machinery, tolerate queries that don't end up filtering anything. (ES would complain before.)
+* Totally rewrite search controller (or view, for Django-ites). No more incomprehensible spaghetti!
+* We now have a publishable, reasonable REST API for searching, triggered by an Accept header of application/json. No more format= querystring param. Bad queries return a 400 so you can detect that easily.
+* Redesign error reporting machinery. Show error messages for regexes that are malformed or unable to be accelerated.
+* Have indexer actually pay attention to file-scoped needles from plugins.
+* Design ES-ified direct search.
+* Discuss dockerization of DXR and config system redo.
+* Chase down latent bugs in clang plugin. Got first end-to-end structural query working.
+
 ## 2014-09-24
 * Chase down latent bugs in clang plugin.
 * Release parsimonious 0.6.1.
