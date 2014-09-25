@@ -11,6 +11,11 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-09-25
+* Reported on DXR's PII.
+* Implemented simple highlighting for exact-match stored-extent filters.
+* Shifted clang compiler plugin to 0-based indices so we can use them as Python slices.
+
 ## Highlights
 * Taught regex parser to understand char classes.
 * Finished regex substring tree extractor (previously trigrammer).
