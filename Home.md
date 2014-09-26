@@ -17,6 +17,7 @@ Done
  * function_menu is supposed to only create menus for functions. Big surprise. Don't pass self.condensed['ref'] items in there.
  * Instead, handle refs separately, passing them the self.condensed['ref'] items along with a handle to some kind of lookup table  (SQL or RAM) so they can map their targets (by filename and Position) to target qualname. We'll need to build that lookup table somewhere like post_build().
 * Delete a bunch of SQLy dead code: 3 modules and a routine.
+* Merge fix for Vagrant allocating the wrong amount of RAM to the VM.
 
 ## 2014-09-25
 * Reported on DXR's PII.
