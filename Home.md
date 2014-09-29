@@ -11,6 +11,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-09-29
+* [Port direct search to ES.](https://github.com/mozilla/dxr/pull/345)
+
 ## 2014-09-26
 * Chased broken refs implementation in clang plugin.
 * Talked with Marcell. Found out there's more to do on the clang plugin:
