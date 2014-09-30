@@ -18,6 +18,7 @@ Done
 * Reviewed [clang needle test fixes](https://github.com/mozilla/dxr/pull/343). Refactored them and the code they test to be clearer and consistent.
 * Reviewed and merged [removal of trilite](https://github.com/mozilla/dxr/pull/342).
 * Review and merge [Google Analytics support](https://github.com/mozilla/dxr/pull/332).
+* Review, fix up, and merge [linking of line numbers in search results](https://github.com/mozilla/dxr/pull/344).
 
 ## 2014-09-26
 * Chased broken refs implementation in clang plugin.
