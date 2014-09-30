@@ -17,6 +17,7 @@ Done
 * Spun up new contrib: Anmol.
 * Reviewed [clang needle test fixes](https://github.com/mozilla/dxr/pull/343). Refactored them and the code they test to be clearer and consistent.
 * Reviewed and merged [removal of trilite](https://github.com/mozilla/dxr/pull/342).
+* Review and merge [Google Analytics support](https://github.com/mozilla/dxr/pull/332).
 
 ## 2014-09-26
 * Chased broken refs implementation in clang plugin.
