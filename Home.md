@@ -15,6 +15,7 @@ Done
 * [Port direct search to ES.](https://github.com/mozilla/dxr/pull/345)
 * Helped troubleshoot [Firefox external-link bug](https://bugzilla.mozilla.org/show_bug.cgi?id=1017595).
 * Spun up new contrib: Anmol.
+* Reviewed [clang needle test fixes](https://github.com/mozilla/dxr/pull/343). Refactored them and the code they test to be clearer and consistent.
 
 ## 2014-09-26
 * Chased broken refs implementation in clang plugin.
