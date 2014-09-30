@@ -11,6 +11,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-09-30
+* Write [Q4 DXR goals](https://wiki.mozilla.org/Platform/2014-Q4-Goals#DXR).
+
 ## 2014-09-29
 * [Port direct search to ES.](https://github.com/mozilla/dxr/pull/345)
 * Helped troubleshoot [Firefox external-link bug](https://bugzilla.mozilla.org/show_bug.cgi?id=1017595).
