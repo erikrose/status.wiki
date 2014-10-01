@@ -11,8 +11,14 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-10-01
+
 ## 2014-09-30
+* Write up accomplishments in support of Q3 goals.
 * Write [Q4 DXR goals](https://wiki.mozilla.org/Platform/2014-Q4-Goals#DXR).
+* Fix clang filter names to match prod.
+* Fix @negation of Nones.
+* Start organizing submodules of clang plugin.
 
 ## 2014-09-29
 * [Port direct search to ES.](https://github.com/mozilla/dxr/pull/345)
