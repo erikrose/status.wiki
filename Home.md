@@ -11,7 +11,11 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-10-02
+* Continue module reorg.
+
 ## 2014-10-01
+* Begin major reorg of DXR modules so my brain can operator while working on the clang plugin.
 
 ## 2014-09-30
 * Write up accomplishments in support of Q3 goals.
