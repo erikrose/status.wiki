@@ -11,6 +11,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-10-03
+* Finish module reorg. I apparently don't understand the Python import process as well as I thought.
+
 ## 2014-10-02
 * Continue module reorg.
 * Merged direct search.
