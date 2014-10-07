@@ -11,6 +11,10 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-10-06
+* Reviewed, polished, and merged peep patches.
+* Wrote the beginnings of a peep test suite.
+
 ## 2014-10-03
 * Finish module reorg. I apparently don't understand the Python import process as well as I thought.
 
