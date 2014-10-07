@@ -11,6 +11,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-10-07
+* Made decision on [peep wheel patch](https://github.com/erikrose/peep/pull/53).
+
 ## 2014-10-06
 * Reviewed, polished, and merged peep patches.
 * Wrote the beginnings of a peep test suite.
