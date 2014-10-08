@@ -11,6 +11,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-10-08
+* Do a big, ugly merge of master into es to solve some conflicts before I completely forget what the right answers were. Pick up Google Analytics support, linked line numbers, and a few other things.
+
 ## Weekly Highlights
 * Cleaned up module structure to make clang plugin work comprehensible.
 * Peep work: start of a test suite, partial-line comments, pip wheel bug workaround
