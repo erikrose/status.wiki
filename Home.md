@@ -11,6 +11,13 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## Weekly Highlights
+* Cleaned up module structure to make clang plugin work comprehensible.
+* Peep work: start of a test suite, partial-line comments, pip wheel bug workaround
+* Landed direct search. Chased and stubbed away clang plugin failures so we could merge direct search without the tests going red. (Clang is no longer a no-op, since we fixed the bug keeping CSV files from being found.)
+* Write up Q3 and Q4 goals.
+* Work on finishing clang plugin.
+
 ## 2014-10-07
 * Made decision on [peep wheel patch](https://github.com/erikrose/peep/pull/53).
 
@@ -28,6 +35,8 @@ Done
 
 ## 2014-10-01
 * Begin major reorg of DXR modules so my brain can operator while working on the clang plugin.
+
+## Weekly Highlights
 
 ## 2014-09-30
 * Write up accomplishments in support of Q3 goals.
