@@ -34,7 +34,7 @@ Done
 * Chased clang plugin failures around so we could do the merge without tests going red.
 
 ## 2014-10-01
-* Begin major reorg of DXR modules so my brain can operator while working on the clang plugin.
+* Begin major reorg of DXR modules so my brain can operate while working on the clang plugin.
 
 ## Weekly Highlights
 
