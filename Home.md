@@ -16,6 +16,8 @@ Done
 * Move clang-related tests into clang plugin.
 * Standardize executable names in tests so they get gitignored properly.
 * Fixed the trusty64 box on Jenkins (no more Juju), knocking 5 minutes off tests.
+* Remove trilite steps from the provisioning script.
+* Revise deployment docs now that trilite's been replaced with ES. Write a section about configuring ES.
 
 ## Weekly Highlights
 * Cleaned up module structure to make clang plugin work comprehensible.
