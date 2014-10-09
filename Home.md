@@ -11,6 +11,12 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-10-09
+* Merge Clement's empty-tree build fix to master.
+* Add mappings for clang needles.
+* Add *.pyc deletion to makefile so switching branches doesn't result in ImportErrors.
+* Delete LD_LIBRARY_PATH sets.
+
 ## 2014-10-08
 * Do a big, ugly merge of master into es to solve some conflicts before I completely forget what the right answers were. Pick up Google Analytics support, linked line numbers, and a few other things.
 * Move clang-related tests into clang plugin.
