@@ -13,6 +13,8 @@ Done
 
 ## 2014-10-08
 * Do a big, ugly merge of master into es to solve some conflicts before I completely forget what the right answers were. Pick up Google Analytics support, linked line numbers, and a few other things.
+* Move clang-related tests into clang plugin.
+* Standardize executable names in tests so they get gitignored properly.
 
 ## Weekly Highlights
 * Cleaned up module structure to make clang plugin work comprehensible.
