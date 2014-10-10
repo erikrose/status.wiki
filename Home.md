@@ -11,6 +11,10 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-10-10
+* Upgrade Vagrant VM to clang and LLVM 3.5.
+* Teach compiler plugin to output qualified names of reference targets. This should save us making a whole SQLite lookaside buffer during indexing.
+
 ## 2014-10-09
 * Make function and variable menus build without crashing.
 * Fix broken links in browse view.
