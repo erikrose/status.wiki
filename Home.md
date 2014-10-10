@@ -12,6 +12,8 @@ Done
 ====
 
 ## 2014-10-09
+* Make function menu build without crashing.
+* Fix broken links in browse view.
 * Merge Clement's empty-tree build fix to master.
 * Add mappings for clang needles.
 * Add *.pyc deletion to makefile so switching branches doesn't result in ImportErrors.
