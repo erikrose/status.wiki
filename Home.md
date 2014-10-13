@@ -11,6 +11,11 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-10-13
+* Pick away at remaining clang work.
+ * Add menus to function refs.
+ * Add Jump To Declaration to all ref menus.
+
 ## 2014-10-10
 * Upgrade Vagrant VM to clang and LLVM 3.5.
 * Teach compiler plugin to output qualified names of reference targets. This should save us making a whole SQLite lookaside buffer during indexing.
