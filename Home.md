@@ -15,6 +15,8 @@ Done
 * Pick away at remaining clang work.
  * Add menus to function refs.
  * Add Jump To Declaration to all ref menus.
+ * Get all other menus, with refs, to a might-work state.
+ * Get include menus working.
 
 ## 2014-10-10
 * Upgrade Vagrant VM to clang and LLVM 3.5.
