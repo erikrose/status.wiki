@@ -13,6 +13,8 @@ Done
 
 ## 2014-10-14
 * Write [test harness for contextual menus](ed513f4e99401cff8351d4c2cd8661f68dd3ffdf).
+* Fix macro menu. Fix menus for declarations of structs, classes, enums, functions, etc.
+* Add tests for all remaining menu types. [Bug 1082099](https://bugzilla.mozilla.org/show_bug.cgi?id=1082099) is done!
 
 ## 2014-10-13
 * Pick away at remaining clang work.
