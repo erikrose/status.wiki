@@ -11,6 +11,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-10-15
+* Advised Luke about static analysis.
+
 ## 2014-10-14
 * Write [test harness for contextual menus](ed513f4e99401cff8351d4c2cd8661f68dd3ffdf).
 * Fix macro menu.
