@@ -13,6 +13,8 @@ Done
 
 ## 2014-10-15
 * Advised Luke about static analysis.
+* Simplify clang plugin's needle emission. Redesign it to be clearer, smaller, and support additional more than one piece of data on a needle, like a name and a qualname.
+* Delete some dead code, and organize clang needle code better.
 
 ## 2014-10-14
 * Write [test harness for contextual menus](ed513f4e99401cff8351d4c2cd8661f68dd3ffdf).
