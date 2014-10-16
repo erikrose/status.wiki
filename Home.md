@@ -11,6 +11,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-10-16
+* Helped rhelmer spin up on DXR. Merged several JS patches from him.
+
 ## 2014-10-15
 * Advised Luke about static analysis.
 * Simplify clang plugin's needle emission. Redesign it to be clearer, smaller, and support additional more than one piece of data on a needle, like a name and a qualname.
