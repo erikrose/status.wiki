@@ -11,6 +11,12 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-10-20
+* Merged some pulls:
+ * [No longer surprisingly linking full page widths for search results, so you can actually click in whitespace to defocus the search field](https://github.com/mozilla/dxr/pull/355)
+ * [Fix broken highlighting in Chrome.](https://github.com/mozilla/dxr/pull/354)
+ * [Don't show context menus when clicking in whitespace after EOL.](https://github.com/mozilla/dxr/pull/353)
+
 ## 2014-10-17
 * [Make var and var-ref searches work.](https://github.com/mozilla/dxr/commit/8e80fd54578a46075d870f0f6e53bab4f7068478)
 * [Make type and type-ref searches work.](https://github.com/mozilla/dxr/commit/d57fa71fe0ab508ff6e3e1e534e9cafe7fc872e6)
