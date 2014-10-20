@@ -12,6 +12,7 @@ Done
 ====
 
 ## 2014-10-20
+* [Make namespace and namespace-alias searches (and their ref searches) work.](https://github.com/mozilla/dxr/commit/ec8513a7e988352a9964060f6bba4d4fbc46cd07)
 * Merged some pulls:
  * [No longer surprisingly linking full page widths for search results, so you can actually click in whitespace to defocus the search field](https://github.com/mozilla/dxr/pull/355)
  * [Fix broken highlighting in Chrome.](https://github.com/mozilla/dxr/pull/354)
