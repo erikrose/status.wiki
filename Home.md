@@ -20,6 +20,7 @@ Done
  * [Jeff's doc fixes](https://github.com/mozilla/dxr/pull/356)
 * Helped rhelmer troubleshoot his CSV max field length overflow. Turned out to be a pathologcal 200K array-bounds expression in a type.
 * Looked at the clang-analysis framework. We could switch over to or add that and get a lot of deeper analysis work for free.
+* [Inspired some Socorro docs](https://twitter.com/roberthelmer/status/524294198648791041) with the DXR docs.
 
 ## 2014-10-17
 * [Make var and var-ref searches work.](https://github.com/mozilla/dxr/commit/8e80fd54578a46075d870f0f6e53bab4f7068478)
