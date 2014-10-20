@@ -11,6 +11,14 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-10-17
+* [Make var and var-ref searches work.](https://github.com/mozilla/dxr/commit/8e80fd54578a46075d870f0f6e53bab4f7068478)
+* [Make type and type-ref searches work.](https://github.com/mozilla/dxr/commit/d57fa71fe0ab508ff6e3e1e534e9cafe7fc872e6)
+* Unify needle-naming conventions.
+* [Make function-ref searches work. Emit qualnames for most references in the compiler plugin, saving a lot of post-processing work.](https://github.com/mozilla/dxr/commit/4b5d580b2632073b03ad88f79671f4ebd0a82ca5)
+* [Make function searching work: case sensitive/insensitive, qualnames, highlighting, everything.](https://github.com/mozilla/dxr/commit/6fee80c9e79f585ae9d657702bb945919c463a6f)
+* [Report the correct exception when something fails during indexing before the index is created.](https://github.com/mozilla/dxr/commit/5a18478a838445f66def5f3a353986d3f6b9629e)
+
 ## 2014-10-16
 * Helped rhelmer spin up on DXR. Merged several JS patches from him.
 
