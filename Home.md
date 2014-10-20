@@ -16,6 +16,9 @@ Done
  * [No longer surprisingly linking full page widths for search results, so you can actually click in whitespace to defocus the search field](https://github.com/mozilla/dxr/pull/355)
  * [Fix broken highlighting in Chrome.](https://github.com/mozilla/dxr/pull/354)
  * [Don't show context menus when clicking in whitespace after EOL.](https://github.com/mozilla/dxr/pull/353)
+ * [Jeff's doc fixes](https://github.com/mozilla/dxr/pull/356)
+* Helped rhelmer troubleshoot his CSV max field length overflow. Turned out to be a pathologcal 200K array-bounds expression in a type.
+* Looked at the clang-analysis framework. We could switch over to or add that and get a lot of deeper analysis work for free.
 
 ## 2014-10-17
 * [Make var and var-ref searches work.](https://github.com/mozilla/dxr/commit/8e80fd54578a46075d870f0f6e53bab4f7068478)
