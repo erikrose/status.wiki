@@ -12,6 +12,10 @@ Done
 ====
 
 ## 2014-10-20
+* [Make warning and warning-opt searches work.](https://github.com/mozilla/dxr/commit/0940c8f883328e95dc72163f100a9b3cb7ae6791)
+ * Refactor to create _NameFilter, a single-value filter for needles without qualnames. _SymbolFilter becomes _QualifiedNameFilter. Some symbols, like macros, don't have qualnames [that are meaningfully different from regular names], after all.
+ * Make WarningFilter and WarningOptFilter _NameFilters, along with MacroFilter and MacroRefFilter so I don't forget later.
+ * Unskip warnings tests. Amend expected strings. We no longer (at least for now) support wildcard searches in every little filter. That's part of why SQLite-based DXR was so slow.
 * [Make namespace and namespace-alias searches (and their ref searches) work.](https://github.com/mozilla/dxr/commit/ec8513a7e988352a9964060f6bba4d4fbc46cd07)
 * Merged some pulls:
  * [No longer surprisingly linking full page widths for search results, so you can actually click in whitespace to defocus the search field](https://github.com/mozilla/dxr/pull/355)
