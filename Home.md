@@ -11,6 +11,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-10-21
+* [Make macro and macro-ref searches work.](https://github.com/mozilla/dxr/commit/7e6a15ca766724eeacd7c13a2c3f09dbdeae6e9b)
+
 ## 2014-10-20
 * [Make warning and warning-opt searches work.](https://github.com/mozilla/dxr/commit/0940c8f883328e95dc72163f100a9b3cb7ae6791)
  * Refactor to create _NameFilter, a single-value filter for needles without qualnames. _SymbolFilter becomes _QualifiedNameFilter. Some symbols, like macros, don't have qualnames [that are meaningfully different from regular names], after all.
