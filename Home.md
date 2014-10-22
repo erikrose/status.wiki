@@ -13,6 +13,7 @@ Done
 
 ## 2014-10-21
 * [Make macro and macro-ref searches work.](https://github.com/mozilla/dxr/commit/7e6a15ca766724eeacd7c13a2c3f09dbdeae6e9b)
+* Chase extent-less macro ref CSV lines all over the codebase and all over history. Turns out they were no-ops on master. They blow up our stuff. Made them not blow up our stuff anymore. That means all the macro tests now pass.
 
 ## 2014-10-20
 * [Make warning and warning-opt searches work.](https://github.com/mozilla/dxr/commit/0940c8f883328e95dc72163f100a9b3cb7ae6791)
