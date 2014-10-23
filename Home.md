@@ -11,6 +11,12 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-10-23
+* Add call needles except for inheritance. Make "callers:" searches work. Fix bug 930911. Fix bug 1082102.
+ * Modify compiler plugin to emit everything we need. No more concrete call graph needed on the Python side.
+ * Remove called-by filter. It's stupid and useless.
+ * "callers:" queries now find actual callsites, not just the functions containing callsites!
+
 ## 2014-10-22
 * Woo, Elmo is now using peep! No more vendor libraries.
 * [Fixed bad folder links in folder listings.](https://github.com/mozilla/dxr/commit/969c97a5ec6e2d5604928650dde5b7fec56d59bf)
