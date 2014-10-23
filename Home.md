@@ -15,6 +15,8 @@ Done
 * Woo, Elmo is now using peep! No more vendor libraries.
 * [Fixed bad folder links in folder listings.](https://github.com/mozilla/dxr/commit/969c97a5ec6e2d5604928650dde5b7fec56d59bf)
 * [Got type-decl, function-decl, and var-decl searches working.](https://bugzilla.mozilla.org/show_bug.cgi?id=1087465)
+* Remove some redundant tests, and refactor duplication out of needle building.
+* Start on call needles.
 
 ## 2014-10-21
 * [Make macro and macro-ref searches work.](https://github.com/mozilla/dxr/commit/7e6a15ca766724eeacd7c13a2c3f09dbdeae6e9b)
