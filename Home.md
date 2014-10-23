@@ -16,6 +16,7 @@ Done
  * Modify compiler plugin to emit everything we need. No more concrete call graph needed on the Python side.
  * Remove called-by filter. It's stupid and useless.
  * "callers:" queries now find actual callsites, not just the functions containing callsites!
+* Help rhelmer debug failure to analyzer certain files in the FreeBSD kernel.
 
 ## 2014-10-22
 * Woo, Elmo is now using peep! No more vendor libraries.
