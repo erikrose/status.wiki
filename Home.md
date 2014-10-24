@@ -11,6 +11,15 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-10-24
+* Meeting with Fubar
+ * Soon, we'll have independent tree-building (and parallel!). If Jenkins is just a matter of spinning up a jar, that'd be easier than stitching a bunch of shell scripts and cron jobs together.
+   * Fubar will try Jenkins. He'll try getting it building things on stage, and we'll see if that works and whether it seems like it'll be nightmare to maintain.
+ * LLVM 3.5?
+   * Will try on staging. He's found a decent-looking tarball targeted at Fedora 20 that looks pretty similar to the tarball we're currently using.
+ * Future plans
+   * We'll re-up the warranty on the build box and disk array for one year. In the next year, we'll get a tree or more building on releng's infra as a trial. (We'll have their build scripts auto-update DXR, but, if they're running an older version, it should be fine. At worst, analysis is buggier or it ends up writing fruitlessly to an index of an old format version.) We'll secure access to ES either with networks or by layering on basic auth somehow (plugin or proxy). (A lot of releng builds are in SCL3, where it's a non-issue. Some are on Amazon spot instances, but we have a virtual private circuit to those, so the network security thing might suffice.) We should think about where the ES cluster sits with relation to the releng boxes. Indexing a tree like mozilla-central could be >=20GB of traffic, which might be expensive to move from Amazon.
+
 ## 2014-10-23
 * Add call needles except for inheritance. Make "callers:" searches work. Fix bug 930911. Fix bug 1082102.
  * Modify compiler plugin to emit everything we need. No more concrete call graph needed on the Python side.
