@@ -12,6 +12,9 @@ Done
 ====
 
 ## 2014-10-24
+* Worked on overrides needles.
+* Thought about how to make CSV loading efficient.
+* Hoped we don't need a global scratchpad for "overridden" needles. Maybe we can further hack the compiler plugin to go find overrides of base methods when we encounter the base methods.
 * Meeting with Fubar
  * Soon, we'll have independent tree-building (and parallel!). If Jenkins is just a matter of spinning up a jar, that'd be easier than stitching a bunch of shell scripts and cron jobs together.
    * Fubar will try Jenkins. He'll try getting it building things on stage, and we'll see if that works and whether it seems like it'll be nightmare to maintain.
