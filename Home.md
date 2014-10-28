@@ -17,7 +17,7 @@ Done
  * As a bonus, fix some old bugs. "member" searches for a class no longer find the class: just its members. "member" searches now find class-scoped typedefs.
  * Stop processing scopes into a special data structure. It wasn't necessary, and the code is simpler without it.
 * Delete last traces of call graph, which it doesn't look like we'll need.
-* Try to get compiler plugin to spit out methods that override the one we're currently looking at. No luck yet; I'm hung up in a maze of C++ templates.
+* Try to get compiler plugin to spit out methods that override the one we're currently looking at. No luck yet; it will only go up the tree, not down it.
 
 ## 2014-10-24
 * Worked on overrides needles.
