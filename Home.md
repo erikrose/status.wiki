@@ -11,6 +11,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-10-28
+* I don't think there's a way of walking down inheritance trees in clang. Started designing a second pass in Python and figuring out what data structures to build for overridden and derived/bases queries.
+
 ## 2014-10-27
 * Remove some failing unit tests, kill some dead code, and unskip several tests whose functionality is now implemented.
 * [Make member searches work.](https://github.com/mozilla/dxr/commit/f89d8346578fc9b0044f4496a4a5181ef5370441)
