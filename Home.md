@@ -11,6 +11,14 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-10-27
+* Remove some failing unit tests, kill some dead code, and unskip several tests whose functionality is now implemented.
+* [Make member searches work.](https://github.com/mozilla/dxr/commit/f89d8346578fc9b0044f4496a4a5181ef5370441)
+ * As a bonus, fix some old bugs. "member" searches for a class no longer find the class: just its members. "member" searches now find class-scoped typedefs.
+ * Stop processing scopes into a special data structure. It wasn't necessary, and the code is simpler without it.
+* Delete last traces of call graph, which it doesn't look like we'll need.
+* Try to get compiler plugin to spit out methods that override the one we're currently looking at. No luck yet; I'm hung up in a maze of C++ templates.
+
 ## 2014-10-24
 * Worked on overrides needles.
 * Thought about how to make CSV loading efficient.
