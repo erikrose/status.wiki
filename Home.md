@@ -11,6 +11,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-10-29
+* https://wiki.mozilla.org/DXR_Intern_Job_Description
+
 ## 2014-10-28
 * I don't think there's a way of walking down inheritance trees in clang. Started designing a second pass in Python and figuring out what data structures to build for overridden and derived/bases queries.
 * Got the whole-program pass needed for "overridden" needles to a should-work state.
