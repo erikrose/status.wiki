@@ -11,6 +11,28 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## Weekly Highlights
+* https://wiki.mozilla.org/DXR_Intern_Job_Description
+* Got some level of facility with the clang C++ API. After a lot of digging and some asking, it doesn't look like you can efficiently walk from a method down to its overrides.
+* Refactored CSV-processing machinery to support a more generic whole-program pass. Wrote the whole-program pass for "overridden" needles.
+* [Make member searches work.](https://github.com/mozilla/dxr/commit/f89d8346578fc9b0044f4496a4a5181ef5370441)
+ * As a bonus, fix some old bugs. "member" searches for a class no longer find the class: only its actual members. "member" searches also now find class-scoped typedefs.
+* Stop processing scopes into a special data structure. It wasn't necessary, and the code is simpler without it.
+* Delete last traces of call graph, which it doesn't look like we'll need.
+* Overrides searches work.
+* Met with Fubar to sketch out the next year.
+ * Soon, we'll have independent tree-building (and parallel!). If Jenkins is just a matter of spinning up a jar, that'd be easier than stitching a bunch of shell scripts and cron jobs together.
+   * Fubar will try Jenkins. He'll try getting it building things on stage, and we'll see if that works and whether it seems like it'll be nightmare to maintain.
+ * LLVM 3.5?
+   * Will try on staging. He's found a decent-looking tarball targeted at Fedora 20 that looks pretty similar to the tarball we're currently using.
+ * Future plans
+   * We'll re-up the warranty on the build box and disk array for one year. In the next year, we'll get a tree or more building on releng's infra as a trial. (We'll have their build scripts auto-update DXR, but, if they're running an older version, it should be fine. At worst, analysis is buggier or it ends up writing fruitlessly to an index of an old format version.) We'll secure access to ES either with networks or by layering on basic auth somehow (plugin or proxy). (A lot of releng builds are in SCL3, where it's a non-issue. Some are on Amazon spot instances, but we have a virtual private circuit to those, so the network security thing might suffice.) We should think about where the ES cluster sits with relation to the releng boxes. Indexing a tree like mozilla-central could be >=20GB of traffic, which might be expensive to move from Amazon.
+* Call searches work, except for inheritance.
+* Caller searches work.
+* Remove called-by filter. It's stupid and useless.
+* Help rhelmer debug failure to analyzer certain files in the FreeBSD kernel.
+* Spun up new_one, who wants to apply for the DXR internship.
+
 ## 2014-10-29
 * https://wiki.mozilla.org/DXR_Intern_Job_Description
 * Improve tracebacks for farmed-out tasks so multiprocessor stuff is easier to debug. Make it possible to use pdb in "farmed out" tasks.
