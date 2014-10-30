@@ -137,6 +137,20 @@ Done
 * Simplify clang plugin's needle emission. Redesign it to be clearer, smaller, and support additional more than one piece of data on a needle, like a name and a qualname.
 * Delete some dead code, and organize clang needle code better.
 
+## Highlights
+* Write [test harness for contextual menus](ed513f4e99401cff8351d4c2cd8661f68dd3ffdf).
+* Fix menus for declarations of structs, classes, enums, functions, etc. Fix an Extent-construction mess-up having to do with definition locations.
+* Add tests for all remaining menu types. [Bug 1082099](https://bugzilla.mozilla.org/show_bug.cgi?id=1082099) is done!
+* Make all the other menus work.
+ * Add Jump To Declaration to all ref menus.
+* Upgrade Vagrant VM to clang and LLVM 3.5.
+* Teach compiler plugin to output qualified names of reference targets. This should save us making a whole SQLite lookaside buffer during indexing.
+* Add *.pyc deletion to makefile so switching branches doesn't result in ImportErrors.
+* Do a big, ugly merge of master into es to solve some conflicts before I completely forget what the right answers were. Pick up Google Analytics support, linked line numbers, and a few other things.
+* Move clang-related tests into clang plugin.
+* Remove trilite steps from the provisioning script.
+* Revise deployment docs now that trilite's been replaced with ES. Write a section about configuring ES.
+
 ## 2014-10-14
 * Write [test harness for contextual menus](ed513f4e99401cff8351d4c2cd8661f68dd3ffdf).
 * Fix macro menu.
