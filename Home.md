@@ -11,6 +11,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-10-30
+* Make overridden searches work, modulo indirect inheritance.
+
 ## Weekly Highlights
 * https://wiki.mozilla.org/DXR_Intern_Job_Description
 * Got some level of facility with the clang C++ API. After a lot of digging and some asking, it doesn't look like you can efficiently walk from a method down to its overrides.
