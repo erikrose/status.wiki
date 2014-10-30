@@ -33,6 +33,31 @@ Done
 * Help rhelmer debug failure to analyzer certain files in the FreeBSD kernel.
 * Spun up new_one, who wants to apply for the DXR internship.
 
+
+## The Week Before That
+
+* [Fixed bad folder links in folder listings.](https://github.com/mozilla/dxr/commit/969c97a5ec6e2d5604928650dde5b7fec56d59bf)
+* [Got type-decl, function-decl, and var-decl searches working.](https://bugzilla.mozilla.org/show_bug.cgi?id=1087465)
+* [Make macro and macro-ref searches work.](https://github.com/mozilla/dxr/commit/7e6a15ca766724eeacd7c13a2c3f09dbdeae6e9b)
+* Chase extent-less macro ref CSV lines all over the codebase and all over history. Turns out they were no-ops on master. They blow up our stuff. Made them not blow up our stuff anymore. That means all the macro tests now pass.
+* [Make warning and warning-opt searches work.](https://github.com/mozilla/dxr/commit/0940c8f883328e95dc72163f100a9b3cb7ae6791)
+ * Refactor to create _NameFilter, a single-value filter for needles without qualnames. _SymbolFilter becomes _QualifiedNameFilter. Some symbols, like macros, don't have qualnames [that are meaningfully different from regular names], after all.
+* [Make namespace and namespace-alias searches (and their ref searches) work.](https://github.com/mozilla/dxr/commit/ec8513a7e988352a9964060f6bba4d4fbc46cd07)
+* Merged several pulls into production, many from rhelmer
+ * [No longer surprisingly linking full page widths for search results, so you can actually click in whitespace to defocus the search field](https://github.com/mozilla/dxr/pull/355)
+ * [Fix broken highlighting in Chrome.](https://github.com/mozilla/dxr/pull/354)
+ * [Don't show context menus when clicking in whitespace after EOL.](https://github.com/mozilla/dxr/pull/353)
+ * [Jeff's doc fixes](https://github.com/mozilla/dxr/pull/356)
+* Helped rhelmer troubleshoot his CSV max field length overflow. Turned out to be a pathologcal 200K array-bounds expression in a type.
+* Looked at the clang-analysis framework. We could switch over to or add that and get a lot of deeper analysis work for free.
+* [Inspired some Socorro docs](https://twitter.com/roberthelmer/status/524294198648791041) with the DXR docs.
+* [Make var and var-ref searches work.](https://github.com/mozilla/dxr/commit/8e80fd54578a46075d870f0f6e53bab4f7068478)
+* [Make type and type-ref searches work.](https://github.com/mozilla/dxr/commit/d57fa71fe0ab508ff6e3e1e534e9cafe7fc872e6)
+* [Make function-ref searches work. Emit qualnames for most references in the compiler plugin, saving a lot of post-processing work.](https://github.com/mozilla/dxr/commit/4b5d580b2632073b03ad88f79671f4ebd0a82ca5)
+* [Make function searching work: case sensitive/insensitive, qualnames, highlighting, everything.](https://github.com/mozilla/dxr/commit/6fee80c9e79f585ae9d657702bb945919c463a6f)
+* Helped rhelmer spin up on DXR.
+* Advised Luke about static analysis with regard to his browser-compat-as-a-service project.
+
 ## 2014-10-29
 * https://wiki.mozilla.org/DXR_Intern_Job_Description
 * Improve tracebacks for farmed-out tasks so multiprocessor stuff is easier to debug. Make it possible to use pdb in "farmed out" tasks.
