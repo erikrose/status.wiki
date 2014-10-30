@@ -13,6 +13,8 @@ Done
 
 ## 2014-10-29
 * https://wiki.mozilla.org/DXR_Intern_Job_Description
+* Improve tracebacks for farmed-out tasks so multiprocessor stuff is easier to debug. Make it possible to use pdb in "farmed out" tasks.
+* Emit "overridden" needles, except that they point to declarations rather than definition at the moment.
 
 ## 2014-10-28
 * I don't think there's a way of walking down inheritance trees in clang. Started designing a second pass in Python and figuring out what data structures to build for overridden and derived/bases queries.
