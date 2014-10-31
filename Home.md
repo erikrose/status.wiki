@@ -13,6 +13,7 @@ Done
 
 ## 2014-10-31
 * [Make "overridden" needles take indirect inheritance into account.](https://github.com/mozilla/dxr/commit/e2bffb1104224c4ff67d0c84b2e2263d1ddb24ef)
+* Start adding deeper inheritance support for "override" needles.
 
 ## 2014-10-30
 * Make overridden searches work, modulo indirect inheritance.
