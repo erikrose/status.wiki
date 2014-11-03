@@ -11,6 +11,11 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-11-03
+* Got the quotes for Poetic APIs translated into Spanish. Thanks, Ricky!
+* Jammed with Luke and John about powering an automated checked from the same data as will populate MDN's browser compatibility tables. Put enough stuff in the model to extend a Parsimonious grammar to recognize and a visitor to tag (with various supporting browser versions) whatever you're checking.
+* Reviewed basic Python plugin for DXR.
+
 ## 2014-10-31
 * [Make "overridden" needles take indirect inheritance into account.](https://github.com/mozilla/dxr/commit/e2bffb1104224c4ff67d0c84b2e2263d1ddb24ef)
 * Start adding deeper inheritance support for "override" needles.
