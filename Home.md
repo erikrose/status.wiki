@@ -15,6 +15,8 @@ Done
 * Got the quotes for Poetic APIs translated into Spanish. Thanks, Ricky!
 * Jammed with Luke and John about powering an automated checked from the same data as will populate MDN's browser compatibility tables. Put enough stuff in the model to extend a Parsimonious grammar to recognize and a visitor to tag (with various supporting browser versions) whatever you're checking.
 * Reviewed basic Python plugin for DXR.
+* [Make "override" searches take indirect inheritance into account.](https://github.com/mozilla/dxr/commit/9ac6f1cb4a66f2ca086716c906d8e6dc1a01c7ed)
+* Fix config bug wherein specifying `*` for `enabled_plugins` or `disabled_plugins` wouldn't take all the plugins into account.
 
 ## 2014-10-31
 * [Make "overridden" needles take indirect inheritance into account.](https://github.com/mozilla/dxr/commit/e2bffb1104224c4ff67d0c84b2e2263d1ddb24ef)
