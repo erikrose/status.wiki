@@ -3,8 +3,6 @@ To do
 I work on this roughly from the bottom up.
 
 * Blog about why DXR is so successful at attracting contributors.
-* Make DXR run on ES.
-* Merge or port Rust PR.
 * https://github.com/rhec/pyelasticsearch/pull/116
 * Read try-bundles etherpad.
 
