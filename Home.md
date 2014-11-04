@@ -12,6 +12,7 @@ Done
 ## 2014-11-04
 * Reviewed and merged basic Python plugin. DXR is now officially multi-language!
 * Played with configobj as solution to config system refactoring. Came up with some syntax sketches.
+* Found a [possible interrim solution](https://github.com/mozilla/dxr/pull/336#issuecomment-61724326) for Docker on Travis.
 
 ## 2014-11-03
 * Got the quotes for Poetic APIs translated into Spanish. Thanks, Ricky!
