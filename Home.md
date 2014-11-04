@@ -9,6 +9,10 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-11-04
+* Reviewed and merged basic Python plugin. DXR is now officially multi-language!
+* Played with configobj as solution to config system refactoring. Came up with some syntax sketches.
+
 ## 2014-11-03
 * Got the quotes for Poetic APIs translated into Spanish. Thanks, Ricky!
 * Jammed with Luke and John about powering an automated checked from the same data as will populate MDN's browser compatibility tables. Put enough stuff in the model to extend a Parsimonious grammar to recognize and a visitor to tag (with various supporting browser versions) whatever you're checking.
