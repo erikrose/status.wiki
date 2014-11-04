@@ -11,7 +11,7 @@ Done
 
 ## 2014-11-04
 * Reviewed and merged basic Python plugin. DXR is now officially multi-language!
-* Played with configobj as solution to config system refactoring. Came up with some syntax sketches.
+* Played with configobj as solution to config system refactoring. Came up with [some syntax sketches](https://bugzilla.mozilla.org/show_bug.cgi?id=959728#c11).
 * Found a [possible interrim solution](https://github.com/mozilla/dxr/pull/336#issuecomment-61724326) for Docker on Travis.
 
 ## 2014-11-03
