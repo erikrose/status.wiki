@@ -9,6 +9,10 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-11-05
+* Prepared for Argentina trip.
+* Fix the test that was spuriously reporting that CSV loading was broken.
+
 ## 2014-11-04
 * Reviewed and merged basic Python plugin. DXR is now officially multi-language!
 * Played with configobj as solution to config system refactoring. Came up with [some syntax sketches](https://bugzilla.mozilla.org/show_bug.cgi?id=959728#c11).
