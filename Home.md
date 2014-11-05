@@ -13,6 +13,7 @@ Done
 * Reviewed and merged basic Python plugin. DXR is now officially multi-language!
 * Played with configobj as solution to config system refactoring. Came up with [some syntax sketches](https://bugzilla.mozilla.org/show_bug.cgi?id=959728#c11).
 * Found a [possible interrim solution](https://github.com/mozilla/dxr/pull/336#issuecomment-61724326) for Docker on Travis.
+* [Take C++'s implicit upcasting into account for "callers" searches.](https://github.com/mozilla/dxr/commit/c11239edb12a1e3f2017e50168f02b7f1682a81e)
 
 ## 2014-11-03
 * Got the quotes for Poetic APIs translated into Spanish. Thanks, Ricky!
