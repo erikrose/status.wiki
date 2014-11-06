@@ -12,6 +12,7 @@ Done
 ## 2014-11-05
 * Prepared for Argentina trip.
 * Fix the test that was spuriously reporting that CSV loading was broken.
+* [Make "bases" and "derived" searches work.](https://github.com/mozilla/dxr/commit/6b5b9a73565963721948ad13e731afcc5da6348c) That's the last of the needles!
 
 ## 2014-11-04
 * Reviewed and merged basic Python plugin. DXR is now officially multi-language!
