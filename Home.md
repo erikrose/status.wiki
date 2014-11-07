@@ -8,6 +8,11 @@ I work on this roughly from the bottom up.
 
 Done
 ====
+## 2014-11-07
+* [Exorcise the last of file-based offsets.](https://bugzilla.mozilla.org/show_bug.cgi?id=1089813), which should solve crashes while indexing the BSD userland source.
+
+## 2014-11-06
+* Polish up base and derived searches.
 
 ## 2014-11-05
 * Prepared for Argentina trip.
