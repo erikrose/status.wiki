@@ -10,6 +10,7 @@ Done
 ====
 ## 2014-11-07
 * [Exorcise the last of file-based offsets.](https://bugzilla.mozilla.org/show_bug.cgi?id=1089813), which should solve crashes while indexing the BSD userland source.
+* Try building mozilla-central on the ES branch.
 
 ## 2014-11-06
 * Polish up base and derived searches.
