@@ -8,6 +8,10 @@ I work on this roughly from the bottom up.
 
 Done
 ====
+## 2014-11-10
+* Have another try at building moz-central on the ES branch. (Update to moz-central tip. Confirmed built fine without DXR/clang.)
+* Polish presentation for PyCon Argentina.
+
 ## 2014-11-07
 * [Exorcise the last of file-based offsets.](https://bugzilla.mozilla.org/show_bug.cgi?id=1089813), which should solve crashes while indexing the BSD userland source.
 * Try building mozilla-central on the ES branch.
