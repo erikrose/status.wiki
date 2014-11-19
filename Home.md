@@ -8,6 +8,11 @@ I work on this roughly from the bottom up.
 
 Done
 ====
+## 2014-11-19
+* [Fix crashing buglink plugin.](https://github.com/mozilla/dxr/commit/87c65ee99a0193b39cdf9755bf1845647eab12f4) Add some more tools to the global test harness.
+* Help Jamon get the ES branch's tests passing on Docker. (Needed the right JS plugin version for his ES.)
+* Push chunking of ES bulk requests so ES doesn't time out during indexing.
+
 ## 2014-11-10
 * Have another try at building moz-central on the ES branch. (Update to moz-central tip. Confirmed built fine without DXR/clang.) Got through a build by applying https://bugzilla.mozilla.org/attachment.cgi?id=8391668&action=edit (at least a little of it, which may not even do anything) and using a Debian version of libvpx, a la https://bugzilla.mozilla.org/show_bug.cgi?id=982693#c6. Looks like I have the refresh time and such well tuned. Spent 3 seconds total doing Lucene segment merges for 14M documents. Also on the upside, the ES index, 2 thirds done, is 4.4G, so it'll end up pretty small. The generated HTML is 5.6GB, also 2 thirds done. So we're looking at around 15GB complete. I had guesstimated 22GB at one point, so…pretty good. And when we move the data necessary to realtime-render the markup into ES, it'll shrink, because we won't have to store the markup: just the tigher source data.
 * Polish presentation for PyCon Argentina.
