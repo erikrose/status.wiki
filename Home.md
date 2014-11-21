@@ -8,6 +8,10 @@ I work on this roughly from the bottom up.
 
 Done
 ====
+## 2014-11-21
+* DXR intern interview
+* Rewrote much of peep.
+
 ## 2014-11-19
 * [Fix crashing buglink plugin.](https://github.com/mozilla/dxr/commit/87c65ee99a0193b39cdf9755bf1845647eab12f4) Add some more tools to the global test harness.
 * Help Jamon get the ES branch's tests passing on Docker. (Needed the right JS plugin version for his ES.)
