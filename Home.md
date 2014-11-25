@@ -11,6 +11,7 @@ Done
 
 ## 2014-11-25
 * Merge [pelmers](https://github.com/mozilla/dxr/pull/360) and [rricard](https://github.com/mozilla/dxr/pull/366/)'s PRs.
+* Found more DXR internship interviewers.
 
 ## 2014-11-24
 * Pare down pip download routines to the kernel needed for peep.
