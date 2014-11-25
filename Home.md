@@ -8,6 +8,14 @@ I work on this roughly from the bottom up.
 
 Done
 ====
+
+## 2014-11-25
+* Merge [pelmers](https://github.com/mozilla/dxr/pull/360) and [rricard](https://github.com/mozilla/dxr/pull/366/)'s PRs.
+
+## 2014-11-24
+* Pare down pip download routines to the kernel needed for peep.
+* Strategize about cross-version pip compatibility: what we can import, what can be conditional, and what we have to copy.
+
 ## 2014-11-21
 * DXR intern interview
 * Rewrote much of peep.
