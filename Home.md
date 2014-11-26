@@ -2,9 +2,9 @@ To do
 =====
 I work on this roughly from the bottom up.
 
-* Blog about why DXR is so successful at attracting contributors.
 * https://github.com/rhec/pyelasticsearch/pull/116
 * Read try-bundles etherpad.
+* Invoice PSF.
 
 Done
 ====
@@ -12,6 +12,7 @@ Done
 ## 2014-11-25
 * Merge [pelmers](https://github.com/mozilla/dxr/pull/360) and [rricard](https://github.com/mozilla/dxr/pull/366/)'s PRs.
 * Found more DXR internship interviewers.
+* Got peep 2.0 to the point where it installs things.
 
 ## 2014-11-24
 * Pare down pip download routines to the kernel needed for peep.
