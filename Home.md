@@ -9,6 +9,12 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-12-02
+* Talked with Clint. I'm headed in the right direction with the result mixing/bubbling.
+* Nathan Freud thinks I should use Reflect.parse because it'll always keeps up with FF. Then I can write my own analysis stuff.
+* I'll probably sprint with nrc on the Rust plugin. I can speed him up.
+* Finished test harness for peep 2.0. Next, tox.
+
 ## 2014-11-25
 * Merge [pelmers](https://github.com/mozilla/dxr/pull/360) and [rricard](https://github.com/mozilla/dxr/pull/366/)'s PRs.
 * Found more DXR internship interviewers.
