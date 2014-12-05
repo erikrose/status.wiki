@@ -4,7 +4,9 @@ I work on this roughly from the bottom up.
 
 * https://github.com/rhec/pyelasticsearch/pull/116
 * Read try-bundles etherpad.
-* Invoice PSF.
+* Add to DXR dev docs:
+ * Pointer to JS conventions: https://mozweb.readthedocs.org/en/latest/js-style.html#space-after-keyword-and-space-before-curly
+ * Browser support (latest of each)
 
 Done
 ====
