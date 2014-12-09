@@ -11,6 +11,14 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-12-09
+* Finish porting direct searchers to ES.
+* Review [mythmon's peep caching patch](https://github.com/erikrose/peep/pull/61).
+* Lay out some front-end thing for Schalk for Q1.
+
+## 2014-12-08
+* Start porting direct searchers to ES.
+
 ## 2014-12-02
 * Talked with Clint. I'm headed in the right direction with the result mixing/bubbling.
 * Nathan Freud thinks I should use Reflect.parse because it'll always keeps up with FF. Then I can write my own analysis stuff.
