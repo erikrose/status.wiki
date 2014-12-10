@@ -21,7 +21,12 @@ Done
 ## 2014-12-09
 * Finish porting direct searchers to ES.
 * Review [mythmon's peep caching patch](https://github.com/erikrose/peep/pull/61).
-* Lay out some front-end thing for Schalk for Q1.
+* Lay out some front-end things for Schalk for Q1:
+ 1. Test harness (https://bugzilla.mozilla.org/show_bug.cgi?id=937568)
+ 2. A revised Filter menu to accomodate multi-language support (needs design)
+ 3. Turning the nav pane into a popup menu
+ 4. The Search Within thing we never got around to (https://wiki.mozilla.org/DXR_UI_Refresh#Search_Within)
+ 5. Autocompletion of search terms. In general, I think we could do wondrous things with as-you-type interactivity in the query field.
 
 ## 2014-12-08
 * Start porting direct searchers to ES.
