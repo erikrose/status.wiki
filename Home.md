@@ -19,6 +19,10 @@ Done
 ## 2014-12-08
 * Start porting direct searchers to ES.
 
+## During work week
+* Sprint with nrc on Rust support for DXR. Got a search working. He couldn't tell whether the problem was in the input-into-ES or the filter-from-ES phase.
+* Finish and release peep 2.0. Add tox harness against the cross-product of pip and Python versions.
+
 ## 2014-12-02
 * Talked with Clint. I'm headed in the right direction with the result mixing/bubbling.
 * Nathan Freud thinks I should use Reflect.parse because it'll always keeps up with FF. Then I can write my own analysis stuff.
