@@ -22,6 +22,7 @@ Done
 ## During work week
 * Sprint with nrc on Rust support for DXR. Got a search working. He couldn't tell whether the problem was in the input-into-ES or the filter-from-ES phase.
 * Finish and release peep 2.0. Add tox harness against the cross-product of pip and Python versions.
+* Talked to hwine about moving DXR builds back over to releng. He's onboard. As a bonus, he gets his trees indexed.
 
 ## 2014-12-02
 * Talked with Clint. I'm headed in the right direction with the result mixing/bubbling.
