@@ -11,6 +11,13 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-12-10
+* Did high-level 2015 roadmap for DXR:
+ * Make MXR retireable.
+ * Support more languages for structural search.
+ * Index trees independently and in parallel, meaning 1 broken build doesn't scuttle the other trees.
+* Ticket-gardened. The [MXR retirement ticket](https://bugzilla.mozilla.org/show_bug.cgi?id=1097091) is now pretty solid.
+
 ## 2014-12-09
 * Finish porting direct searchers to ES.
 * Review [mythmon's peep caching patch](https://github.com/erikrose/peep/pull/61).
