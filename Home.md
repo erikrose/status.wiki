@@ -11,6 +11,13 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## Weekly Highlights
+* Did high-level 2015 roadmap for DXR:
+* Ticket-gardened. The [MXR retirement ticket](https://bugzilla.mozilla.org/show_bug.cgi?id=1097091) is now pretty solid.
+* Went through the whole intern application queue and picked out the ones I want to talk to.
+* Porting direct searchers to ES.
+* Lay out some front-end things for Schalk for Q1.
+
 ## 2014-12-10
 * Did high-level 2015 roadmap for DXR:
  * Make MXR retireable.
@@ -38,11 +45,8 @@ Done
 * Sprint with nrc on Rust support for DXR. Got a search working. He couldn't tell whether the problem was in the input-into-ES or the filter-from-ES phase.
 * Finish and release peep 2.0. Add tox harness against the cross-product of pip and Python versions.
 * Talked to hwine about moving DXR builds back over to releng. He's onboard. As a bonus, he gets his trees indexed.
-
-## 2014-12-02
 * Talked with Clint. I'm headed in the right direction with the result mixing/bubbling.
 * Nathan Freud thinks I should use Reflect.parse because it'll always keeps up with FF. Then I can write my own analysis stuff.
-* I'll probably sprint with nrc on the Rust plugin. I can speed him up.
 * Finished test harness for peep 2.0. Next, tox.
 
 ## 2014-11-25
