@@ -19,6 +19,7 @@ Done
 * Ticket-gardened. The [MXR retirement ticket](https://bugzilla.mozilla.org/show_bug.cgi?id=1097091) is now pretty solid.
 * [Moved the "search within" design forward in response to a user report.](https://bugzilla.mozilla.org/show_bug.cgi?id=1098649)
 * Caught up on intern evals.
+* Went through the whole intern application queue and picked out the ones I want to talk to.
 
 ## 2014-12-09
 * Finish porting direct searchers to ES.
