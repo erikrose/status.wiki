@@ -15,6 +15,7 @@ Done
 * Did cost estimates for DXR on AWS.
 * [Decided to replace DXR context menus with HTML 5 ones.](https://bugzilla.mozilla.org/show_bug.cgi?id=1098649)
 * Drilled a bit into how much releng can help us with DXR indexing.
+* Started reviewing [Robin's patch](https://github.com/mozilla/dxr/pull/369/files).
 
 ## Weekly Highlights
 * Did high-level 2015 roadmap for DXR:
