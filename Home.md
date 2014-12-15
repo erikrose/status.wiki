@@ -12,6 +12,12 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-12-15
+* Demoted bad extents to a warning from an exception.
+* Interviewed an internship candidate.
+* Migrated to new mail and calendar.
+* Chased indexing slowness.
+
 ## 2014-12-12
 * Did cost estimates for DXR on AWS.
 * [Decided to replace DXR context menus with HTML 5 ones.](https://bugzilla.mozilla.org/show_bug.cgi?id=1098649)
