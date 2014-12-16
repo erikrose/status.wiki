@@ -12,11 +12,16 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-12-16
+* Merge "kind" KeyError patch.
+* Fix calendars and mail.
+
 ## 2014-12-15
 * Demoted bad extents to a warning from an exception.
 * Interviewed an internship candidate.
 * Migrated to new mail and calendar.
 * Chased indexing slowness.
+* Reviewed "kind" KeyError patch.
 
 ## 2014-12-12
 * Did cost estimates for DXR on AWS.
