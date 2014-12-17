@@ -14,6 +14,8 @@ Done
 
 ## 2014-12-17
 * Review [multi-language Filters menu filtering patch](https://github.com/mozilla/dxr/pull/373/).
+* Interview interns.
+* [Weigh in on elmo deployment.](https://bugzilla.mozilla.org/show_bug.cgi?id=958077#c21)
 
 ## 2014-12-16
 * Merge "kind" KeyError patch.
