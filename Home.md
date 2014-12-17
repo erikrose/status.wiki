@@ -16,6 +16,8 @@ Done
 * Review [multi-language Filters menu filtering patch](https://github.com/mozilla/dxr/pull/373/).
 * Interview interns.
 * [Weigh in on elmo deployment.](https://bugzilla.mozilla.org/show_bug.cgi?id=958077#c21)
+* Merged ability to skip redoing the build in a DXR run.
+* Tried to get through a moz-central run again, this time with "kind" key fixes and tolerance of bad extents in the deprecated span_to_lines().
 
 ## 2014-12-16
 * Merge "kind" KeyError patch.
