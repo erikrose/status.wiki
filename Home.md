@@ -12,6 +12,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-12-17
+* Review [multi-language Filters menu filtering patch](https://github.com/mozilla/dxr/pull/373/).
+
 ## 2014-12-16
 * Merge "kind" KeyError patch.
 * Fix calendars and mail.
