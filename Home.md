@@ -12,12 +12,20 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2014-12-18
+* Hypothesized that slowness could be due to outrageously log errant extents emitted by the clang compiler plugin. Tested this. Found that many outrageously long ranges are indeed being emitted. Let's go back to the old byte-offset-based code and try porting again, now armed with the definitons of clang's "presumed", "expansion", and "spelling" locations.
+
 ## 2014-12-17
 * Review [multi-language Filters menu filtering patch](https://github.com/mozilla/dxr/pull/373/).
 * Interview interns.
 * [Weigh in on elmo deployment.](https://bugzilla.mozilla.org/show_bug.cgi?id=958077#c21)
 * Merged ability to skip redoing the build in a DXR run.
 * Tried to get through a moz-central run again, this time with "kind" key fixes and tolerance of bad extents in the deprecated span_to_lines(). Maybe I need to use the fast version of pyelasticsearch.
+* Seems to get through but is impractically slow (14 days). I can think of 4 sources of slowness:
+ * Communicating with ES  -- This is known to be a thing. Got it using elasticsearch-py again. We'll see if this gets it past 2 workers done.
+ * ES itself on the VM  -- Relocated to the host to eliminate that.
+ * Some weird futures holdup
+ * Raw Python computation
 
 ## 2014-12-16
 * Merge "kind" KeyError patch.
