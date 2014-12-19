@@ -14,6 +14,7 @@ Done
 
 ## 2014-12-18
 * Hypothesized that slowness could be due to outrageously log errant extents emitted by the clang compiler plugin. Tested this. Found that many outrageously long ranges are indeed being emitted. Let's go back to the old byte-offset-based code and try porting again, now armed with the definitons of clang's "presumed", "expansion", and "spelling" locations.
+* Started redoing the port of the compiler plugin.
 
 ## 2014-12-17
 * Review [multi-language Filters menu filtering patch](https://github.com/mozilla/dxr/pull/373/).
