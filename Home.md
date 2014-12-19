@@ -22,6 +22,7 @@ Done
 * Got pyelasticsearch moved to a GitHub org so I can deputize people. Deputized willkg.
 * Lots of reviews
 * [Weigh in on elmo deployment.](https://bugzilla.mozilla.org/show_bug.cgi?id=958077#c21)
+* Reviewed willkg's better peep error reporting.
 
 ## 2014-12-18
 * Hypothesized that slowness could be due to outrageously log errant extents emitted by the clang compiler plugin. Tested this. Found that many outrageously long ranges are indeed being emitted. Let's go back to the old byte-offset-based code and try porting again, now armed with the definitons of clang's "presumed", "expansion", and "spelling" locations.
