@@ -12,6 +12,17 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## Weekly Highlights
+* Did cost estimates for DXR on AWS.
+* Merge "kind" KeyError patch, which enables us to not crash when indexing moz-central.
+* Lots of intern interviews and such
+* Demoted bad extents to a warning from an exception so at least we don't crash when indexing.
+* Chased indexing slowness. Found it in the bad extents we're emitting.
+* Started redoing the row/column port of the compiler plugin.
+* Got pyelasticsearch moved to a GitHub org so I can deputize people. Deputized willkg.
+* Lots of reviews
+* [Weigh in on elmo deployment.](https://bugzilla.mozilla.org/show_bug.cgi?id=958077#c21)
+
 ## 2014-12-18
 * Hypothesized that slowness could be due to outrageously log errant extents emitted by the clang compiler plugin. Tested this. Found that many outrageously long ranges are indeed being emitted. Let's go back to the old byte-offset-based code and try porting again, now armed with the definitons of clang's "presumed", "expansion", and "spelling" locations.
 * Started redoing the port of the compiler plugin.
