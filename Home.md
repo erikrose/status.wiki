@@ -7,10 +7,12 @@ I work on this roughly from the bottom up.
 * Add to DXR dev docs:
  * Pointer to JS conventions: https://mozweb.readthedocs.org/en/latest/js-style.html#space-after-keyword-and-space-before-curly
  * Browser support (latest of each)
-* Expenses of 3 kinds
 
 Done
 ====
+
+## 2014-12-20
+* Caught up on expenses.
 
 ## Weekly Highlights
 * Did cost estimates for DXR on AWS.
