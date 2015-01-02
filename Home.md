@@ -14,7 +14,7 @@ Done
 ## 2015-01-02
 * Merge [nav panel width capping](https://github.com/mozilla/dxr/pull/378).
 * Review mkelly's DXR help button.
-* Finish first pass at revising location boundaries in compiler plugin. Started at 56 test failures. Now at 37 and falling. When we get to 0, I hope we will no longer have extents where the end comes before the beginning when building Firefox.
+* Finish first pass at revising location boundaries in compiler plugin. Started at 56 test failures. Now at 37 and falling. [Ed: 24!] When we get to 0, I hope we will no longer have extents where the end comes before the beginning when building Firefox.
 
 ## 2015-01-01
 * Nearly finish revision of clang compiler plugin to not burrow into macros for reasons I don't see.
