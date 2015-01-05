@@ -16,6 +16,7 @@ Done
 * Filed 2015 Q1 goals.
 * Agreed with willkg on a security-preserving PR review policy for peep: he and others can do initial reviews, and I'll be second-tier, giving it a final okay to merge.
 * Internship stuff
+* Reviewed [clang 3.5 fixes](https://github.com/mozilla/dxr/pull/381/).
 
 ## 2015-01-02
 * Merge [nav panel width capping](https://github.com/mozilla/dxr/pull/378).
