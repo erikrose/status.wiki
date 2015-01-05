@@ -13,6 +13,7 @@ Done
 
 ## 2015-01-05
 * Filed [bug on location bar text retractions](https://bugzilla.mozilla.org/show_bug.cgi?id=1117801).
+* Filed 2015 Q1 goals.
 
 ## 2015-01-02
 * Merge [nav panel width capping](https://github.com/mozilla/dxr/pull/378).
