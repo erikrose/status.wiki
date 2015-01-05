@@ -14,6 +14,8 @@ Done
 ## 2015-01-05
 * Filed [bug on location bar text retractions](https://bugzilla.mozilla.org/show_bug.cgi?id=1117801).
 * Filed 2015 Q1 goals.
+* Agreed with willkg on a security-preserving PR review policy for peep: he and others can do initial reviews, and I'll be second-tier, giving it a final okay to merge.
+* Internship stuff
 
 ## 2015-01-02
 * Merge [nav panel width capping](https://github.com/mozilla/dxr/pull/378).
