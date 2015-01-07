@@ -11,6 +11,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2015-01-07
+* Release peep 2.1, with pip 6.x support.
+
 ## 2015-01-05
 * Filed [bug on location bar text retractions](https://bugzilla.mozilla.org/show_bug.cgi?id=1117801).
 * Filed 2015 Q1 goals.
