@@ -15,6 +15,9 @@ Done
 * Release [peep 2.1](https://pypi.python.org/pypi/peep/), with pip 6.x support.
 * Make [plans for peep's Travis to run all tox combinations](https://github.com/erikrose/peep/issues/67#issuecomment-69051433).
 
+## 2015-01-06
+* Got the clang compiler plugin down to 10 test failures.
+
 ## 2015-01-05
 * Filed [bug on location bar text retractions](https://bugzilla.mozilla.org/show_bug.cgi?id=1117801).
 * Filed 2015 Q1 goals.
