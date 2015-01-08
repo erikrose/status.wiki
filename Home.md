@@ -13,7 +13,7 @@ Done
 
 ## 2015-01-08
 * Sugardough now uses peep (2.1) by default.
-* Chased menu test failures on the way to ES branch staging.
+* Chased menu test failures on the way to ES branch staging. Got from 10 failing tests down to 4.
 
 ## Weekly Highlights
 * Release [peep 2.1](https://pypi.python.org/pypi/peep/), with pip 6.x support and better error reporting.
