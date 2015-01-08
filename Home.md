@@ -11,9 +11,12 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2015-01-08
+* Sugardough now uses peep (2.1) by default.
+* Chased menu test failures on the way to ES branch staging.
+
 ## Weekly Highlights
 * Release [peep 2.1](https://pypi.python.org/pypi/peep/), with pip 6.x support and better error reporting.
-* Sugardough now uses peep by default.
 * Filed 2015 Q1 goals.
 * Agreed with willkg on a security-preserving PR review policy for peep: he and others can do initial reviews, and I'll be second-tier, giving it a final okay to merge.
 * Internship candidate decisions
