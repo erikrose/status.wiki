@@ -11,6 +11,16 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## Weekly Highlights
+* Release [peep 2.1](https://pypi.python.org/pypi/peep/), with pip 6.x support and better error reporting.
+* Filed 2015 Q1 goals.
+* Agreed with willkg on a security-preserving PR review policy for peep: he and others can do initial reviews, and I'll be second-tier, giving it a final okay to merge.
+* Internship candidate decisions
+* Merged patches:
+ * [clang 3.5 fixes](https://github.com/mozilla/dxr/pull/381/)
+ * [nav panel width capping](https://github.com/mozilla/dxr/pull/378)
+* Chased untenably slow moz-central indexing cause by incorrect extent emission by the clang compiler plugin. That thing never made sense to me. Heavily revised it to make sense (say, to not traverse into macros haphazardly), which should correct the backward extents. Currently chasing a few last test failures. Then I'll try it on moz-central again. This is the last blocker to staging the es branch.
+
 ## 2015-01-07
 * Release [peep 2.1](https://pypi.python.org/pypi/peep/), with pip 6.x support.
 * Make [plans for peep's Travis to run all tox combinations](https://github.com/erikrose/peep/issues/67#issuecomment-69051433).
