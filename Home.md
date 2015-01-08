@@ -12,7 +12,8 @@ Done
 ====
 
 ## 2015-01-07
-* Release peep 2.1, with pip 6.x support.
+* Release [peep 2.1](https://pypi.python.org/pypi/peep/), with pip 6.x support.
+* Make [plans for peep's Travis to run all tox combinations](https://github.com/erikrose/peep/issues/67#issuecomment-69051433).
 
 ## 2015-01-05
 * Filed [bug on location bar text retractions](https://bugzilla.mozilla.org/show_bug.cgi?id=1117801).
