@@ -7,7 +7,6 @@ I work on this roughly from the bottom up.
 * Add to DXR dev docs:
  * Pointer to JS conventions: https://mozweb.readthedocs.org/en/latest/js-style.html#space-after-keyword-and-space-before-curly
  * Browser support (latest of each)
-* https://github.com/mozilla/dxr/pull/373#issuecomment-69280175
 
 Done
 ====
