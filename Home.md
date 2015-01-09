@@ -13,13 +13,15 @@ Done
 
 ## 2015-01-09
 * Review [filter-filtering PR](https://github.com/mozilla/dxr/pull/373).
-* Tried to review the end-of-search whitespace PR, but noticed infinite scroll is broken on es branch. [Filed that.](https://bugzilla.mozilla.org/show_bug.cgi?id=1119862)
+* Tried to review the end-of-search whitespace PR, but noticed infinite scroll is broken on es branch. [Filed that and sicced Schalk on it.](https://bugzilla.mozilla.org/show_bug.cgi?id=1119862)
 * Another round of review for [image previews](https://github.com/mozilla/dxr/pull/370/files)
+* Another round of review for [help menu](https://github.com/mozilla/dxr/pull/379)
 
 ## 2015-01-08
 * Sugardough now uses peep (2.1) by default.
 * Chased menu test failures on the way to ES branch staging. Got from 10 failing tests down to 4.
 * Fixed macro-ref menus. Down to 3 failing tests!
+* DXR is now on HTTPS (fubar).
 
 ## Weekly Highlights
 * Release [peep 2.1](https://pypi.python.org/pypi/peep/), with pip 6.x support and better error reporting.
