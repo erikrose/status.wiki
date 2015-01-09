@@ -14,6 +14,7 @@ Done
 ## 2015-01-09
 * Review [filter-filtering PR](https://github.com/mozilla/dxr/pull/373).
 * Tried to review the end-of-search whitespace PR, but noticed infinite scroll is broken on es branch. [Filed that.](https://bugzilla.mozilla.org/show_bug.cgi?id=1119862)
+* Another round of review for [image previews](https://github.com/mozilla/dxr/pull/370/files)
 
 ## 2015-01-08
 * Sugardough now uses peep (2.1) by default.
