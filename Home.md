@@ -14,6 +14,7 @@ Done
 ## 2015-01-12
 * Meetings
 * Help espressive and Vedad start collaborating on the JS tests. Pushed Vedad's work to a mozilla-repo branch after rebasing it from master to es.
+* Continue chasing last failures in clang compiler plugin location-handling revision.
 
 ## 2015-01-09
 * Review [filter-filtering PR](https://github.com/mozilla/dxr/pull/373).
