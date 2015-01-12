@@ -11,6 +11,10 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2015-01-12
+* Meetings
+* Help espressive and Vedad start collaborating on the JS tests. Pushed Vedad's work to a mozilla-repo branch after rebasing it from master to es.
+
 ## 2015-01-09
 * Review [filter-filtering PR](https://github.com/mozilla/dxr/pull/373).
 * Tried to review the end-of-search whitespace PR, but noticed infinite scroll is broken on es branch. [Filed that and sicced Schalk on it.](https://bugzilla.mozilla.org/show_bug.cgi?id=1119862)
