@@ -11,6 +11,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2015-01-13
+* Gave [enabled-filters-only](https://github.com/mozilla/dxr/pull/373) another round of review and laid a big refactoring of my own on top of it. Merged at last!!!
+
 ## 2015-01-12
 * Meetings
 * Help espressive and Vedad start collaborating on the JS tests. Pushed Vedad's work to a mozilla-repo branch after rebasing it from master to es.
