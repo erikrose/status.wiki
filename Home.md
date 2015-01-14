@@ -11,6 +11,12 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2015-01-14
+* Helped anmolj with his "easy" bug.
+* Reconsidered DXR's onboarding process.
+* Eval'd internship candidates.
+* Diagnosed a [peep bug](https://github.com/erikrose/peep/issues/70).
+
 ## 2015-01-13
 * Gave [enabled-filters-only](https://github.com/mozilla/dxr/pull/373) another round of review and laid a big refactoring of my own on top of it. Merged at last!!!
 * Chased down the cause of the macro test failures. Tomorrow, I attempt a fix!
