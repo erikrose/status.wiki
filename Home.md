@@ -13,6 +13,7 @@ Done
 
 ## 2015-01-13
 * Gave [enabled-filters-only](https://github.com/mozilla/dxr/pull/373) another round of review and laid a big refactoring of my own on top of it. Merged at last!!!
+* Chased down the cause of the macro test failures. Tomorrow, I attempt a fix!
 
 ## 2015-01-12
 * Meetings
