@@ -16,6 +16,7 @@ Done
 * Reconsidered DXR's onboarding process.
 * Eval'd internship candidates.
 * Diagnosed a [peep bug](https://github.com/erikrose/peep/issues/70).
+* Chased another peep bug: it not upgrading GitHub-derived zips.
 
 ## 2015-01-13
 * Gave [enabled-filters-only](https://github.com/mozilla/dxr/pull/373) another round of review and laid a big refactoring of my own on top of it. Merged at last!!!
