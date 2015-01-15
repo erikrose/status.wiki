@@ -14,6 +14,7 @@ Done
 ## 2015-01-15
 * Released peep 2.1.1, fixing GitHub archive-based installs for things like funfactory.
 * [https://bugzilla.mozilla.org/show_bug.cgi?id=958077#c30](Helped Elmo get through some difficulties in their migration to peep.]
+* Also, Air Mozilla now uses peep. This removes a vendor lib with 1200 files.
 
 ## 2015-01-14
 * Helped anmolj with his "easy" bug.
