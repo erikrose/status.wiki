@@ -11,6 +11,10 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2015-01-15
+* Released peep 2.1.1, fixing GitHub archive-based installs for things like funfactory.
+* [https://bugzilla.mozilla.org/show_bug.cgi?id=958077#c30](Helped Elmo get through some difficulties in their migration to peep.]
+
 ## 2015-01-14
 * Helped anmolj with his "easy" bug.
 * Reconsidered DXR's onboarding process.
