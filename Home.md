@@ -11,6 +11,31 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## Weekly Highlights
+### Peep
+* Sugardough now uses peep (2.1) by default.
+* Diagnosed a [peep bug](https://github.com/erikrose/peep/issues/70).
+* Released peep 2.1.1, fixing GitHub archive-based installs for things like funfactory.
+* [Helped Elmo get through some difficulties in their migration to peep.](https://bugzilla.mozilla.org/show_bug.cgi?id=958077#c30)
+* Also, Air Mozilla now uses peep. This removes a vendor lib with 1200 files.
+* Reviewed [Socorro update to peep 2.1.1](https://github.com/mozilla/socorro/pull/2573).
+
+### DXR
+* Gave [enabled-filters-only](https://github.com/mozilla/dxr/pull/373) another round of review and laid a big refactoring of my own on top of it. Merged at last!!!
+* Chased down the cause of the macro test failures from the clang plugin. Built moz-central under my revised clang plugin. No more bad extents! This is huge. Merged revisions down to es branch.
+* We could now stage ES! (Though I think I'll do some optimizing first so it doesn't take 41 hours to build moz-central.)
+* Reconsidered DXR's onboarding process.
+* Eval'd internship candidates.
+* Reviewed upcoming attractions:
+ * Another round of review for [image previews](https://github.com/mozilla/dxr/pull/370/files)
+ * Another round of review for [help menu](https://github.com/mozilla/dxr/pull/379)
+* Help espressive and Vedad start collaborating on the JS tests. Pushed Vedad's work to a mozilla-repo branch after rebasing it from master to es.
+* DXR is now on HTTPS (fubar).
+
+## 2015-01-16
+* Built moz-central under my revised clang plugin. No more bad extents! Merged revisions down to es branch.
+* We could now stage ES! (Though I think I'll do some optimizing first so it doesn't take 41 hours to build moz-central.)
+
 ## 2015-01-15
 * Released peep 2.1.1, fixing GitHub archive-based installs for things like funfactory.
 * [Helped Elmo get through some difficulties in their migration to peep.](https://bugzilla.mozilla.org/show_bug.cgi?id=958077#c30)
