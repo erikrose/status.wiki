@@ -16,6 +16,7 @@ Done
 * [Helped Elmo get through some difficulties in their migration to peep.](https://bugzilla.mozilla.org/show_bug.cgi?id=958077#c30)
 * Also, Air Mozilla now uses peep. This removes a vendor lib with 1200 files.
 * Reviewed [Socorro update to peep 2.1.1](https://github.com/mozilla/socorro/pull/2573).
+* Fixed all DXR macro test failures! All tests pass!
 
 ## 2015-01-14
 * Helped anmolj with his "easy" bug.
