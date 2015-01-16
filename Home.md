@@ -14,7 +14,7 @@ Done
 ## Weekly Highlights
 ### Peep
 * Sugardough now uses peep (2.1) by default.
-* Diagnosed a [peep bug](https://github.com/erikrose/peep/issues/70).
+* Diagnosed a [peep bug](https://github.com/erikrose/peep/issues/70) about support for pip args in requirements file lines.
 * Released peep 2.1.1, fixing GitHub archive-based installs for things like funfactory.
 * [Helped Elmo get through some difficulties in their migration to peep.](https://bugzilla.mozilla.org/show_bug.cgi?id=958077#c30)
 * Also, Air Mozilla now uses peep. This removes a vendor lib with 1200 files.
