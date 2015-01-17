@@ -11,6 +11,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2015-01-16
+* [Chased DXR indexing slowness](https://bugzilla.mozilla.org/show_bug.cgi?id=1122685). Pushed [a 3.25x speedup](https://github.com/mozilla/dxr/commit/ab3f5d659f6750b48f7c7d35e8695ec30c9a4f31).
+
 ## Weekly Highlights
 ### Peep
 * Sugardough now uses peep (2.1) by default.
