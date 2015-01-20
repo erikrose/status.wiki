@@ -13,6 +13,7 @@ Done
 
 ## 2015-01-20
 * Planned for papercuts meeting.
+* Worked on [further optimizing ES indexing](https://bugzilla.mozilla.org/show_bug.cgi?id=1122685#c4).
 
 ## 2015-01-16
 * [Chased DXR indexing slowness](https://bugzilla.mozilla.org/show_bug.cgi?id=1122685). Pushed [a 3.25x speedup](https://github.com/mozilla/dxr/commit/ab3f5d659f6750b48f7c7d35e8695ec30c9a4f31).
