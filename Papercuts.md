@@ -8,3 +8,5 @@ Things that bug me every day in Firefox:
 * Windows open at stupid sizes if I have a small one in front. <b>UI</b>
 * <a href="http://limi.net/articles/papercuts">Limi's article</a>. Most of these are still valid. He has a <a href="https://bugzilla.mozilla.org/showdependencytree.cgi?id=561125&amp;maxdepth=2">meta bug</a>.
 * Prefs-in-a-tab is not good for the user. If you're there to change fonts or colors, you can't see the page that motivated you to make the change. If you're there to look up a password, you can't see the password while you type it into the other tab.
+
+The text in bold indicates where each issue got stonewalled.
