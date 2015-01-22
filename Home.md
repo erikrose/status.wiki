@@ -14,6 +14,7 @@ Done
 ## 2015-01-21
 * Run a single-process indexing job to dodge futures hanging bug or uncover whatever exception is causing jobs to hang intermittently.
 * Port pyelasticsearch to a transport that's 15x faster (rather than just hacked up locally) so we can stage ES branch.
+* Papercuts with Doug
 
 ## 2015-01-20
 * Planned for papercuts meeting.
