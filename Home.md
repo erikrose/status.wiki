@@ -11,6 +11,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2015-01-22
+* Finish porting pyelasticsearch to new transport layer. Fix failing tests. Drop support for ES<1.0. Write pro/con list of ES clients for documentation.
+
 ## 2015-01-21
 * Run a single-process indexing job to dodge futures hanging bug or uncover whatever exception is causing jobs to hang intermittently. [Turns out it's a pygments bug.](https://bugzilla.mozilla.org/show_bug.cgi?id=1124220#c2)
 * Port pyelasticsearch to a transport that's 15x faster (rather than just hacked up locally) so we can stage ES branch.
