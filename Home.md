@@ -17,6 +17,8 @@ Done
  * Fix broken Python 3.x support.
  * Go 15x faster (pushed up all the optimizations I did for DXR).
  * [Lots more](http://pyelasticsearch.readthedocs.org/en/latest/changelog/#v1-0-2015-01-23)
+* Release peep 2.1.2, with a cosmetic error message fix.
+* Upgrade DXR to peep 2.1.2.
 
 ## 2015-01-22
 * Finish porting pyelasticsearch to new transport layer.
