@@ -12,7 +12,11 @@ Done
 ====
 
 ## 2015-01-23
-* Release new version of pyelasticsearch.
+* Release pyelasticsearch 1.0.
+ * Support modern versions of ES.
+ * Fix broken Python 3.x support.
+ * Go 15x faster (pushed up all the optimizations I did for DXR).
+ * [Lots more](http://pyelasticsearch.readthedocs.org/en/latest/changelog/#v1-0-2015-01-23)
 
 ## 2015-01-22
 * Finish porting pyelasticsearch to new transport layer.
