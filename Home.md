@@ -11,6 +11,11 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2015-01-26
+* Advised Stephen Donner on Python linters.
+* Cleaned up pyelasticsearch's PyPI page.
+* Chased Pygments hang.
+
 ## 2015-01-23
 * Release pyelasticsearch 1.0.
  * Support modern versions of ES.
