@@ -14,7 +14,7 @@ Done
 ## 2015-01-26
 * Advised Stephen Donner on Python linters.
 * Cleaned up pyelasticsearch's PyPI page.
-* Chased Pygments hang.
+* Chased Pygments hang. [Fixed it.](https://bugzilla.mozilla.org/show_bug.cgi?id=1124220) We can now index moz-central without hanging when we stage DXR-elasticsearch.
 
 ## 2015-01-23
 * Release pyelasticsearch 1.0.
