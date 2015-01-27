@@ -11,6 +11,12 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2015-01-27
+* Played with my local index of moz-central.
+ * Fixed a KeyError on visiting nonexistent indices.
+ * Fixed a tacky redirect to a 404. (Just 404, please.)
+ * Chased more indexing slowness. We had been running without the CSVs before; they were in /tmp and got deleted between runs.
+
 ## 2015-01-26
 * Advised Stephen Donner on Python linters.
 * Cleaned up pyelasticsearch's PyPI page.
