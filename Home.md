@@ -12,8 +12,9 @@ Done
 
 ## 2015-01-28
 * Filed [request to stage ES branch](https://bugzilla.mozilla.org/show_bug.cgi?id=1126877).
-* Noticed duplicate needles.
+* Noticed [duplicate needles](https://bugzilla.mozilla.org/show_bug.cgi?id=1126922).
 * Threw some design at [VCS hash in footers](https://github.com/mozilla/dxr/pull/369#issuecomment-71891548).
+* Chased bad extents in search.
 
 ## 2015-01-27
 * Played with my local index of moz-central.
