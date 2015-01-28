@@ -11,6 +11,9 @@ I work on this roughly from the bottom up.
 Done
 ====
 
+## 2015-01-28
+* Filed [request to stage ES branch](https://bugzilla.mozilla.org/show_bug.cgi?id=1126877).
+
 ## 2015-01-27
 * Played with my local index of moz-central.
  * Fixed a KeyError on visiting nonexistent indices.
