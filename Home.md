@@ -16,6 +16,8 @@ Done
  * Fixed a KeyError on visiting nonexistent indices.
  * Fixed a tacky redirect to a 404. (Just 404, please.)
  * Chased more indexing slowness. We had been running without the CSVs before; they were in /tmp and got deleted between runs.
+ * [Make computation of class hierarchy and method overriding 300,000 times faster for bad cases.](https://github.com/mozilla/dxr/commit/fe3765b0819739e4e64032297c885ec27dc23fa6) That gets us down to 108 minutes to index moz-central (after building). So we're in business again (or "after all").
+ * [Tolerate warnings that aren't the result of a command-line -W option.](https://github.com/mozilla/dxr/commit/85e4889d7a0927dc56088c6ddb1f3d94bee3e307)
 
 ## 2015-01-26
 * Advised Stephen Donner on Python linters.
