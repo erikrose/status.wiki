@@ -3,6 +3,7 @@ Done Things
 
 ## 2015-01-29
 * Moved papercuts discussion forward a notch.
+* Mailed back Sean, a potentially delicious contrib who solve a whole mess of his own exotic problems with DXR and took the time to write me a very thoughtful 10K mail.
 * Reviewed mkelly's DXR patch again.
 
 ## Weekly Highlights
