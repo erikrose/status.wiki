@@ -1,6 +1,10 @@
 Done Things
 ===========
 
+## 2015-01-29
+* Moved papercuts discussion forward a notch.
+* Reviewed mkelly's DXR patch again.
+
 ## Weekly Highlights
 * Release [pyelasticsearch 1.0](https://pypi.python.org/pypi/pyelasticsearch/). Pulling 5000 downloads a day.
  * Support modern versions of ES.
