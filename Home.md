@@ -15,6 +15,8 @@ Done
 * Noticed [duplicate needles](https://bugzilla.mozilla.org/show_bug.cgi?id=1126922).
 * Threw some design at [VCS hash in footers](https://github.com/mozilla/dxr/pull/369#issuecomment-71891548).
 * Chased bad extents in search.
+* Reviewed [GitHub git-scheme fix](https://github.com/mozilla/dxr/pull/367/files#diff-774aa5331e788024187a2e0038014c07R191) again.
+* Responded to [a bug about a longstanding broken query](https://bugzilla.mozilla.org/show_bug.cgi?id=1111675#c5) and [one about permalinks](https://bugzilla.mozilla.org/show_bug.cgi?id=1097091#c4).
 
 ## 2015-01-27
 * Played with my local index of moz-central.
