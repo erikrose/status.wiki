@@ -1,5 +1,5 @@
-Done
-====
+Done Things
+===========
 
 ## Weekly Highlights
 * Release [pyelasticsearch 1.0](https://pypi.python.org/pypi/pyelasticsearch/). Pulling 5000 downloads a day.
