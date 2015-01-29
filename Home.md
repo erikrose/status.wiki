@@ -1,14 +1,24 @@
-To do
-=====
-I work on this roughly from the bottom up.
-
-* Read try-bundles etherpad.
-* Add to DXR dev docs:
- * Pointer to JS conventions: https://mozweb.readthedocs.org/en/latest/js-style.html#space-after-keyword-and-space-before-curly
- * Browser support (latest of each)
-
 Done
 ====
+
+## Weekly Highlights
+* Release [pyelasticsearch 1.0](https://pypi.python.org/pypi/pyelasticsearch/). Pulling 5000 downloads a day.
+ * Support modern versions of ES.
+ * Fix broken Python 3.x support.
+ * Go 15x faster (pushed up all the optimizations I did for DXR).
+ * [Lots more](http://pyelasticsearch.readthedocs.org/en/latest/changelog/#v1-0-2015-01-23)
+* Release [peep 2.1.2](https://pypi.python.org/pypi/peep/), with a cosmetic error message fix.
+* Advised Stephen Donner on Python linters.
+* [Fixed Pygments hang that was keeping DXR from making it through moz-central.](https://bugzilla.mozilla.org/show_bug.cgi?id=1124220) We can now index moz-central without hanging when we stage DXR-elasticsearch.
+* Other DXR fixes around indexing moz-central
+ * [Make computation of class hierarchy and method overriding 300,000 times faster for bad cases.](https://github.com/mozilla/dxr/commit/fe3765b0819739e4e64032297c885ec27dc23fa6) That gets us down to 108 minutes to index moz-central (after building). So we're in business again (or "after all").
+ * Fixed a KeyError on visiting nonexistent indices.
+ * Fixed a tacky redirect to a 404. (Just 404, please.)
+ * [Tolerate warnings that aren't the result of a command-line -W option.](https://github.com/mozilla/dxr/commit/85e4889d7a0927dc56088c6ddb1f3d94bee3e307)
+* Filed [request to stage ES branch](https://bugzilla.mozilla.org/show_bug.cgi?id=1126877).
+* Contributors
+ * Threw some design at [VCS hash in footers](https://github.com/mozilla/dxr/pull/369#issuecomment-71891548).
+ * Reviewed [GitHub git-scheme fix](https://github.com/mozilla/dxr/pull/367/files#diff-774aa5331e788024187a2e0038014c07R191) again.
 
 ## 2015-01-28
 * Filed [request to stage ES branch](https://bugzilla.mozilla.org/show_bug.cgi?id=1126877).
@@ -40,6 +50,11 @@ Done
  * [Lots more](http://pyelasticsearch.readthedocs.org/en/latest/changelog/#v1-0-2015-01-23)
 * Release peep 2.1.2, with a cosmetic error message fix.
 * Upgrade DXR to peep 2.1.2.
+
+## Weekly Highlights
+* Made DXR ES indexing itself 3.25x faster and ES communication 15x faster.
+* Update pyelasticsearch to work with ES 1.0 and greater. Drop support for ES<1.0. Fix all failing tests. Update and redesign some routines.
+* Run a single-process indexing job to dodge futures hanging bug or uncover whatever exception is causing jobs to hang intermittently. [Turns out it's a pygments bug.](https://bugzilla.mozilla.org/show_bug.cgi?id=1124220#c2)
 
 ## 2015-01-22
 * Finish porting pyelasticsearch to new transport layer.
