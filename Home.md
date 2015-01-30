@@ -1,6 +1,10 @@
 Done Things
 ===========
 
+## 2015-01-30
+* Enticed Osmose deeper into DXR with Docker and our Python plugin.
+* Gave [omniglot non-github error](https://github.com/mozilla/dxr/commit/73c11edc4a60689246c2600c54a943844c91cb64) a final review and polish, and merged it in.
+
 ## 2015-01-29
 * Moved papercuts discussion forward a notch.
 * Mailed back Sean, a potentially delicious contrib who solve a whole mess of his own exotic problems with DXR and took the time to write me a very thoughtful 10K mail.
