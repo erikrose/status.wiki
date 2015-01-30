@@ -7,8 +7,10 @@ Done Things
 * Review [infinite scrolling fix](https://github.com/mozilla/dxr/pull/384) and suggest some design directions.
 * Reviewed an [attempted checkbox fix](https://github.com/mozilla/dxr/pull/383) and tried to reorient a contrib out of his depth.
 * Gave [image thumbnailing](https://github.com/mozilla/dxr/pull/370) another round of review. Getting close now.
-* Filed more Firefox UI bugs:
+* Filed a bunch more Firefox UI bugs:
  * [Torn-off tabs can't be restored.](https://bugzilla.mozilla.org/show_bug.cgi?id=1128060)
+ * [Context menus can't be used until mouseup.](https://bugzilla.mozilla.org/show_bug.cgi?id=1128072)
+ * [Backgrounded windows jump to the fore while loading.](https://bugzilla.mozilla.org/page.cgi?id=voting/bug.html&bug_id=1128078)
 
 ## 2015-01-29
 * Moved papercuts discussion forward a notch.
