@@ -5,6 +5,7 @@ Done Things
 * Enticed Osmose deeper into DXR with Docker and our Python plugin.
 * Gave [omniglot non-github error](https://github.com/mozilla/dxr/commit/73c11edc4a60689246c2600c54a943844c91cb64) a final review and polish, and merged it in.
 * Review [infinite scrolling fix](https://github.com/mozilla/dxr/pull/384) and suggest some design directions.
+* Reviewed an [attempted checkbox fix](https://github.com/mozilla/dxr/pull/383) and tried to reorient a contrib out of his depth.
 
 ## 2015-01-29
 * Moved papercuts discussion forward a notch.
