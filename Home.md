@@ -7,7 +7,7 @@ Done Things
 * Review [infinite scrolling fix](https://github.com/mozilla/dxr/pull/384) and suggest some design directions.
 * Reviewed an [attempted checkbox fix](https://github.com/mozilla/dxr/pull/383) and tried to reorient a contrib out of his depth.
 * Gave [image thumbnailing](https://github.com/mozilla/dxr/pull/370) another round of review. Getting close now.
-* Reviewed [a peep patch to support 3rd-party indices](https://github.com/erikrose/peep/pull/71).
+* Started reviewing [a peep patch to support 3rd-party indices](https://github.com/erikrose/peep/pull/71).
 * Filed a bunch more Firefox UI bugs:
  * [Torn-off tabs can't be restored.](https://bugzilla.mozilla.org/show_bug.cgi?id=1128060)
  * [Context menus can't be used until mouseup.](https://bugzilla.mozilla.org/show_bug.cgi?id=1128072)
