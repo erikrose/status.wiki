@@ -12,6 +12,7 @@ Done Things
  * [Torn-off tabs can't be restored.](https://bugzilla.mozilla.org/show_bug.cgi?id=1128060)
  * [Context menus can't be used until mouseup.](https://bugzilla.mozilla.org/show_bug.cgi?id=1128072)
  * [Backgrounded windows jump to the fore while loading.](https://bugzilla.mozilla.org/page.cgi?id=voting/bug.html&bug_id=1128078)
+* [Added download progress indication to peep.](https://github.com/erikrose/peep/commit/eda366463ef93eea801ccfe12bb5769963e5c8ad)
 
 ## 2015-01-29
 * Moved papercuts discussion forward a notch.
