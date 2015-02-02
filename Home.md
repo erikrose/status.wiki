@@ -1,6 +1,9 @@
 Done Things
 ===========
 
+## 2015-02-02
+* Release peep 2.2, with download progress bar.
+
 ## 2015-01-30
 * Enticed Osmose deeper into DXR with Docker and our Python plugin.
 * Gave [omniglot non-github error](https://github.com/mozilla/dxr/commit/73c11edc4a60689246c2600c54a943844c91cb64) a final review and polish, and merged it in.
