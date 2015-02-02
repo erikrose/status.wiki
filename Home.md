@@ -3,6 +3,7 @@ Done Things
 
 ## 2015-02-02
 * Release peep 2.2, with download progress bar.
+* Fix [search crash on es branch](https://bugzilla.mozilla.org/show_bug.cgi?id=1127363) by rewriting highlight coalescing.
 
 ## 2015-01-30
 * Enticed Osmose deeper into DXR with Docker and our Python plugin.
