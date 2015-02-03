@@ -1,6 +1,9 @@
 Done Things
 ===========
 
+## 2015-02-03
+* Review pelmers' [image thumbnail indexing](https://github.com/mozilla/dxr/pull/379) and merge it in. Now we have thumbs and image viewing in DXR.
+
 ## 2015-02-02
 * Release peep 2.2, with download progress bar.
 * Fix [search crash on es branch](https://bugzilla.mozilla.org/show_bug.cgi?id=1127363) by rewriting highlight coalescing.
