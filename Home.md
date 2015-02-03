@@ -4,6 +4,7 @@ Done Things
 ## 2015-02-02
 * Release peep 2.2, with download progress bar.
 * Fix [search crash on es branch](https://bugzilla.mozilla.org/show_bug.cgi?id=1127363) by rewriting highlight coalescing.
+* Re-reviewed mkelly's [help menu patch](https://github.com/mozilla/dxr/pull/379), did a little cosmetic work, and merged it in.
 
 ## 2015-01-30
 * Enticed Osmose deeper into DXR with Docker and our Python plugin.
