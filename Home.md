@@ -3,6 +3,7 @@ Done Things
 
 ## 2015-02-04
 * Stop inserting duplicate needles into ES.
+* Tolerate image files that contain non-ASCII-foldable unicode.
 
 ## 2015-02-03
 * Review pelmers' [image thumbnail indexing](https://github.com/mozilla/dxr/pull/379) and merge it in. Now we have thumbs and image viewing in DXR.
