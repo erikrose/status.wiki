@@ -1,6 +1,9 @@
 Done Things
 ===========
 
+## 2015-02-04
+* Stop inserting duplicate needles into ES.
+
 ## 2015-02-03
 * Review pelmers' [image thumbnail indexing](https://github.com/mozilla/dxr/pull/379) and merge it in. Now we have thumbs and image viewing in DXR.
 * [Hide the changes to .hg/dirstate from git.](https://github.com/mozilla/dxr/commit/3e270f6e4d9ee70eccba377046c9cd8862cfd64f)
