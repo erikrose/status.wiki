@@ -1,9 +1,22 @@
 Done Things
 ===========
 
+## Weekly Highlights
+* Release peep 2.2, with download progress bar.
+* Fix [search crash on es branch](https://bugzilla.mozilla.org/show_bug.cgi?id=1127363) by rewriting highlight coalescing.
+* Re-reviewed mkelly's [help menu patch](https://github.com/mozilla/dxr/pull/379), did a little cosmetic work, and merged it in.
+* Review pelmers' [image thumbnail indexing](https://github.com/mozilla/dxr/pull/379) and merge it in. Now we have thumbs and image viewing in DXR.
+* Stop inserting duplicate needles into ES. I wouldn't be surprised if this cuts the index size in half, which means cheaper AWS.
+* DXR no longer emits confusing errors when used against non-GitHub git repos.
+* Filed a bunch more Firefox UI bugs:
+ * [Torn-off tabs can't be restored.](https://bugzilla.mozilla.org/show_bug.cgi?id=1128060)
+ * [Context menus can't be used until mouseup.](https://bugzilla.mozilla.org/show_bug.cgi?id=1128072)
+ * [Backgrounded windows jump to the fore while loading.](https://bugzilla.mozilla.org/page.cgi?id=voting/bug.html&bug_id=1128078)
+
 ## 2015-02-04
 * Stop inserting duplicate needles into ES.
 * Tolerate image files that contain non-ASCII-foldable unicode.
+* Rejigger bulk-index batching so large images don't bunch up and cause timeouts. Add a generic bulk routine to pyelasticsearch, and give it a bytewise cap.
 
 ## 2015-02-03
 * Review pelmers' [image thumbnail indexing](https://github.com/mozilla/dxr/pull/379) and merge it in. Now we have thumbs and image viewing in DXR.
