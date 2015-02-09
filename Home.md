@@ -1,6 +1,11 @@
 Done Things
 ===========
 
+## 2015-02-09
+* Helped nrc get started on tests for the Rust plugin.
+* marcell got DXR running on nixOS, and jamon discovered drone.io, which does CI on custom docker containers. That might suit us.
+* Talked with Osmose about self-service DXR.
+
 ## 2015-02-06
 * Design new bulk API for pyelasticsearch
  * Support all types of actions
