@@ -1,6 +1,12 @@
 Done Things
 ===========
 
+## 2015-02-06
+* Design new bulk API for pyelasticsearch
+ * Support all types of actions
+ * Offer an alternate byte-based ceiling (which we need for DXR now that we index images)
+ * Detect per-action errors
+
 ## Weekly Highlights
 * Release peep 2.2, with download progress bar.
 * Fix [search crash on es branch](https://bugzilla.mozilla.org/show_bug.cgi?id=1127363) by rewriting highlight coalescing. I always wondered how that worked. It didn't.
