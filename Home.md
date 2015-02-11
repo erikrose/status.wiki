@@ -1,11 +1,15 @@
 Done Things
 ===========
 
+## 2015-02-10
+* Realized the bulk API design won't work: it requires each call (of which potentially there are many, across different functions) to be wrapped in exception handling. Redesigned based on external iteration and helpers.
+* Explained DXR indexing to mkelly.
+
 ## 2015-02-09
 * Helped nrc get started on tests for the Rust plugin.
 * marcell got DXR running on nixOS, and jamon discovered drone.io, which does CI on custom docker containers. That might suit us.
 * Talked with Osmose about self-service DXR.
-* Discovered some of my bulk action methods are kind of awkward and/or not good enough. Redesigned them.
+* Discovered some of my bulk action methods are kind of awkward and/or not good enough (don't expose useful params and make callers construct huge dicts all the time). Redesigned them.
 
 ## 2015-02-06
 * Design new bulk API for pyelasticsearch
