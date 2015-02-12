@@ -11,6 +11,9 @@ Done Things
 * Helped nrc get started on tests for the Rust plugin.
 * drone.io might be a good place to migrate DXR's CI to. They support nested containerization.
 
+## 2015-02-12
+* Polish commits and docs for pyelasticsearch 1.1 release.
+
 ## 2015-02-11
 * Reimplement pyelasticsearch bulk indexing based on external iteration design. Works. Passes tests. Happy.
 * Updated pyelasticsearch docs for release.
