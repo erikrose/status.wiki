@@ -1,6 +1,10 @@
 Done Things
 ===========
 
+## 2015-02-11
+* Reimplement pyelasticsearch bulk indexing based on external iteration design. Works. Passes tests. Happy.
+* Updated pyelasticsearch docs for release.
+
 ## 2015-02-10
 * Realized the bulk API design won't work: it requires each call (of which potentially there are many, across different functions) to be wrapped in exception handling. Redesigned based on external iteration and helpers.
 * Explained DXR indexing to mkelly.
