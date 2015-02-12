@@ -1,6 +1,16 @@
 Done Things
 ===========
 
+## Weekly Highlights
+* Design and implement entirely new bulk API for pyelasticsearch. It solves my DXR timeouts while indexing moz-central and closes several long-open feature requests.
+ * Support all types of actions
+ * Offer an alternate byte-based ceiling (which we need for DXR now that we index images)
+ * Detect per-action errors
+* Got through the an index run of the entire moz-central codebase on the new DXR!
+* Explained DXR indexing and the Python plugin to mkelly.
+* Helped nrc get started on tests for the Rust plugin.
+* drone.io might be a good place to migrate DXR's CI to. They support nested containerization.
+
 ## 2015-02-11
 * Reimplement pyelasticsearch bulk indexing based on external iteration design. Works. Passes tests. Happy.
 * Updated pyelasticsearch docs for release.
