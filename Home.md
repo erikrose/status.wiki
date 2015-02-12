@@ -1,6 +1,9 @@
 Done Things
 ===========
 
+## 2015-02-12
+* Released pyelasticsearch 1.1, with the best bulk API in the business.
+
 ## Weekly Highlights
 * Design and implement entirely new bulk API for pyelasticsearch. It solves my DXR timeouts while indexing moz-central and closes several long-open feature requests.
  * Support all types of actions
