@@ -1,6 +1,10 @@
 Done Things
 ===========
 
+## 2015-02-13
+* Determined index size inflation is indeed caused by images.
+* Designed new config system for DXR.
+
 ## 2015-02-12
 * Released pyelasticsearch 1.1, with the best bulk API in the business.
 * Ruminated with mkelly about whether we need to include an example instance with DXR.
