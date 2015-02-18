@@ -1,6 +1,10 @@
 Done Things
 ===========
 
+## 2015-02-17
+* Wrote most of new DXR config system. Looking good. Buglink plugin collapsed by half, losing its TreeToIndex class completely and slimming down its FileToIndex by 3 instance vars.
+* Reviewed [rhelmer's S3 LRU proxy](https://gist.github.com/rhelmer/70d6709622e807cf8b92).
+
 ## 2015-02-13
 * Determined index size inflation is indeed caused by images.
 * Designed new config system for DXR.
