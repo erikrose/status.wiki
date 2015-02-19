@@ -4,7 +4,7 @@ Done Things
 ## Weekly Highlights
 * Released pyelasticsearch 1.1, with the best bulk API in the business.
 * Wrote most of new DXR config system. Looking good. Buglink plugin collapsed by half, losing its TreeToIndex class completely and slimming down its FileToIndex by 3 instance vars. Mostly-redundant request-time config file will go away.
-* Reviewed [rhelmer's S3 LRU proxy](https://gist.github.com/rhelmer/70d6709622e807cf8b92), finding a bunch of race conditions and such.
+* Reviewed [rhelmer's S3 LRU proxy](https://gist.github.com/rhelmer/70d6709622e807cf8b92), fixing a bunch of race conditions and such.
 
 ## 2015-02-18
 * Reviewed the Socorro's S3 proxy some more, finding a bunch of race conditions and such.
