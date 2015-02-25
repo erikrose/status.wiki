@@ -1,6 +1,9 @@
 Done Things
 ===========
 
+## 2015-02-25
+* Review [Python plugin refactor](https://github.com/mozilla/dxr/pull/389).
+
 ## 2015-02-23
 * DXR config rewrite. Realized some of the difference between the index-time and request-time configs is essential complexity and edited https://wiki.mozilla.org/index.php?title=DXR_Parallel_Tree_Indexing to show where it will go in the "tree" doctype. Unification will happen when we do request-time rendering. Rather than copying a config file into an instance, we'll simply point to the same file we used during indexing.
 
