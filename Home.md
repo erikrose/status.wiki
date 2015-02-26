@@ -1,6 +1,10 @@
 Done Things
 ===========
 
+## 2015-02-26
+* Reviewed [Python bases/derived filters](https://github.com/mozilla/dxr/pull/390/).
+* Reviewed [Python module/package filters](https://github.com/Osmose/dxr/commit/b8df3e79623afd059f0304267214018fb683e140).
+
 ## Weekly Highlights
 * Config system rewrite, all the live-long week
 * mkelly simplified the Python plugin and has a PR open for super- and subclass queries. Now he's working on module and package ones. 
