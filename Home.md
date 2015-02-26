@@ -1,6 +1,10 @@
 Done Things
 ===========
 
+## Weekly Highlights
+* Config system rewrite, all the live-long week
+* mkelly simplified the Python plugin and has a PR open for super- and subclass queries. Now he's working on module and package ones. 
+
 ## 2015-02-25
 * Review [Python plugin refactor](https://github.com/mozilla/dxr/pull/389).
 
