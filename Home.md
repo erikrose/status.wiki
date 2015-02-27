@@ -2,6 +2,7 @@ Done Things
 ===========
 
 ## 2015-02-26
+* [Add default support to schema](https://github.com/keleshev/schema/pull/52), so I can use it in DXR's config system.
 * Reviewed [Python bases/derived filters](https://github.com/mozilla/dxr/pull/390/).
 * Reviewed [Python module/package filters](https://github.com/Osmose/dxr/commit/b8df3e79623afd059f0304267214018fb683e140).
 
