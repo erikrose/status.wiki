@@ -1,6 +1,10 @@
 Done Things
 ===========
 
+## 2015-02-27
+* In `schema`, prioritize Optionals based on one level of depth traversal. This enables DXR to demand a 'foo' key with a default but also take arbitrary other, optional str keys.
+* Replace `validate` with with newly improved `schema` lib in DXR config system.
+
 ## 2015-02-26
 * [Add default support to schema](https://github.com/keleshev/schema/pull/52), so I can use it in DXR's config system.
 * Reviewed [Python bases/derived filters](https://github.com/mozilla/dxr/pull/390/).
