@@ -1,6 +1,9 @@
 Done Things
 ===========
 
+## 2015-03-02
+* Help fubar track down the cause of a DXR ES indexing failure. [Swallow even more errors at error-time index deletion.](https://github.com/mozilla/dxr/commit/0e7bb4a)
+
 ## 2015-02-27
 * In `schema`, prioritize Optionals based on one level of depth traversal. This enables DXR to demand a 'foo' key with a default but also take arbitrary other, optional str keys.
 * Replace `validate` with with newly improved `schema` lib in DXR config system.
