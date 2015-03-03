@@ -1,8 +1,13 @@
 Done Things
 ===========
 
+## 2015-03-03
+* [Merge config system rewrite.](https://github.com/mozilla/dxr/commit/44678fc186d8dfb3a17eecf52dadc58fbeab7ef8)
+* Met with mkelly. He's going to do the context menus for the Python plugin next.
+
 ## 2015-03-02
 * Help fubar track down the cause of a DXR ES indexing failure. [Swallow even more errors at error-time index deletion.](https://github.com/mozilla/dxr/commit/0e7bb4a)
+* Finish up config rewrite.
 
 ## 2015-02-27
 * In `schema`, prioritize Optionals based on one level of depth traversal. This enables DXR to demand a 'foo' key with a default but also take arbitrary other, optional str keys.
