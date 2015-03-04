@@ -3,7 +3,8 @@ Done Things
 
 ## 2015-03-04
 * Wrote an appendix to the docs detailing how to index mozilla-central with DXR.
-* Chased ci.m.o failures.
+* Chased ci.m.o failures. [Got its vbox kernel module updated to jibe with last night's new kernel.](https://bugzilla.mozilla.org/show_bug.cgi?id=1139502)
+* Reviewed [class hierarchy filters for Python](https://github.com/mozilla/dxr/pull/390/files).
 
 ## 2015-03-03
 * [Merge config system rewrite.](https://github.com/mozilla/dxr/commit/44678fc186d8dfb3a17eecf52dadc58fbeab7ef8)
