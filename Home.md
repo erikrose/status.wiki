@@ -1,6 +1,10 @@
 Done Things
 ===========
 
+## 2015-03-04
+* Wrote an appendix to the docs detailing how to index mozilla-central with DXR.
+* Chased ci.m.o failures.
+
 ## 2015-03-03
 * [Merge config system rewrite.](https://github.com/mozilla/dxr/commit/44678fc186d8dfb3a17eecf52dadc58fbeab7ef8)
 * Met with mkelly. He's going to do the context menus for the Python plugin next.
