@@ -2,7 +2,7 @@ Done Things
 ===========
 
 ## 2015-03-04
-* Wrote an appendix to the docs detailing how to index mozilla-central with DXR.
+* Wrote [an appendix to the docs detailing how to index mozilla-central with DXR](http://dxr.readthedocs.org/en/es/indexing-mozilla-central.html).
 * Chased ci.m.o failures. [Got its vbox kernel module updated to jibe with last night's new kernel.](https://bugzilla.mozilla.org/show_bug.cgi?id=1139502)
 * Reviewed [class hierarchy filters for Python](https://github.com/mozilla/dxr/pull/390/files).
 
