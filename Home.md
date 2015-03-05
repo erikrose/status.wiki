@@ -3,6 +3,7 @@ Done Things
 
 ## 2015-03-05
 * [Responded to](https://bugzilla.mozilla.org/show_bug.cgi?id=986522) a clang bug.
+* Chased ci.m.o failures some more.
 
 ## 2015-03-04
 * Wrote [an appendix to the docs detailing how to index mozilla-central with DXR](http://dxr.readthedocs.org/en/es/indexing-mozilla-central.html).
