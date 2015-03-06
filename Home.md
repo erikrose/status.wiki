@@ -6,6 +6,7 @@ Done Things
 * Help fubar troubleshoot staging deployment of DXR. [Add timeout and refresh config options for ES](https://github.com/mozilla/dxr/commit/24ee329cd3de2e08e36c43a0f606c423e8321260) so we can twiddle them.
 * A last round of review for [bases and derived filters](https://github.com/mozilla/dxr/pull/390)
 * Tried to repro [missing callers](https://bugzilla.mozilla.org/show_bug.cgi?id=986522) on es branch. I think it's fixed. Waiting for confirmation.
+* Started [request-time file rendering](https://bugzilla.mozilla.org/show_bug.cgi?id=1045183).
 
 ## Weekly Highlights
 * We have now Python module and package filters. (mkelly)
