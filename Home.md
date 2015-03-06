@@ -3,7 +3,11 @@ Done Things
 
 ## 2015-03-05
 * [Responded to](https://bugzilla.mozilla.org/show_bug.cgi?id=986522) a clang bug.
-* Chased ci.m.o failures some more.
+* Chased ci.m.o failures some more. Fixed them all!
+ * [Switch to using a virtualenv.](https://github.com/mozilla/dxr/commit/12c739a51075c0595b65686718aa2d0902c5c146)
+ * [Restore the broken clang++ link for clang 3.5.](https://github.com/mozilla/dxr/commit/37ebe7cf7cf5c791dc70c5a09afd7a73d2232775)
+ * [Add Mercurial as a dependency.](https://github.com/mozilla/dxr/commit/218d6a797baf942a5c7c292d8918c679a8c2f604)
+ * [Adapt to new anonymous namespace spelling in clang 3.5.](https://github.com/mozilla/dxr/commit/5582161e7ac874dd8bc39b611e3fb553128b3845)
 
 ## 2015-03-04
 * Wrote [an appendix to the docs detailing how to index mozilla-central with DXR](http://dxr.readthedocs.org/en/es/indexing-mozilla-central.html).
