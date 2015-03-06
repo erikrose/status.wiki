@@ -1,6 +1,24 @@
 Done Things
 ===========
 
+## 2015-03-06
+* Fix a proxying corner case and release [pyelasticsearch 1.2](https://pypi.python.org/pypi/pyelasticsearch/), with a few other fixes.
+* Help fubar troubleshoot staging deployment of DXR. [Add timeout and refresh config options for ES](https://github.com/mozilla/dxr/commit/24ee329cd3de2e08e36c43a0f606c423e8321260) so we can twiddle them.
+
+## Weekly Highlights
+* We have now Python module and package filters. (mkelly)
+* Super- and subclass filters are also reviewed and on the way.
+* [Add default support to schema](https://github.com/keleshev/schema/pull/52), so I can use it in DXR's config system.
+* [Merge config system rewrite.](https://github.com/mozilla/dxr/commit/44678fc186d8dfb3a17eecf52dadc58fbeab7ef8)
+* Help fubar track down the cause of a DXR ES indexing failure. [Swallow even more errors at error-time index deletion.](https://github.com/mozilla/dxr/commit/0e7bb4a)
+* Wrote [an appendix to the docs detailing how to index mozilla-central with DXR](http://dxr.readthedocs.org/en/es/indexing-mozilla-central.html).
+* Chased ci.m.o failures. Fixed them all!
+ * [Got its vbox kernel module updated to jibe with last night's new kernel.](https://bugzilla.mozilla.org/show_bug.cgi?id=1139502)
+ * [Switch to using a virtualenv.](https://github.com/mozilla/dxr/commit/12c739a51075c0595b65686718aa2d0902c5c146)
+ * [Restore the broken clang++ link for clang 3.5.](https://github.com/mozilla/dxr/commit/37ebe7cf7cf5c791dc70c5a09afd7a73d2232775)
+ * [Add Mercurial as a dependency.](https://github.com/mozilla/dxr/commit/218d6a797baf942a5c7c292d8918c679a8c2f604)
+ * [Adapt to new anonymous namespace spelling in clang 3.5.](https://github.com/mozilla/dxr/commit/5582161e7ac874dd8bc39b611e3fb553128b3845)
+
 ## 2015-03-05
 * [Responded to](https://bugzilla.mozilla.org/show_bug.cgi?id=986522) a clang bug.
 * Chased ci.m.o failures some more. Fixed them all!
@@ -30,6 +48,9 @@ Done Things
 * [Add default support to schema](https://github.com/keleshev/schema/pull/52), so I can use it in DXR's config system.
 * Reviewed [Python bases/derived filters](https://github.com/mozilla/dxr/pull/390/).
 * Reviewed [Python module/package filters](https://github.com/Osmose/dxr/commit/b8df3e79623afd059f0304267214018fb683e140).
+
+
+
 
 ## Weekly Highlights
 * Config system rewrite, all the live-long week
