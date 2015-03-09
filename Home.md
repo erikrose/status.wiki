@@ -3,7 +3,7 @@ Done Things
 
 ## 2015-03-09
 * Chased https://bugzilla.mozilla.org/show_bug.cgi?id=986522.
-* Reviewed various Python analysis PRs.
+* Reviewed [invalid Python trapping](https://github.com/mozilla/dxr/pull/400).
 
 ## 2015-03-06
 * Fix a proxying corner case and release [pyelasticsearch 1.2](https://pypi.python.org/pypi/pyelasticsearch/), with a few other fixes.
