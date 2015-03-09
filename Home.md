@@ -1,6 +1,10 @@
 Done Things
 ===========
 
+## 2015-03-09
+* Chased https://bugzilla.mozilla.org/show_bug.cgi?id=986522.
+* Reviewed various Python analysis PRs.
+
 ## 2015-03-06
 * Fix a proxying corner case and release [pyelasticsearch 1.2](https://pypi.python.org/pypi/pyelasticsearch/), with a few other fixes.
 * Help fubar troubleshoot staging deployment of DXR. [Add timeout and refresh config options for ES](https://github.com/mozilla/dxr/commit/24ee329cd3de2e08e36c43a0f606c423e8321260) so we can twiddle them.
