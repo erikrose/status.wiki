@@ -2,7 +2,7 @@ Done Things
 ===========
 
 ## 2015-03-09
-* Chased https://bugzilla.mozilla.org/show_bug.cgi?id=986522.
+* Chased https://bugzilla.mozilla.org/show_bug.cgi?id=986522. Determined to make Jump To Definition a dynamic thing so we can find the definitions of entities that are referenced across translation units.
 * Reviewed [invalid Python trapping](https://github.com/mozilla/dxr/pull/400).
 
 ## 2015-03-06
