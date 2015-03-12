@@ -11,6 +11,7 @@ Done Things
 ## 2015-03-10
 * Brainstorm Python virtualenv redesign ideas with rhelmer and selena. Proposal: if the entrypoint has embedded libs (base64'd zip file, a la pip or setuptools), use those (and none other). Otherwise, search upward from the entrypoint until you find a .python dir, and use that.
 * Stuck a sleep in the Jenkins script to make it fail at `vagrant ssh` less.
+* Lay out mappings for request-time rendering.
 
 ## 2015-03-09
 * Chased https://bugzilla.mozilla.org/show_bug.cgi?id=986522. Determined to make Jump To Definition a dynamic thing so we can find the definitions of entities that are referenced across translation units.
