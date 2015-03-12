@@ -1,6 +1,13 @@
 Done Things
 ===========
 
+## 2015-03-11
+* Review [Rust plugin, especially its tests](https://github.com/mozilla/dxr/pull/393).
+* Work on request-time rendering.
+* Help Fubar stage es branch. After talking to phrawzty, take a wild-ass guess that upping the shard count might dodge an hypothetical ES bug.
+* Field a contrib who patched some omniglot bugs on master. Shunt him over to es and give him something to do.
+* Discuss location of Python tokenization with Osmore and jeffbradberry. We're going to try to keep it local rather than moving it to post-build.
+
 ## 2015-03-10
 * Brainstorm Python virtualenv redesign ideas with rhelmer and selena. Proposal: if the entrypoint has embedded libs (base64'd zip file, a la pip or setuptools), use those (and none other). Otherwise, search upward from the entrypoint until you find a .python dir, and use that.
 * Stuck a sleep in the Jenkins script to make it fail at `vagrant ssh` less.
