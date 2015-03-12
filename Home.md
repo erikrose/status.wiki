@@ -1,6 +1,9 @@
 Done Things
 ===========
 
+## 2015-03-12
+* Review [Python callers analysis and another refactor](https://github.com/mozilla/dxr/pull/399).
+
 ## 2015-03-11
 * Review [Rust plugin, especially its tests](https://github.com/mozilla/dxr/pull/393).
 * Work on request-time rendering.
