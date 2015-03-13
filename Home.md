@@ -1,6 +1,10 @@
 Done Things
 ===========
 
+## 2015-03-13
+* Get ES tag generation passing tests.
+* Get request-time file rendering from ES tags to a should-work state.
+
 ## 2015-03-12
 * Review [Python callers analysis and another refactor](https://github.com/mozilla/dxr/pull/399).
 * Get to a should-work state on ordered, balanced tags going into ES.
