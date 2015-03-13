@@ -3,6 +3,7 @@ Done Things
 
 ## 2015-03-12
 * Review [Python callers analysis and another refactor](https://github.com/mozilla/dxr/pull/399).
+* Get to a should-work state on ordered, balanced tags going into ES.
 
 ## 2015-03-11
 * Review [Rust plugin, especially its tests](https://github.com/mozilla/dxr/pull/393).
