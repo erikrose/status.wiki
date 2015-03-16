@@ -1,6 +1,9 @@
 Done Things
 ===========
 
+## 2015-03-16
+* Helped Ricky deploy with peep on Heroku. He'll need a custom buildpack, but forking Heroku's own should be easy.
+
 ## 2015-03-13
 * Get ES tag generation passing tests.
 * Get request-time file rendering from ES tags to a should-work state.
