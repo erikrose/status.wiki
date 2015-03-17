@@ -2,6 +2,7 @@ Done Things
 ===========
 
 ## 2015-03-16
+* Got request-time rendering to a mostly working state. Not all tests pass yet.
 * Helped Ricky deploy with peep on Heroku. He'll need a custom buildpack, but forking Heroku's own should be easy.
 * Review peep linker PR: https://github.com/erikrose/peep/pull/78.
 * [Advised MozReview folks how to get .h files to highlight as C++](https://bugzilla.mozilla.org/show_bug.cgi?id=1143713#c4).
