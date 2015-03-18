@@ -1,6 +1,9 @@
 Done Things
 ===========
 
+## 2015-03-18
+* Helped pmac on cached, repeatable deployments. It's really high time to add caching to peep.
+
 ## 2015-03-17
 * Landed [request-time rendering](https://github.com/mozilla/dxr/commit/559c7f69e1a299ceb72302619e9e61de9a5fad42). That's quarterly goal number 2.
 * Looked into Minion (hasn't been updated since 9/2014) and asked Luke about the website-scan-as-a-service stuff.
