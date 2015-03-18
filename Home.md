@@ -4,6 +4,7 @@ Done Things
 ## 2015-03-18
 * Helped pmac on cached, repeatable deployments. It's really high time to add caching to peep. Set aside some time for that. Everyone's solving it themselves, ad hoc, and taking a lot of time on it.
 * Remove all URL builders in favor of Flask's url_for().
+* Brought [parallel tree indexing design](https://wiki.mozilla.org/DXR_Parallel_Tree_Indexing) up to date.
 
 ## 2015-03-17
 * Landed [request-time rendering](https://github.com/mozilla/dxr/commit/559c7f69e1a299ceb72302619e9e61de9a5fad42). That's quarterly goal number 2.
