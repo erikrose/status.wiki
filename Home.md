@@ -1,6 +1,9 @@
 Done Things
 ===========
 
+## 2015-03-19
+* Review [contribute.json proposal for peep](https://github.com/erikrose/peep/pull/75).
+
 ## 2015-03-18
 * Helped pmac on cached, repeatable deployments. It's really high time to add caching to peep. Set aside some time for that. Everyone's solving it themselves, ad hoc, and taking a lot of time on it.
 * Remove all URL builders in favor of Flask's url_for().
