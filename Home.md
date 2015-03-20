@@ -4,7 +4,10 @@ Done Things
 ## 2015-03-19
 * Review [contribute.json proposal for peep](https://github.com/erikrose/peep/pull/75).
 * Help mkelly decide how to build on a schedule on Travis without giving up his GH auth token.
-* Parallel tree indexing: finish designing, and port the web app.
+* Parallel tree indexing:
+ * Finish designing.
+ * Get the web app, the build process, the test harness, and tree-deployment process to a should-work state.
+ * Next: the command-line tool (get it working, then rewrite in Click after committing and maybe upgrading Flask), see if any of the tests pass.
 
 ## 2015-03-18
 * Helped pmac on cached, repeatable deployments. It's really high time to add caching to peep. Set aside some time for that. Everyone's solving it themselves, ad hoc, and taking a lot of time on it.
