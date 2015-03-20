@@ -1,6 +1,12 @@
 Done Things
 ===========
 
+## 2015-03-20
+* Rewrite dxr-build command in click. Get multilevel command with subcommands working. `dxr index` works!
+* Switch to a proper entrypoint-based command-line tool.
+* Support relative paths in config file.
+* Design away the top-level makefile in each test instance.
+
 ## 2015-03-19
 * Review [contribute.json proposal for peep](https://github.com/erikrose/peep/pull/75).
 * Help mkelly decide how to build on a schedule on Travis without giving up his GH auth token.
