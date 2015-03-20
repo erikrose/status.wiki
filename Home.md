@@ -7,7 +7,7 @@ Done Things
 * Parallel tree indexing:
  * Finish designing.
  * Get the web app, the build process, the test harness, and tree-deployment process to a should-work state.
- * Next: the command-line tool (get it working, then rewrite in Click after committing and maybe upgrading Flask), see if any of the tests pass. Look at all the TODOs; we need to make some parallelism fixes like not sharing a predictably named temp dir.
+ * Next: the command-line tool (get it working, then rewrite in Click and turn into a single entrypointed command with subcommands after committing and maybe upgrading Flask), see if any of the tests pass. Look at all the TODOs; we need to make some parallelism fixes like not sharing a predictably named temp dir.
 
 ## 2015-03-18
 * Helped pmac on cached, repeatable deployments. It's really high time to add caching to peep. Set aside some time for that. Everyone's solving it themselves, ad hoc, and taking a lot of time on it.
