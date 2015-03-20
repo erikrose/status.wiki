@@ -6,6 +6,7 @@ Done Things
 * Switch to a proper entrypoint-based command-line tool.
 * Support relative paths in config file.
 * Design away the top-level makefile in each test instance.
+* Next: Implement "dxr clean" and config.clean_command, and get rid of dxr.config.in.
 
 ## 2015-03-19
 * Review [contribute.json proposal for peep](https://github.com/erikrose/peep/pull/75).
