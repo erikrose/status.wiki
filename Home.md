@@ -1,6 +1,9 @@
 Done Things
 ===========
 
+## 2015-03-24
+* Started scheming with Kendall about a new DXR build system (Jenkins or whatever).
+
 ## 2015-03-20
 * Rewrite dxr-build command in click. Get multilevel command with subcommands working. `dxr index` works!
 * Switch to a proper entrypoint-based command-line tool.
