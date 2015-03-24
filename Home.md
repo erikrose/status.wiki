@@ -1,6 +1,34 @@
 Done Things
 ===========
 
+## Highlights
+### General
+* Landed [request-time rendering](https://github.com/mozilla/dxr/commit/559c7f69e1a299ceb72302619e9e61de9a5fad42). That's quarterly goal number 2.
+* [Parallel indexing](https://wiki.mozilla.org/DXR_Parallel_Tree_Indexing), goal number 3, is coming along nicely. Indexing works. The web app works. Next: deployment.
+* Release [pyelasticsearch 1.2](https://pypi.python.org/pypi/pyelasticsearch/).
+* With Fubar, troubleshoot DXR staging deployment. [Add timeout and refresh config options for ES](https://github.com/mozilla/dxr/commit/24ee329cd3de2e08e36c43a0f606c423e8321260) so we can twiddle them.
+* Started scheming with Kendall about a new DXR build system (Jenkins or whatever).
+* Clean up DXR's CLI:
+ * Rewrite dxr-build command in click. Get multilevel command with subcommands working. `dxr index` works!
+ * Switch to a proper entrypoint-based command-line tool.
+ * Support relative paths in config file.
+ * Design away the top-level makefile in each test instance.
+* Looked into Minion (hasn't been updated since 9/2014, but it's getting a FTE soon) and asked Luke about the website-scan-as-a-service stuff.
+
+### Outreach
+* Helped Ricky deploy with peep on Heroku. He'll need a custom buildpack, but forking Heroku's own should be easy.
+* Review peep linter PR: https://github.com/erikrose/peep/pull/78.
+* Helped pmac on cached, repeatable deployments. **It's really high time to add caching to peep. Set aside some time for that.** Everyone's solving it themselves, ad hoc, and taking a lot of time on it.
+* Advised mythmon on npm-lockdown.
+* [Advised MozReview folks how to get .h files to highlight as C++](https://bugzilla.mozilla.org/show_bug.cgi?id=1143713#c4).
+* Brainstorm Python virtualenv redesign ideas with rhelmer and selena. Proposal: if the entrypoint has embedded libs (base64'd zip file, a la pip or setuptools), use those (and none other). Otherwise, search upward from the entrypoint until you find a .python dir, and use that.
+
+### Major Reviews
+* Review [Rust plugin, especially its tests](https://github.com/mozilla/dxr/pull/393).
+* Review [Python callers analysis and another refactor](https://github.com/mozilla/dxr/pull/399).
+* Reviewed [invalid Python trapping](https://github.com/mozilla/dxr/pull/400).
+* A last round of review for [bases and derived filters](https://github.com/mozilla/dxr/pull/390)
+
 ## 2015-03-24
 * Started scheming with Kendall about a new DXR build system (Jenkins or whatever).
 
@@ -32,7 +60,7 @@ Done Things
 ## 2015-03-16
 * Got request-time rendering to a mostly working state. Not all tests pass yet.
 * Helped Ricky deploy with peep on Heroku. He'll need a custom buildpack, but forking Heroku's own should be easy.
-* Review peep linker PR: https://github.com/erikrose/peep/pull/78.
+* Review peep linter PR: https://github.com/erikrose/peep/pull/78.
 * [Advised MozReview folks how to get .h files to highlight as C++](https://bugzilla.mozilla.org/show_bug.cgi?id=1143713#c4).
 
 ## 2015-03-13
