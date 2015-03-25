@@ -1,6 +1,14 @@
 Done Things
 ===========
 
+## 2015-03-25
+* Review [Python overrides filters and analysis refactoring](https://github.com/mozilla/dxr/pull/406).
+* Work on getting tests to pass under parallel tree indexing.
+
+## 2015-03-24
+* Got `dxr clean` working.
+* Removed all top-level makefiles from test harnesses. Less boilerplate!
+
 ## Highlights
 ### General
 * Landed [request-time rendering](https://github.com/mozilla/dxr/commit/559c7f69e1a299ceb72302619e9e61de9a5fad42). That's quarterly goal number 2.
