@@ -4,6 +4,7 @@ Done Things
 ## 2015-03-26
 * Push [massive parallel indexing commit](https://github.com/mozilla/dxr/commit/374f7adbefd8e0aa05463701e6aa18b12abcb01d).
 * Review [Python class hierarchy menus](https://github.com/mozilla/dxr/pull/407).
+* Port `dxr serve` to Click.
 
 ## 2015-03-25
 * Review [Python overrides filters and analysis refactoring](https://github.com/mozilla/dxr/pull/406).
