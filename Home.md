@@ -1,6 +1,10 @@
 Done Things
 ===========
 
+## 2015-03-27
+* Begin revising documentation for parallal indexing and some ES changes I missed.
+* Begin porting deploy script for parallel indexing.
+
 ## 2015-03-26
 * Push [massive parallel indexing commit](https://github.com/mozilla/dxr/commit/374f7adbefd8e0aa05463701e6aa18b12abcb01d).
 * Review [Python class hierarchy menus](https://github.com/mozilla/dxr/pull/407).
