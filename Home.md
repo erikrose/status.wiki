@@ -1,6 +1,9 @@
 Done Things
 ===========
 
+## 2015-03-30
+* Give [peep flake8 fixes](https://github.com/erikrose/peep/pull/78) another round of review, and merge it.
+
 ## 2015-03-27
 * Begin revising documentation for parallal indexing and some ES changes I missed.
 * Begin porting deploy script for parallel indexing.
