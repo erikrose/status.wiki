@@ -6,6 +6,17 @@ To do
 Done Things
 ===========
 
+## Weekly Highlights
+* Land [parallel tree indexing](https://github.com/mozilla/dxr/commit/374f7adbefd8e0aa05463701e6aa18b12abcb01d), which lets us
+* Got `dxr clean` working.
+* Removed all top-level makefiles from test harnesses. Less boilerplate!
+* Review [Python overrides filters and analysis refactoring](https://github.com/mozilla/dxr/pull/406).
+* Review [Python class hierarchy menus](https://github.com/mozilla/dxr/pull/407).
+* Port `dxr serve` to Click.
+* Finish and manually test parallel-indexing-savvy deploy script.
+* Land parallel indexing.
+* Upgrade to ES 1.4.
+
 ## 2015-03-31
 * Land parallel indexing.
 * Chase ES 1.4 compatibility.
