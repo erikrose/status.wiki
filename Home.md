@@ -1,6 +1,5 @@
 To do
 =====
-* Finish deploy script.
 * Fix long-line problem with ES 1.4.
 * Correct broken docs links in pyelasticsearch.
 
