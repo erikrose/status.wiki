@@ -1,6 +1,7 @@
 To do
 =====
 * Fix long-line problem with ES 1.4.
+* Update DXR docs.
 * Correct broken docs links in pyelasticsearch.
 
 Done Things
@@ -18,9 +19,9 @@ Done Things
 
 ## 2015-03-31
 * Land parallel indexing.
-* Chase ES 1.4 compatibility.
-* Update DXR docs.
+* Upgrade to ES 1.4
 * Support fubar in staging the latest.
+* Chase >32K-line bug.
 
 ## 2015-03-30
 * Give [peep flake8 fixes](https://github.com/erikrose/peep/pull/78) another round of review, and merge it.
