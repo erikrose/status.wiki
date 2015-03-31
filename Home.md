@@ -7,8 +7,15 @@ To do
 Done Things
 ===========
 
+## 2015-03-31
+* Land parallel indexing.
+* Chase ES 1.4 compatibility.
+* Update DXR docs.
+* Support fubar in staging the latest.
+
 ## 2015-03-30
 * Give [peep flake8 fixes](https://github.com/erikrose/peep/pull/78) another round of review, and merge it.
+* Finish and manually test parallel-indexing-savvy deploy script.
 
 ## 2015-03-27
 * Begin revising documentation for parallal indexing and some ES changes I missed.
