@@ -1,11 +1,18 @@
 To do
 =====
-* Fix long-line problem with ES 1.4.
 * Update DXR docs.
 * Correct broken docs links in pyelasticsearch.
 
 Done Things
 ===========
+
+## 2015-04-01
+* ES branch is now staged!
+* [Taught `dxr delete` how to delete only named indices.](https://github.com/mozilla/dxr/commit/c081d93375125cd3dffae782a8df3a6dd72eeb30)
+* Chased ES 1.4 long-line problem.
+ * This run will fetch from _source. Let's see if it's too slow on common trigrams like "the". It takes tens of seconds reading at 20MB/s all the while. "regexp:for" takes 18s. Index folder is 5.75GB.
+ * Indexing took 28 minutes. This run makes content a stored field. "regexp:for" takes 44s—even slower than _source! Index folder is 11.79GB, twice as big.
+ * 28m again. Hybrid solution, using doc where we can and _source for things over 8919 Unicode points. "regexp:for" times out after 60s. :-P Index is 11.03GB. Why is the index so big? I haven't changed anything.
 
 ## Weekly Highlights
 * Land [parallel tree indexing](https://github.com/mozilla/dxr/commit/374f7adbefd8e0aa05463701e6aa18b12abcb01d), which lets us
