@@ -9,7 +9,7 @@ Done Things
 ## 2015-04-01
 * ES branch is now staged!
 * [Taught `dxr delete` how to delete only named indices.](https://github.com/mozilla/dxr/commit/c081d93375125cd3dffae782a8df3a6dd72eeb30)
-* Patched ES 1.4 long-line problem.
+* Patched [ES 1.4 long-line problem](https://bugzilla.mozilla.org/show_bug.cgi?id=1149170).
  * This run will fetch from _source. Let's see if it's too slow on common trigrams like "the". It takes tens of seconds reading at 20MB/s all the while. "regexp:for" takes 18s. Index folder is 5.75GB.
  * Indexing took 28 minutes. This run makes content a stored field. "regexp:for" takes 44s—even slower than _source! Index folder is 11.79GB, twice as big.
  * 28m again. Hybrid solution, using doc where we can and _source for things over 8919 Unicode points. "regexp:for" times out after 60s. :-P Index is 8.2GB after restarting ES and presumably thus some merging. Maybe I need to let merging settle down before I bench anything. Then ran an _optimize call. After that, IO calmed down to 0. Still times out after 60s. Started hitting CircuitBreakingException: [FIELDDATA] Data too large, data for [content] would be larger than limit of [622775500/593.9mb]] as well.
