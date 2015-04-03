@@ -6,6 +6,15 @@ To do
 Done Things
 ===========
 
+## 2015-04-03
+* moz-central is now on [the staging DXR](http://dxr.allizom.com/)!
+
+## 2015-04-02
+* Make deploy script tolerate NFS lock files and lag and failures when deleting old builds.
+* Improve output while indexing: [progress bars](https://github.com/mozilla/dxr/commit/04d3519d142141ba913660a3835a8d5030747b15), homogenized messaging
+* Add a retry loop around the final refresh() during indexing. This let us finally get through moz-central.
+* Work on PyCon tutorial/
+
 ## 2015-04-01
 * ES branch is now staged!
 * [Taught `dxr delete` how to delete only named indices.](https://github.com/mozilla/dxr/commit/c081d93375125cd3dffae782a8df3a6dd72eeb30)
