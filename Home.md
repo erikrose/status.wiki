@@ -6,6 +6,12 @@ To do
 Done Things
 ===========
 
+## 2015-04-06
+* Consider Wikimedia's [source_regex plugin](https://bugzilla.mozilla.org/show_bug.cgi?id=1150947#c1) for lower-memory regex searches.
+
+## 2015-04-04 and 2015-04-05
+* More PyCon tutorial work
+
 ## 2015-04-03
 * moz-central is now on [the staging DXR](http://dxr.allizom.com/)!
 * Review [`dxr shell` command](https://github.com/mozilla/dxr/pull/411).
