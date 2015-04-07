@@ -6,8 +6,13 @@ To do
 Done Things
 ===========
 
+## 2015-04-07
+* Final review of [Python module filter](https://github.com/mozilla/dxr/pull/405)
+* PyCon tutorial prep
+
 ## 2015-04-06
 * Consider Wikimedia's [source_regex plugin](https://bugzilla.mozilla.org/show_bug.cgi?id=1150947#c1) for lower-memory regex searches.
+* More PyCon tutorial prep. Sent setup instructions to the class.
 
 ## 2015-04-04 and 2015-04-05
 * More PyCon tutorial work
