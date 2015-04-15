@@ -12,6 +12,7 @@ Done Things
   * Use the new 'link' attribute instead of the now deprecated 'url', bringing compat with pip 6.1.0 and 6.1.1.
   * Run Travis tests on the new, container-based workers for speed.
   * Experiment with running the full tox suite on Travis.
+* Release peep 2.3.
 
 ## 2015-04-09
 * Correct broken docs links in pyelasticsearch. Release 1.2.1 and 1.2.2.
