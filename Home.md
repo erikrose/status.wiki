@@ -8,6 +8,10 @@ Done Things
 ## 2015-04-15
 * Expenses, trip planning, paperwork, yay!
 * Moved django-tidings to Mozilla GitHub org and made jezdez a maintainer so MDN doesn't get blocked.
+* Merge a bunch of peep PRs.
+  * Use the new 'link' attribute instead of the now deprecated 'url', bringing compat with pip 6.1.0 and 6.1.1.
+  * Run Travis tests on the new, container-based workers for speed.
+  * Experiment with running the full tox suite on Travis.
 
 ## 2015-04-09
 * Correct broken docs links in pyelasticsearch. Release 1.2.1 and 1.2.2.
