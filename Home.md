@@ -6,6 +6,9 @@ To do
 Done Things
 ===========
 
+## 2015-04-15
+* Expenses, trip planning, paperwork, yay!
+
 ## 2015-04-07
 * Final review of [Python module filter](https://github.com/mozilla/dxr/pull/405)
 * PyCon tutorial prep
