@@ -7,6 +7,7 @@ Done Things
 
 ## 2015-04-15
 * Expenses, trip planning, paperwork, yay!
+* Moved django-tidings to Mozilla GitHub org and made jezdez a maintainer so MDN doesn't get blocked.
 
 ## 2015-04-09
 * Correct broken docs links in pyelasticsearch. Release 1.2.1 and 1.2.2.
