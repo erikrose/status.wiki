@@ -1,13 +1,15 @@
 To do
 =====
 * Update DXR docs.
-* Correct broken docs links in pyelasticsearch.
 
 Done Things
 ===========
 
 ## 2015-04-15
 * Expenses, trip planning, paperwork, yay!
+
+## 2015-04-09
+* Correct broken docs links in pyelasticsearch. Release 1.2.1 and 1.2.2.
 
 ## 2015-04-07
 * Final review of [Python module filter](https://github.com/mozilla/dxr/pull/405)
