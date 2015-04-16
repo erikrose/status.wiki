@@ -9,6 +9,7 @@ Done Things
 * Come up to date on FFOS plans, town halls, Ignite, etc.
 * Merge [third-party index support and other requirements-file-dwelling-flag support](https://github.com/erikrose/peep/pull/71) into peep.
 * Merge [an error message fix](https://github.com/erikrose/peep/pull/77) into peep.
+* Release [peep 2.4](https://pypi.python.org/pypi/peep/), with support for pip command-line flags within requirements.txt files.
 * Talk with people about Moz's direction.
 
 ## 2015-04-15
