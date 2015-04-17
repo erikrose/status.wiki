@@ -10,6 +10,9 @@ Done Things
 * Rewrote peep's readme a bit to bring it up to date with the state of PyPI and improve flow and formatting.
 * Merge [flake8 addition to peep's travis runs](https://github.com/erikrose/peep/pull/88).
 * With Selena, come up with Maintainer and Maintainer Needed badges.
+* pyelasticsearch:
+ * Make delete_all_indexes() work.
+ * Fix some bugs with `_all` indices.
 
 ## 2015-04-16
 * Come up to date on FFOS plans, town halls, Ignite, etc.
