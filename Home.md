@@ -13,6 +13,7 @@ Done Things
 * pyelasticsearch:
  * Make delete_all_indexes() work.
  * Fix some bugs with `_all` indices.
+* Filed a PR against elasticsearch-py asking for the pyelasticsearch authors to be cited as a source.
 
 ## 2015-04-16
 * Come up to date on FFOS plans, town halls, Ignite, etc.
