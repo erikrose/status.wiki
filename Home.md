@@ -5,6 +5,11 @@ To do
 Done Things
 ===========
 
+## 2015-04-17
+* Made edmorley a committer on peep. Too many good patches. Sorry, Ed!
+* Rewrote peep's readme a bit to bring it up to date with the state of PyPI and improve flow and formatting.
+* Merge [flake8 addition to peep's travis runs](https://github.com/erikrose/peep/pull/88).
+
 ## 2015-04-16
 * Come up to date on FFOS plans, town halls, Ignite, etc.
 * Merge [third-party index support and other requirements-file-dwelling-flag support](https://github.com/erikrose/peep/pull/71) into peep.
