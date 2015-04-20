@@ -5,6 +5,9 @@ To do
 Done Things
 ===========
 
+## 2015-04-20
+* Reviewed [infinite scroll fix](https://github.com/mozilla/dxr/pull/410/).
+
 ## 2015-04-17
 * Made edmorley a committer on peep. Too many good patches. Sorry, Ed!
 * Rewrote peep's readme a bit to bring it up to date with the state of PyPI and improve flow and formatting.
