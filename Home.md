@@ -5,6 +5,9 @@ To do
 Done Things
 ===========
 
+## 2015-04-21
+* [Reviewed](https://github.com/mozilla/dxr/pull/410#issuecomment-94841241) infinite scroll again.
+
 ## 2015-04-20
 * Reviewed [infinite scroll fix](https://github.com/mozilla/dxr/pull/410/).
 * Fix crazy-wrong line numbers, an es prod blocker. Fixes [bug 1151034](https://bugzilla.mozilla.org/show_bug.cgi?id=1151034).
