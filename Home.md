@@ -5,6 +5,9 @@ To do
 Done Things
 ===========
 
+## 2015-04-22
+* Review [jump to definition menu for Python](https://github.com/mozilla/dxr/pull/409).
+
 ## 2015-04-21
 * [Reviewed](https://github.com/mozilla/dxr/pull/410#issuecomment-94841241) infinite scroll again.
 * Chased [blank nav entries](https://bugzilla.mozilla.org/show_bug.cgi?id=1127362).
