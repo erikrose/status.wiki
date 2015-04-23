@@ -7,6 +7,8 @@ Done Things
 
 ## 2015-04-23
 * Chase [bad](https://bugzilla.mozilla.org/show_bug.cgi?id=1127364) [nav](https://bugzilla.mozilla.org/show_bug.cgi?id=1127362) links.
+* Chase Hello bugs.
+* [Batten down peep error handling](https://github.com/erikrose/peep/pull/90) so it tolerates weird/corrupt pip installations.
 
 ## 2015-04-22
 * Review [jump to definition menu for Python](https://github.com/mozilla/dxr/pull/409).
