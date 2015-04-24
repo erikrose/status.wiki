@@ -7,6 +7,8 @@ Done Things
 
 ## 2015-04-24
 * Chase [bad](https://bugzilla.mozilla.org/show_bug.cgi?id=1127364) [nav](https://bugzilla.mozilla.org/show_bug.cgi?id=1127362) links. Got a repro working.
+* Fubar got DXR building releng repos based on a Docker image with a custom entrypoint. Bounced some ideas back and forth with him. May add a repo_url to dxr.config and institute a `dxr pull` command to update or check out a repo.
+* Passed along some ES cluster experience from Lex Machina to the Socorro devs.
 
 ## 2015-04-23
 * Chase [bad](https://bugzilla.mozilla.org/show_bug.cgi?id=1127364) [nav](https://bugzilla.mozilla.org/show_bug.cgi?id=1127362) links.
