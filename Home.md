@@ -5,6 +5,9 @@ To do
 Done Things
 ===========
 
+## 2015-04-24
+* Chase [bad](https://bugzilla.mozilla.org/show_bug.cgi?id=1127364) [nav](https://bugzilla.mozilla.org/show_bug.cgi?id=1127362) links. Got a repro working.
+
 ## 2015-04-23
 * Chase [bad](https://bugzilla.mozilla.org/show_bug.cgi?id=1127364) [nav](https://bugzilla.mozilla.org/show_bug.cgi?id=1127362) links.
 * Chase Hello bugs.
