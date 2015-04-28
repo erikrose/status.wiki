@@ -7,6 +7,7 @@ Done Things
 
 ## 2015-04-28
 * Finish fixing the nav pane. [Types now contain all their members.](https://bugzilla.mozilla.org/show_bug.cgi?id=1127364#c4) And [there are no phantom macro entries](https://bugzilla.mozilla.org/show_bug.cgi?id=1127362).
+* Chase errant [jump to definition locations](https://bugzilla.mozilla.org/show_bug.cgi?id=1156984).
 
 ## 2015-04-24
 * Chase [bad](https://bugzilla.mozilla.org/show_bug.cgi?id=1127364) [nav](https://bugzilla.mozilla.org/show_bug.cgi?id=1127362) links. Got a repro working.
