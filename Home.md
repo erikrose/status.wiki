@@ -5,6 +5,10 @@ To do
 Done Things
 ===========
 
+## 2015-04-29
+* [Fix definitions links showing for things outside the source tree](https://github.com/mozilla/dxr/commit/a994140ce557e1147ef7c75d5d297543ab5fe6a8) (bug 1156984). That's the last known prod blocker!
+* Fix skip_stages=index.
+
 ## 2015-04-28
 * Finish fixing the nav pane. [Types now contain all their members.](https://bugzilla.mozilla.org/show_bug.cgi?id=1127364#c4) And [there are no phantom macro entries](https://bugzilla.mozilla.org/show_bug.cgi?id=1127362).
 * Chase errant [jump to definition locations](https://bugzilla.mozilla.org/show_bug.cgi?id=1156984).
