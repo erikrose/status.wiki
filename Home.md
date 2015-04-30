@@ -7,6 +7,8 @@ Done Things
 
 ## 2015-04-30
 * [Determined that images are no longer a significant factor in index size or indexing time](https://bugzilla.mozilla.org/show_bug.cgi?id=1132740).
+* Tried to [get Jenkins to be more reliable](https://github.com/mozilla/dxr/commit/59a5db9b56ab914c8f7ca3e3a2f27abd75b07f31).
+* Rewrote the 2nd half of the DXR docs for ES.
 
 ## 2015-04-29
 * [Fix definitions links showing for things outside the source tree](https://github.com/mozilla/dxr/commit/a994140ce557e1147ef7c75d5d297543ab5fe6a8) (bug 1156984). That's the last known prod blocker!
