@@ -1,9 +1,11 @@
 To do
 =====
-* Update DXR docs.
 
 Done Things
 ===========
+
+## 2015-05-01
+* Write an overview of DXR's index structure and plugin use.
 
 ## 2015-04-30
 * [Determined that images are no longer a significant factor in index size or indexing time](https://bugzilla.mozilla.org/show_bug.cgi?id=1132740).
