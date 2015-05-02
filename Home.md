@@ -7,6 +7,7 @@ Done Things
 ## 2015-05-01
 * Write [an overview of DXR's index structure and plugin use](https://dxr.readthedocs.org/en/es/development.html#how-indexing-works).
 * Talk to Hal about DXR launch plans.
+* Exploratory testing of es branch, looking for more prod blockers
 
 ## 2015-04-30
 * [Determined that images are no longer a significant factor in index size or indexing time](https://bugzilla.mozilla.org/show_bug.cgi?id=1132740).
