@@ -4,6 +4,10 @@ To do
 Done Things
 ===========
 
+## 2015-05-04
+* File Q2 goals.
+* Review [a nice collection of Python plugin fixes](https://github.com/mozilla/dxr/pull/414).
+
 ## 2015-05-01
 * Write [an overview of DXR's index structure and plugin use](https://dxr.readthedocs.org/en/es/development.html#how-indexing-works).
 * Talk to Hal about DXR launch plans.
