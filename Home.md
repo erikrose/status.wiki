@@ -4,6 +4,52 @@ To do
 Done Things
 ===========
 
+## Highlights since 4/1/15
+
+### DXR
+* Staged ES branch (w/fubar).
+* moz-central is now on [the staging DXR](http://dxr.allizom.com/)!
+* Ported to ES 1.4.
+* Fix crazy-wrong line numbers, an es prod blocker. Fixes [bug 1151034](https://bugzilla.mozilla.org/show_bug.cgi?id=1151034).
+
+* [Taught `dxr delete` how to delete only named indices.](https://github.com/mozilla/dxr/commit/c081d93375125cd3dffae782a8df3a6dd72eeb30)
+* Make deploy script tolerate NFS lock files and lag and failures when deleting old builds.
+* Add a retry loop around the final refresh() during indexing. This let us finally get through moz-central.
+* Lots of reviews
+* Finish fixing the nav pane. [Types now contain all their members.](https://bugzilla.mozilla.org/show_bug.cgi?id=1127364#c4) And [there are no phantom macro entries](https://bugzilla.mozilla.org/show_bug.cgi?id=1127362).
+* Fubar got DXR building releng repos based on a Docker image with a [custom entrypoint](https://github.com/klibby/dxr-docker/blob/master/entrypoint.py). Bounced some ideas back and forth with him. May add a repo_url to dxr.config and institute a `dxr pull` command to update or check out a repo so we wouldn't need a meta config file that generates DXR config files.
+* Bring DXR docs up to date for the es branch.
+* Fix skip_stages=index.
+* Make object_folder default to source_folder's value to reduce the need for boilerplate and make spin-up simpler.
+* Squash [Jenkins uinreliability](https://github.com/mozilla/dxr/commit/59a5db9b56ab914c8f7ca3e3a2f27abd75b07f31).
+* [Determined that images are no longer a significant factor in index size or indexing time](https://bugzilla.mozilla.org/show_bug.cgi?id=1132740).
+* Exploratory testing of es branch, looking for more prod blockers
+* Talk to Hal about DXR launch plans.
+* Write [an overview of DXR's index structure and plugin use](https://dxr.readthedocs.org/en/es/development.html#how-indexing-works).
+* [Fix definitions links showing for things outside the source tree](https://github.com/mozilla/dxr/commit/a994140ce557e1147ef7c75d5d297543ab5fe6a8) (bug 1156984). That's the last known prod blocker!
+
+### pyelasticsearch
+ * Fix some bugs with `_all` indices.
+ * Release [pyelasticsearch 1.2.3](https://pypi.python.org/pypi/pyelasticsearch/).
+* Correct broken docs links in pyelasticsearch. Release 1.2.1 and 1.2.2.
+
+### peep
+* Merge a bunch of peep PRs.
+  * Use the new 'link' attribute instead of the now deprecated 'url', bringing compat with pip 6.1.0 and 6.1.1.
+  * Run Travis tests on the new, container-based workers for speed.
+  * Experiment with running the full tox suite on Travis.
+* Release peep 2.3.
+* Merge [third-party index support and other requirements-file-dwelling-flag support](https://github.com/erikrose/peep/pull/71) into peep.
+* Release [peep 2.4](https://pypi.python.org/pypi/peep/), with support for pip command-line flags within requirements.txt files.
+* Made edmorley a committer on peep. Too many good patches. Sorry, Ed!
+* Rewrote peep's readme a bit to bring it up to date with the state of PyPI and improve flow and formatting.
+* Merge [flake8 addition to peep's travis runs](https://github.com/erikrose/peep/pull/88).
+* [Batten down peep error handling](https://github.com/erikrose/peep/pull/90) so it tolerates weird/corrupt pip installations.
+
+### Other
+* Moved django-tidings to Mozilla GitHub org and made jezdez a maintainer so MDN doesn't get blocked.
+* Chase Hello bugs.
+
 ## 2015-05-04
 * File Q2 goals.
 * Review [a nice collection of Python plugin fixes](https://github.com/mozilla/dxr/pull/414).
