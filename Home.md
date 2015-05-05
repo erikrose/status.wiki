@@ -11,7 +11,6 @@ Done Things
 * moz-central is now on [the staging DXR](http://dxr.allizom.com/)!
 * Ported to ES 1.4.
 * Fix crazy-wrong line numbers, an es prod blocker. Fixes [bug 1151034](https://bugzilla.mozilla.org/show_bug.cgi?id=1151034).
-
 * [Taught `dxr delete` how to delete only named indices.](https://github.com/mozilla/dxr/commit/c081d93375125cd3dffae782a8df3a6dd72eeb30)
 * Make deploy script tolerate NFS lock files and lag and failures when deleting old builds.
 * Add a retry loop around the final refresh() during indexing. This let us finally get through moz-central.
@@ -29,8 +28,8 @@ Done Things
 * [Fix definitions links showing for things outside the source tree](https://github.com/mozilla/dxr/commit/a994140ce557e1147ef7c75d5d297543ab5fe6a8) (bug 1156984). That's the last known prod blocker!
 
 ### pyelasticsearch
- * Fix some bugs with `_all` indices.
- * Release [pyelasticsearch 1.2.3](https://pypi.python.org/pypi/pyelasticsearch/).
+* Fix some bugs with `_all` indices.
+* Release [pyelasticsearch 1.2.3](https://pypi.python.org/pypi/pyelasticsearch/).
 * Correct broken docs links in pyelasticsearch. Release 1.2.1 and 1.2.2.
 
 ### peep
