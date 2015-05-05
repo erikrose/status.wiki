@@ -4,6 +4,10 @@ To do
 Done Things
 ===========
 
+## 2015-05-05
+* Re-review https://github.com/mozilla/dxr/pull/414 and merge in its Python analysis fixes.
+* Work on integrating Rust plugin's tests with the greater suite.
+
 ## Highlights since 4/1/15
 
 ### DXR
