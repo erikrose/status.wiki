@@ -4,6 +4,10 @@ To do
 Done Things
 ===========
 
+## 2015-05-07
+* Lightly review [new DXR Docker port](https://github.com/mozilla/dxr/pull/415).
+* Upgrade the necessary bits of DXR so we can run on pypy.
+
 ## 2015-05-05
 * Re-review https://github.com/mozilla/dxr/pull/414 and merge in its Python analysis fixes.
 * Work on integrating Rust plugin's tests with the greater suite.
