@@ -7,6 +7,7 @@ Done Things
 ## 2015-05-07
 * Lightly review [new DXR Docker port](https://github.com/mozilla/dxr/pull/415).
 * Upgrade the necessary bits of DXR so we can run on pypy.
+* Work on getting [Rust DXR tests](https://github.com/mozilla/dxr/pull/393) passing.
 
 ## 2015-05-05
 * Re-review https://github.com/mozilla/dxr/pull/414 and merge in its Python analysis fixes.
