@@ -4,6 +4,12 @@ To do
 Done Things
 ===========
 
+## 2015-05-08
+* Add a result count. jrudermann uses this to do "google fights" to track trends in the codebase.
+* Factor out some repetition in templates.
+* Migrate from hand-built URLs to url_for().
+* Give pelmers a selection of things to do for his internship.
+
 ## 2015-05-07
 * Lightly review [new DXR Docker port](https://github.com/mozilla/dxr/pull/415).
 * Upgrade the necessary bits of DXR so we can run on pypy.
