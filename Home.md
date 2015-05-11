@@ -4,6 +4,9 @@ To do
 Done Things
 ===========
 
+## 2015-05-11
+* Add thousands separators to the result count.
+
 ## 2015-05-08
 * Add a result count. jrudermann uses this to do "google fights" to track trends in the codebase.
 * Factor out some repetition in templates.
