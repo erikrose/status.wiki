@@ -6,6 +6,7 @@ Done Things
 
 ## 2015-05-11
 * Add thousands separators to the result count.
+* Review [binary file display](https://github.com/mozilla/dxr/pull/386) again.
 
 ## 2015-05-08
 * Add a result count. jrudermann uses this to do "google fights" to track trends in the codebase.
