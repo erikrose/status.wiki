@@ -6,7 +6,7 @@ Done Things
 
 ## 2015-05-11
 * Add thousands separators to the result count.
-* Review [binary file display](https://github.com/mozilla/dxr/pull/386) again.
+* Review [binary file display](https://github.com/mozilla/dxr/pull/386) again. Merge it in.
 * Work on polishing the behavior of the Filters menu for multi-language codebases: sorting, indicating which filters work on which languages.
 
 ## 2015-05-08
