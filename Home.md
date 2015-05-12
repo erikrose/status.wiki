@@ -4,6 +4,9 @@ To do
 Done Things
 ===========
 
+## 2015-05-12
+* Talked with Fubar. We'll build a new web cluster in SCL3, running the ES branch. That'll become the new prod. It'll be closer to ES, reducing latency. We can cut over with a DNS change. We'll run a Jenkins in SCL3 to coordinate indexing.
+
 ## 2015-05-11
 * Add thousands separators to the result count.
 * Review [binary file display](https://github.com/mozilla/dxr/pull/386) again. Merge it in.
