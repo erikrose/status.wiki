@@ -6,7 +6,8 @@ Done Things
 
 ## 2015-05-12
 * Talked with Fubar. We'll build a new web cluster in SCL3, running the ES branch. That'll become the new prod. It'll be closer to ES, reducing latency. We can cut over with a DNS change. We'll run a Jenkins in SCL3 to coordinate indexing.
-* Planned pip+hash support with jezdez. Wrote up a lightweight spec, just for us. We're going to pair on it in a couple weeks.
+* Planned pip+hash support with jezdez. Wrote up a [lightweight spec](https://github.com/erikrose/peep/wiki/PipHashing), just for us. We're going to pair on it in a couple weeks.
+* Got hooked up with Adam Roach.
 
 ## 2015-05-11
 * Add thousands separators to the result count.
