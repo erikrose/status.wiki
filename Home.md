@@ -8,6 +8,7 @@ Done Things
 * Got brain dump from Adam Roach about Hello failures.
 * [Order Filters menu items](https://github.com/mozilla/dxr/commit/ffd5e9d95a71858395941ec92d54e543e5fe918e). Fixes bug 1122684.
 * Sketched some ideas for a simpler, more consistent, CLI-compatible requirements.txt syntax (under Questions at https://github.com/erikrose/peep/wiki/PipHashing)
+* [MERGED RUST SUPPORT!](https://github.com/mozilla/dxr/commit/d0f9d8f8ea0430196e45a798d55c3509959e9047)
 
 ## 2015-05-12
 * Talked with Fubar. We'll build a new web cluster in SCL3, running the ES branch. That'll become the new prod. It'll be closer to ES, reducing latency. We can cut over with a DNS change. We'll run a Jenkins in SCL3 to coordinate indexing.
