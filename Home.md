@@ -7,6 +7,8 @@ Done Things
 ## 2015-05-14
 * [Fix thousands separators on staging.](https://github.com/mozilla/dxr/commit/b07d18c9a8b959a5ad7fb1ba2a569f732f245a14)
 * Look into [docker on Jenkins](https://github.com/mozilla/dxr/pull/415#issuecomment-102134363).
+* Read up on ICE.
+* Decided what Peter will be working on: [permalinks](https://bugzilla.mozilla.org/show_bug.cgi?id=962108). This might be followed by [searching paths by default](https://wiki.mozilla.org/DXR_Query_Language_Refresh#Simple_Searching) or [indexing generated files](https://bugzilla.mozilla.org/show_bug.cgi?id=842547). We'll see what's at the top of the hopper after the first thing is done. It's not a small thing.
 
 ## 2015-05-13
 * Got brain dump from Adam Roach about Hello failures.
