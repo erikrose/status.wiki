@@ -4,6 +4,9 @@ To do
 Done Things
 ===========
 
+## 2015-05-14
+* [Fix thousands separators on staging.](https://github.com/mozilla/dxr/commit/b07d18c9a8b959a5ad7fb1ba2a569f732f245a14)
+
 ## 2015-05-13
 * Got brain dump from Adam Roach about Hello failures.
 * [Order Filters menu items](https://github.com/mozilla/dxr/commit/ffd5e9d95a71858395941ec92d54e543e5fe918e). Fixes bug 1122684.
