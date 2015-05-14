@@ -6,6 +6,7 @@ Done Things
 
 ## 2015-05-14
 * [Fix thousands separators on staging.](https://github.com/mozilla/dxr/commit/b07d18c9a8b959a5ad7fb1ba2a569f732f245a14)
+* Look into [docker on Jenkins](https://github.com/mozilla/dxr/pull/415#issuecomment-102134363).
 
 ## 2015-05-13
 * Got brain dump from Adam Roach about Hello failures.
