@@ -7,6 +7,8 @@ Done Things
 ## 2015-05-15
 * CircleCI and drone.io are the 2 major test-in-Docker-containers contenders I see. They both demand full read and write GH access.
 * [Invited a POC of a Jedi-based Python analyzer.](https://github.com/mozilla/dxr/pull/409#issuecomment-102504721)
+* Read up on Hello networking: ICE, STUN, TURN.
+* Determined that the mozharness build failure was due to an hg outage. And now people are complaining about comm-central being disabled. Jenkins and independent builds can't come soon enough.
 
 ## 2015-05-14
 * [Fix thousands separators on staging.](https://github.com/mozilla/dxr/commit/b07d18c9a8b959a5ad7fb1ba2a569f732f245a14)
