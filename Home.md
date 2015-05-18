@@ -4,6 +4,10 @@ To do
 Done Things
 ===========
 
+## 2015-05-18
+* Spun up Intern Peter.
+* Reinstated DXR indexing of comm-central.
+
 ## 2015-05-15
 * CircleCI and drone.io are the 2 major test-in-Docker-containers contenders I see. They both demand full read and write GH access.
 * [Invited a POC of a Jedi-based Python analyzer.](https://github.com/mozilla/dxr/pull/409#issuecomment-102504721)
