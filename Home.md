@@ -5,7 +5,7 @@ Done Things
 ===========
 
 ## 2015-05-20
-* Paired with Peter on permalinks and redoing lines module because things are horrible.
+* Paired with Peter on permalinks and making file skimmers happen (which also lays the foundation for syntax-colored and interactive search results).
 
 ## 2015-05-19
 * Finish [merge of master into es to bring it up to date](https://github.com/mozilla/dxr/commit/b2dbd5b1e637afae0100085f9e5a532d3bd04b54). Also fix some failing tests that have been hiding behind buggy clang-version checks.
