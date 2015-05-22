@@ -4,6 +4,10 @@ To do
 Done Things
 ===========
 
+## 2015-05-21
+* Paired more on permalinks etc. Figured out we can store newlines in ES and thus avoid a lot of code complexity w.r.t. skimmers.
+* Chased [pyelasticsearch urllib3-on-Ubuntu issue](https://github.com/pyelasticsearch/pyelasticsearch/issues/174).
+
 ## 2015-05-20
 * Paired with Peter on permalinks and making file skimmers happen (which also lays the foundation for syntax-colored and interactive search results).
 
