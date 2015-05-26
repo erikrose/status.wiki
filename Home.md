@@ -9,6 +9,10 @@ Done Things
 * Fix schema lib's peep hash in DXR.
 * Whoops, hg is GPL. Having Peter switch us to piped access via hglib to avoid a complicated dual-licensing situation.
 * Reviewed [pip 7.x fix for peep](https://github.com/erikrose/peep/pull/94).
+* Did a cursory review of [Peter's permalink patch](https://github.com/mozilla/dxr/pull/419). Had a conversation with him about it. We decided to…
+ * Move the permalink emission to core.py. We want deployers to be able to turn off the other VCS links without turning this off.
+ * Move VCS URL-building to vcs.py, since omniglot doesn't care, per se, what VCS is in use; we might as well make use of the polymorphism that the class hierarchy already provides.
+ * Have a VcsManager constructed in build.py that tree_to_repos() and vcs_for_path() can live on. Then the caches can live in its instance vars and go away after a tree is done being indexed. The access patterns work out perfectly with regards to each worker having its own cache.
 
 ## 2015-05-21
 * Paired more on permalinks etc. Figured out we can store newlines in ES and thus avoid a lot of code complexity w.r.t. skimmers.
