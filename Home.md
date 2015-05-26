@@ -14,6 +14,8 @@ Done Things
  * Move VCS URL-building to vcs.py, since omniglot doesn't care, per se, what VCS is in use; we might as well make use of the polymorphism that the class hierarchy already provides.
  * Have a VcsManager constructed in build.py that tree_to_repos() and vcs_for_path() can live on. Then the caches can live in its instance vars and go away after a tree is done being indexed. The access patterns work out perfectly with regard to each worker having its own cache.
 
+Omniglot will be pretty much gutted, with most of it being promoted into vcs.py. We should rename what's left, as "omniglot" is an awfully ambitious name for a 12-line thing that produces 4 links.
+
 ## 2015-05-21
 * Paired more on permalinks etc. Figured out we can store newlines in ES and thus avoid a lot of code complexity w.r.t. skimmers.
 * Chased [pyelasticsearch urllib3-on-Ubuntu issue](https://github.com/pyelasticsearch/pyelasticsearch/issues/174).
