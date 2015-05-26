@@ -13,6 +13,7 @@ Done Things
  * Move the permalink emission to core.py. We want deployers to be able to turn off the other VCS links without turning this off.
  * Move VCS URL-building to vcs.py, since omniglot doesn't care, per se, what VCS is in use; we might as well make use of the polymorphism that the class hierarchy already provides.
  * Have a VcsManager constructed in build.py that tree_to_repos() and vcs_for_path() can live on. Then the caches can live in its instance vars and go away after a tree is done being indexed. The access patterns work out perfectly with regard to each worker having its own cache.
+ * Submit a patch to python-hglib to fix its "unknown" version problem that make it impossible to install from PyPI.
 
 Omniglot will be pretty much gutted, with most of it being promoted into vcs.py. We should rename what's left, as "omniglot" is an awfully ambitious name for a 12-line thing that produces 4 links.
 
