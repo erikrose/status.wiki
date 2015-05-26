@@ -4,6 +4,11 @@ To do
 Done Things
 ===========
 
+## 2015-05-26
+* Decided with jezdez when to pair on peep hashing stuff. Also, https://github.com/pypa/pip/pull/2537/ may allow a nicer syntax than we had decided on earlier.
+* Fix schema lib's peep hash in DXR.
+* Whoops, hg is GPL. Having Peter switch us to piped access via hglib to avoid a complicated dual-licensing situation.
+
 ## 2015-05-21
 * Paired more on permalinks etc. Figured out we can store newlines in ES and thus avoid a lot of code complexity w.r.t. skimmers.
 * Chased [pyelasticsearch urllib3-on-Ubuntu issue](https://github.com/pyelasticsearch/pyelasticsearch/issues/174).
