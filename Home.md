@@ -6,8 +6,10 @@ Done Things
 
 ## 2015-05-27
 * Found out whd is the one to ask about Kibana access. Got Kibana and direct API access to Loop logs.
+* Started integrating everything I know about Hello into a wall-size architecture diagram: everything I have to work with to get the answers we need.
 * 1:1 with Peter
 * Answer Peter's questions. He's working on decoupling DXR from hg's license.
+* More spot-reviews of the continuing [permalink work](https://github.com/mozilla/dxr/pull/419#)
 
 ## 2015-05-26
 * Decided with jezdez when to pair on peep hashing stuff. Also, https://github.com/pypa/pip/pull/2537/ may allow a nicer syntax than we had decided on earlier.
