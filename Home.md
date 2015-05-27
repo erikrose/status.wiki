@@ -4,6 +4,9 @@ To do
 Done Things
 ===========
 
+## 2015-05-27
+* Found out whd is the one to ask about Kibana access.
+
 ## 2015-05-26
 * Decided with jezdez when to pair on peep hashing stuff. Also, https://github.com/pypa/pip/pull/2537/ may allow a nicer syntax than we had decided on earlier.
 * Fix schema lib's peep hash in DXR.
