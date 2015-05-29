@@ -12,7 +12,7 @@ Done Things
 ## 2015-05-28
 * Reviewed Peter's no-binary-file-clicky patch.
 * Planned concrete first goal for Hello analytics with abr.
-* Added HTTPS support to pyelasticsearch so I can hit our ES server.
+* Added HTTPS support to pyelasticsearch so I can hit Loop's ES server.
 
 ## 2015-05-27
 * Found out whd is the one to ask about Kibana access. Got Kibana and direct API access to Loop logs.
