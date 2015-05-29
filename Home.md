@@ -4,6 +4,11 @@ To do
 Done Things
 ===========
 
+## 2015-05-29
+* Help Siemens try DXR on a humongous codebase.
+* Help Peter with (1) committing .git dirs to git (2) VcsTree class naming (3) CI build failures.
+* Start sketching a state reconstructor for the Loop server log data.
+
 ## 2015-05-28
 * Reviewed Peter's no-binary-file-clicky patch.
 * Planned concrete first goal for Hello analytics with abr.
