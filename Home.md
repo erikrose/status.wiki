@@ -9,6 +9,7 @@ Done Things
 * Help Peter with (1) committing .git dirs to git (2) VcsTree class naming (3) CI build failures.
 * Start sketching a state reconstructor for the Loop server log data.
 * Review [no-binary-file-clicky path](https://github.com/mozilla/dxr/pull/421) again.
+* Showed abr how to query for a session ID in ES. Analysis was throwing him off. Use the sessionId.raw subfield.
 
 ## 2015-05-28
 * Reviewed Peter's no-binary-file-clicky patch.
