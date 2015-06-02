@@ -4,6 +4,9 @@ To do
 Done Things
 ===========
 
+## 2015-06-02
+* Review second half of [humongous permalink patch](https://github.com/mozilla/dxr/pull/419).
+
 ## 2015-06-01
 * Review first half of big permalink patch.
 * Formulate specific Hello stat to gather.
