@@ -7,7 +7,10 @@ Done Things
 ## 2015-06-04
 * Figured out why participant counts differ between my state reconstruction and the logs.
 * [Fixed](https://github.com/mozilla/dxr/commit/a88c4e57d9d22fa39212c3c7dc55148d19d44178) [HTML-escaping bug](https://bugzilla.mozilla.org/show_bug.cgi?id=1171154) on the es branch.
-* Got access to Tokbox logs so I can drill in farther with Hello metrics.
+* Got access to Tokbox logs so I can drill in farther with Hello metrics. Next, one of…
+ * Get with KP and see why our numbers are different.
+ * Get these histograms onto the dashboard.
+ * Go get deeper bidirectional-comm indications from somewhere (tokbox's S3 buckets?), and make my numbers more reliable thereby.
 
 ## 2015-06-03
 * Put together [a histogram of furthest reached states](https://github.com/erikrose/hello_stats/blob/96a031c388786cbf49916a394d4639b83734372d/state_histogram.py) for Hello rooms that had 2 people in them simultaneously.
