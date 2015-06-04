@@ -4,6 +4,10 @@ To do
 Done Things
 ===========
 
+## 2015-06-03
+* Put together [a histogram of furthest reached states](https://github.com/erikrose/hello_stats/blob/96a031c388786cbf49916a394d4639b83734372d/state_histogram.py) for Hello rooms that had 2 people in them simultaneously.
+* Mailed DXR users about 2.0 beta being up on staging.
+
 ## 2015-06-02
 * Review second half of [humongous permalink patch](https://github.com/mozilla/dxr/pull/419).
 
