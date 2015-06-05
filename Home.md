@@ -4,6 +4,9 @@ To do
 Done Things
 ===========
 
+## 2015-06-05
+* Asked KP for collab on figuring out why our Hello numbers are so different.
+
 ## 2015-06-04
 * Figured out why participant counts differ between my state reconstruction and the logs.
 * [Fixed](https://github.com/mozilla/dxr/commit/a88c4e57d9d22fa39212c3c7dc55148d19d44178) [HTML-escaping bug](https://bugzilla.mozilla.org/show_bug.cgi?id=1171154) on the es branch.
