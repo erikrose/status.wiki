@@ -8,7 +8,8 @@ Done Things
 * Asked KP for collab on figuring out why our Hello numbers are so different.
 * Got access to Heka code that computes the Loop dashboard numbers.
 * Asked about getting my histogram into the dashboard.
-* Reviewed permalink PR again.
+* Reviewed permalink PR again. r+ at last!
+* Reviewed [binary clickability](https://github.com/mozilla/dxr/pull/421) PR. r+
 
 ## 2015-06-04
 * Figured out why participant counts differ between my state reconstruction and the logs.
