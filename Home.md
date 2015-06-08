@@ -4,6 +4,13 @@ To do
 Done Things
 ===========
 
+## 2015-06-08
+* Help pelmers merge the big [permalink patch](https://github.com/mozilla/dxr/pull/419).
+* Talk over [result-mixing](https://wiki.mozilla.org/DXR_Result_Mixing) mockups with pelmers.
+* Collect some IDL knowledge from jcranmer and Mook_as.
+* Talk over design of id: and ref: filters with pelmers.
+* Review [title fix for AJAX searches](https://github.com/mozilla/dxr/pull/423).
+
 ## 2015-06-05
 * Asked KP for collab on figuring out why our Hello numbers are so different.
 * Got access to Heka code that computes the Loop dashboard numbers.
