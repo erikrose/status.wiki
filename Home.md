@@ -10,6 +10,7 @@ Done Things
 * Collect some IDL knowledge from jcranmer and Mook_as.
 * Talk over design of id: and ref: filters with pelmers.
 * Review [title fix for AJAX searches](https://github.com/mozilla/dxr/pull/423).
+* Shopped around for places to stick my Hello metrics script.
 
 ## 2015-06-05
 * Asked KP for collab on figuring out why our Hello numbers are so different.
