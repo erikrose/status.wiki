@@ -4,6 +4,14 @@ To do
 Done Things
 ===========
 
+## 2015-06-09
+* Review [id: and ref: filters](https://github.com/mozilla/dxr/pull/428).
+* [Add logging to deploy script.](https://github.com/mozilla/dxr/commit/843fedeeb1e975d2f74c3bcd3e12e69bb81f94bc) We were wondering for a few minutes why deploy was hung on stage.
+* [Use](https://github.com/mozilla/dxr/commit/3413ad4637149559584c34f21662364495dd4792) [more](https://github.com/mozilla/dxr/commit/b3ea40371c848bf1c8142d538a27be5db4484212) HTTPS during vagrant setup. (Thanks, April!)
+* Heroku looks excellent for my nightly Hello metrics job.
+* Designed id: and ref: filters with Peter.
+* Jenkins kicked off its first DXR indexing job. (fubar)
+
 ## Weekly Highlights
 
 ### DXR
@@ -23,7 +31,6 @@ Done Things
 * Got access to Heka code that computes the Loop dashboard numbers.
 * Figured out why participant counts differ between my state reconstruction and the logs.
 * Got access to Tokbox logs so I can drill in farther with Hello metrics. Next, one of…
-
 
 ## 2015-06-08
 * Help pelmers merge the big [permalink patch](https://github.com/mozilla/dxr/pull/419).
