@@ -4,6 +4,27 @@ To do
 Done Things
 ===========
 
+## Weekly Highlights
+
+### DXR
+* Mailed DXR users about 2.0 beta being up on staging. We've been getting good feedback ("Wow it's fast!") and minor bug reports.
+* Fubar started setting up Jenkins yesterday
+* Help pelmers merge the big [permalink patch](https://github.com/mozilla/dxr/pull/419).
+* Talk over [result-mixing](https://wiki.mozilla.org/DXR_Result_Mixing) mockups with pelmers.
+* Talk over design of id: and ref: filters with pelmers.
+* Review [title fix for AJAX searches](https://github.com/mozilla/dxr/pull/423).
+* Reviewed permalink PR again. r+ at last!
+* Reviewed [binary clickability](https://github.com/mozilla/dxr/pull/421) PR. r+
+* [Fixed](https://github.com/mozilla/dxr/commit/a88c4e57d9d22fa39212c3c7dc55148d19d44178) [HTML-escaping bug](https://bugzilla.mozilla.org/show_bug.cgi?id=1171154) on the es branch.
+
+### Hello
+* Put together [a histogram of furthest reached states](https://github.com/erikrose/hello_stats/blob/96a031c388786cbf49916a394d4639b83734372d/state_histogram.py) for Hello rooms that had 2 people in them simultaneously.
+* Shopped around for places to stick my Hello metrics script.
+* Got access to Heka code that computes the Loop dashboard numbers.
+* Figured out why participant counts differ between my state reconstruction and the logs.
+* Got access to Tokbox logs so I can drill in farther with Hello metrics. Next, one of…
+
+
 ## 2015-06-08
 * Help pelmers merge the big [permalink patch](https://github.com/mozilla/dxr/pull/419).
 * Talk over [result-mixing](https://wiki.mozilla.org/DXR_Result_Mixing) mockups with pelmers.
