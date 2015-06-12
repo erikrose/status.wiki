@@ -6,12 +6,14 @@ Done Things
 
 ## 2015-06-12
 * [Kicked around design for friendlier case-sensitive searching.](https://bugzilla.mozilla.org/show_bug.cgi?id=1174170#c3)
+* Helped phrawzty with git and Socorro ES cluster optimization.
 
 ## 2015-06-11
 * Port Hello progress metric to S3/JSON.
 * Help rhelmer speed up crash migration.
 * Sketch a mockup for DXR promoted results.
 * Reviewed PRs on [templating bugs](https://github.com/mozilla/dxr/pull/430) and [staging hg issues](https://github.com/mozilla/dxr/pull/429).
+* Suggested to rhelmer where the bottleneck for AWS Socorro data loading might be. Now it goes 3x as fast.
 
 ## 2015-06-09
 * Review [id: and ref: filters](https://github.com/mozilla/dxr/pull/428).
