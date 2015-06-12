@@ -4,10 +4,14 @@ To do
 Done Things
 ===========
 
+## 2015-06-12
+* [Kicked around design for friendlier case-sensitive searching.](https://bugzilla.mozilla.org/show_bug.cgi?id=1174170#c3)
+
 ## 2015-06-11
 * Port Hello progress metric to S3/JSON.
 * Help rhelmer speed up crash migration.
 * Sketch a mockup for DXR promoted results.
+* Reviewed PRs on [templating bugs](https://github.com/mozilla/dxr/pull/430) and [staging hg issues](https://github.com/mozilla/dxr/pull/429).
 
 ## 2015-06-09
 * Review [id: and ref: filters](https://github.com/mozilla/dxr/pull/428).
