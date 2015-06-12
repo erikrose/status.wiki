@@ -4,6 +4,10 @@ To do
 Done Things
 ===========
 
+## 2015-06-11
+* Port Hello progress metric to S3/JSON.
+* Help rhelmer speed up crash migration.
+
 ## 2015-06-09
 * Review [id: and ref: filters](https://github.com/mozilla/dxr/pull/428).
 * [Add logging to deploy script.](https://github.com/mozilla/dxr/commit/843fedeeb1e975d2f74c3bcd3e12e69bb81f94bc) We were wondering for a few minutes why deploy was hung on stage.
