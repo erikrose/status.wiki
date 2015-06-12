@@ -7,6 +7,7 @@ Done Things
 ## 2015-06-11
 * Port Hello progress metric to S3/JSON.
 * Help rhelmer speed up crash migration.
+* Sketch a mockup for DXR promoted results.
 
 ## 2015-06-09
 * Review [id: and ref: filters](https://github.com/mozilla/dxr/pull/428).
