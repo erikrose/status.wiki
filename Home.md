@@ -7,6 +7,8 @@ Done Things
 ## 2015-06-12
 * [Kicked around design for friendlier case-sensitive searching.](https://bugzilla.mozilla.org/show_bug.cgi?id=1174170#c3)
 * Helped phrawzty with git and Socorro ES cluster optimization.
+* Finish porting Hello full-room-progress metric to S3/JSON/Heroku. It's deployed and running nightly. Now to do the JS graph....
+* Questioned the value of promoted results in DXR.
 
 ## 2015-06-11
 * Port Hello progress metric to S3/JSON.
