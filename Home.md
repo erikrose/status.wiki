@@ -6,6 +6,7 @@ Done Things
 
 ## 2015-06-15
 * Review [previous_revisions fix](https://github.com/mozilla/dxr/pull/432).
+* [Audit ref and id choices.](https://github.com/mozilla/dxr/pull/428#issuecomment-112127949)
 
 ## 2015-06-12
 * [Kicked around design for friendlier case-sensitive searching.](https://bugzilla.mozilla.org/show_bug.cgi?id=1174170#c3)
