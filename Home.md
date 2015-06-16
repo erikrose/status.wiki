@@ -4,6 +4,9 @@ To do
 Done Things
 ===========
 
+## 2015-06-16
+* Review https://github.com/mozilla/dxr/pull/434/files.
+
 ## 2015-06-15
 * Review [previous_revisions fix](https://github.com/mozilla/dxr/pull/432).
 * [Audit ref and id choices.](https://github.com/mozilla/dxr/pull/428#issuecomment-112127949)
