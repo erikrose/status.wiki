@@ -10,7 +10,7 @@ Done Things
 * Nail down plans for initial [PipHashing](https://github.com/erikrose/peep/wiki/PipHashing) work.
 
 ## 2015-06-16
-* Review https://github.com/mozilla/dxr/pull/434/files.
+* Review [clang function arg extent fixes](https://github.com/mozilla/dxr/pull/434/).
 * Approve [a proof of concept](https://github.com/pelmers/dxr/commit/12b1889af2e018a58b6a0c5d45149278a9527a1c#diff-0f568a550b703c2b7eaf0be42f2e42d4) toward addressing our crazy VCS speed issue on stage.
 
 ## 2015-06-15
