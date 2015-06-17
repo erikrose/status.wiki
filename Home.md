@@ -7,6 +7,7 @@ Done Things
 ## 2015-06-17
 * Review [post-test examination](https://github.com/mozilla/dxr/pull/435/).
 * Review [deletion of non-AJAX search](https://github.com/mozilla/dxr/pull/422).
+* Review [VCS optimization](https://github.com/mozilla/dxr/pull/436) so pages will load on stage again.
 * Nail down plans for initial [PipHashing](https://github.com/erikrose/peep/wiki/PipHashing) work.
 
 ## 2015-06-16
