@@ -6,6 +6,7 @@ Done Things
 
 ## 2015-06-18
 * My Session Progress graph now exists at the bottom of [https://metrics.services.mozilla.com/loop-server-dashboard/](https://metrics.services.mozilla.com/loop-server-dashboard/). It's a start toward figuring out why our sessions go awry. Next comes digging into the failures.
+* File a [Jenkins reliability cry for help](https://bugzilla.mozilla.org/show_bug.cgi?id=1176065).
 
 ## 2015-06-17
 * Review [post-test examination](https://github.com/mozilla/dxr/pull/435/).
