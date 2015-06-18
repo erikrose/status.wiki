@@ -4,6 +4,9 @@ To do
 Done Things
 ===========
 
+## 2015-06-18
+* My Session Progress graph now exists at the bottom of [https://metrics.services.mozilla.com/loop-server-dashboard/](https://metrics.services.mozilla.com/loop-server-dashboard/). It's a start toward figuring out why our sessions go awry. Next comes digging into the failures.
+
 ## 2015-06-17
 * Review [post-test examination](https://github.com/mozilla/dxr/pull/435/).
 * Review [deletion of non-AJAX search](https://github.com/mozilla/dxr/pull/422).
