@@ -5,6 +5,7 @@ Done Things
 ===========
 
 ## 2015-06-19
+* Review [search mechanism unification](https://github.com/mozilla/dxr/pull/422) again.
 * Review [rust fixes](https://github.com/mozilla/dxr/pull/437).
 * Plan Whistler time.
 * Design path results with pelmers.
