@@ -4,6 +4,9 @@ To do
 Done Things
 ===========
 
+## 2015-06-29
+* Wrote up [a summary of my spam-fighting knowledge](https://github.com/mozilla/webdev/pull/16#issuecomment-116779724).
+
 ## 2015-06-19
 * Review [search mechanism unification](https://github.com/mozilla/dxr/pull/422) again.
 * Review [rust fixes](https://github.com/mozilla/dxr/pull/437).
