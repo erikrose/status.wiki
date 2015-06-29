@@ -8,6 +8,7 @@ Done Things
 * Wrote up [a summary of my spam-fighting knowledge](https://github.com/mozilla/webdev/pull/16#issuecomment-116779724).
 * Posted [recording of #mozwww DXR 2.0 session](https://vimeo.com/132137703).
 * Landed [direct-file searches](https://bugzilla.mozilla.org/show_bug.cgi?id=1171313).
+* Reviewed [path trailing slash fix](https://github.com/mozilla/dxr/pull/442).
 
 ## 2015-06-19
 * Review [search mechanism unification](https://github.com/mozilla/dxr/pull/422) again.
