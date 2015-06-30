@@ -4,6 +4,12 @@ To do
 Done Things
 ===========
 
+## 2015-06-30
+* Review [extra line breaks on copy-paste](https://github.com/mozilla/dxr/pull/444).
+* Review [harmless-error swallowing for VCS invocations](https://github.com/mozilla/dxr/pull/441).
+* Review [trailing slash tolerance for folder URLs](https://github.com/mozilla/dxr/pull/442).
+* [Let searches for qualified but argless functions work (bug 1171242).](https://github.com/mozilla/dxr/pull/445)
+
 ## 2015-06-29
 * Wrote up [a summary of my spam-fighting knowledge](https://github.com/mozilla/webdev/pull/16#issuecomment-116779724).
 * Posted [recording of #mozwww DXR 2.0 session](https://vimeo.com/132137703).
