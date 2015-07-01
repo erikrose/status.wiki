@@ -4,6 +4,10 @@ To do
 Done Things
 ===========
 
+## 2015-07-01
+* [Restore same-symbol highlighting.](https://github.com/mozilla/dxr/pull/449)
+* Refactor to make refs and regions [symmetric](https://github.com/mozilla/dxr/commit/55888117374aaf9399d14a59abd01cc5f593ec7a) and [encapsulated](https://github.com/mozilla/dxr/commit/95d6b8349d0cec68d0deb1f911e713fb178cae41).
+
 ## 2015-06-30
 * Review [extra line breaks on copy-paste](https://github.com/mozilla/dxr/pull/444).
 * Review [harmless-error swallowing for VCS invocations](https://github.com/mozilla/dxr/pull/441).
