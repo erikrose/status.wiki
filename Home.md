@@ -4,6 +4,12 @@ To do
 Done Things
 ===========
 
+## 2015-07-06
+* Intern midterm evaluations
+
+## 2015-07-02
+* Optimize indexing. Looks like url_for() is a hot spot, surprisingly. Work on moving that to request time, which should also shrink the index.
+
 ## 2015-07-01
 * [Restore same-symbol highlighting.](https://github.com/mozilla/dxr/pull/449)
 * Refactor to make refs and regions [symmetric](https://github.com/mozilla/dxr/commit/55888117374aaf9399d14a59abd01cc5f593ec7a) and [encapsulated](https://github.com/mozilla/dxr/commit/95d6b8349d0cec68d0deb1f911e713fb178cae41).
