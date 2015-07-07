@@ -6,6 +6,7 @@ Done Things
 
 ## 2015-07-06
 * Intern midterm evaluations
+* Got initial [new menu pipeline](https://github.com/mozilla/dxr/pull/453) going. This should substantially increase indexing speed and probably even cut the ES storage requirements.
 
 ## 2015-07-02
 * Optimize indexing. Looks like url_for() is a hot spot, surprisingly. Work on moving that to request time, which should also shrink the index.
