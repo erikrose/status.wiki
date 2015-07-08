@@ -4,6 +4,9 @@ To do
 Done Things
 ===========
 
+## 2015-07-07
+* Ported clang to new menu pipeline. Indexing is now 25% faster for moz-central, 50% faster for the Python 3.4 codebase. ES index is 400MB smaller.
+
 ## 2015-07-06
 * Intern midterm evaluations
 * Got initial [new menu pipeline](https://github.com/mozilla/dxr/pull/453) going. This should substantially increase indexing speed and probably even cut the ES storage requirements.
