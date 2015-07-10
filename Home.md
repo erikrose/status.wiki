@@ -4,6 +4,15 @@ To do
 Done Things
 ===========
 
+## 2015-07-09
+* Chase loop-client logs.
+* Orient Saptarshi on Hello arch.
+
+## 2015-07-08
+* Report on differences between Google Analytics counts of Hello sessions and mine (and Heka's).
+* Add browser and OS breakdown to Hello Kibana graphs.
+* Work with bobm to get good browser breakdown numbers from loop-client logs.
+
 ## 2015-07-07
 * Ported clang to new menu pipeline. Indexing is now 25% faster for moz-central, 50% faster for the Python 3.4 codebase. ES index is 400MB smaller.
 
