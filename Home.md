@@ -9,6 +9,7 @@ Done Things
 * Review [line break display fix](https://github.com/mozilla/dxr/pull/452).
 * Review [deep permalink fix](https://github.com/mozilla/dxr/pull/447).
 * Review [union_only filters](https://github.com/mozilla/dxr/pull/446).
+* Review [blame-link highlight tracking](https://github.com/mozilla/dxr/pull/448).
 
 ## 2015-07-09
 * Chase loop-client logs.
