@@ -6,6 +6,7 @@ Done Things
 
 ## 2015-07-14
 * Review [path promotion and highlighting patch](https://github.com/mozilla/dxr/pull/443) some more.
+* Review [filter unioning](https://github.com/mozilla/dxr/pull/446) again.
 
 ## 2015-07-13
 * Review big [path promotion and highlighting patch](https://github.com/mozilla/dxr/pull/443).
