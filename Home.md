@@ -4,6 +4,9 @@ To do
 Done Things
 ===========
 
+## 2015-07-13
+* Review big [path promotion and highlighting patch](https://github.com/mozilla/dxr/pull/443).
+
 ## 2015-07-10
 * Reply to Marr about DXR-on-pypy.
 * Review [line break display fix](https://github.com/mozilla/dxr/pull/452).
