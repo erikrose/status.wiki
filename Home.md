@@ -4,6 +4,10 @@ To do
 Done Things
 ===========
 
+## 2015-07-15
+* Review filter unioning again. r+
+* Think about what to do about [ES timeouts for very long lines](https://bugzilla.mozilla.org/show_bug.cgi?id=1183952).
+
 ## 2015-07-14
 * Review [path promotion and highlighting patch](https://github.com/mozilla/dxr/pull/443) some more.
 * Review [filter unioning](https://github.com/mozilla/dxr/pull/446) again.
