@@ -6,6 +6,13 @@ To do
 Done Things
 ===========
 
+## 2015-07-16
+* Hello stats:
+ * Filter out HTTP errors.
+ * Work around ES sorting bug.
+ * Filter out unsupported iPad browser which was falsely inflating our denominator and Join line.
+ * Implement timeout handling.
+
 ## 2015-07-15
 * Review filter unioning again. r+
 * Think about what to do about [ES timeouts for very long lines](https://bugzilla.mozilla.org/show_bug.cgi?id=1183952).
