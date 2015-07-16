@@ -9,6 +9,7 @@ Done Things
 ## 2015-07-15
 * Review filter unioning again. r+
 * Think about what to do about [ES timeouts for very long lines](https://bugzilla.mozilla.org/show_bug.cgi?id=1183952).
+* Get ahold of loop-client logs and finish user-agent breakdown so we can concentrate our efforts A/B testing "unsupported browser" pages.
 
 ## 2015-07-14
 * Review [path promotion and highlighting patch](https://github.com/mozilla/dxr/pull/443) some more.
