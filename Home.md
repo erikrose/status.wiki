@@ -7,11 +7,12 @@ Done Things
 ===========
 
 ## 2015-07-16
-* Hello stats:
+* Hello stats: all of these improvements make metrics more accurate and, happily, Hello look better.
  * Filter out HTTP errors.
  * Work around ES sorting bug.
  * Filter out unsupported iPad browser which was falsely inflating our denominator and Join line.
  * Implement timeout handling.
+* Design midnight-spanning algorithm.
 
 ## 2015-07-15
 * Review filter unioning again. r+
