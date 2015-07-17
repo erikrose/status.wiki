@@ -7,7 +7,7 @@ Done Things
 ===========
 
 ## 2015-07-16
-* Hello stats: all of these improvements make metrics more accurate and, happily, Hello look better.
+* Hello stats: hone metrics to make true errors stand out. Encouragingly, the more accurate I make them, the better our success rate.
  * Filter out HTTP errors.
  * Work around ES sorting bug.
  * Filter out unsupported iPad browser which was falsely inflating our denominator and Join line.
