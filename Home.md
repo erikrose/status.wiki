@@ -6,6 +6,9 @@ To do
 Done Things
 ===========
 
+## 2015-07-17
+* Try to [smother the Case Sensitive checkbox in its nest](https://bugzilla.mozilla.org/show_bug.cgi?id=1184747#c2).
+
 ## 2015-07-16
 * Hello stats: hone metrics to make true errors stand out. Encouragingly, the more accurate I make them, the better our success rate.
  * Filter out HTTP errors.
