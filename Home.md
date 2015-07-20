@@ -6,6 +6,10 @@ To do
 Done Things
 ===========
 
+## 2015-07-20
+* Review new_one's end-of-internship talk outline.
+* Refactor rust plugin's menu module for 25% speed boost refactoring.
+
 ## 2015-07-17
 * Try to [smother the Case Sensitive checkbox in its nest](https://bugzilla.mozilla.org/show_bug.cgi?id=1184747#c2).
 * Review [XPIDL plugin](https://github.com/mozilla/dxr/pull/456).
