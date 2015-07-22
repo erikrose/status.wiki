@@ -7,6 +7,7 @@ Done Things
 ===========
 ## 2015-07-22
 * Finish [porting rust's menu module to menu makers](https://github.com/mozilla/dxr/pull/453/), for a 25-50% clang indexing speed boost.
+* Move description of session computation [to the wiki](https://wiki.mozilla.org/Loop/Session).
 
 ## 2015-07-21
 * More porting rust's menu module to menu makers
