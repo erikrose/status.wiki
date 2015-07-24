@@ -5,9 +5,14 @@ To do
 
 Done Things
 ===========
+## 2015-07-23
+* Hello meetings galore. Help dmose figure out [whether our new telemetry is inaccurate](https://bugzilla.mozilla.org/show_bug.cgi?id=1182031#c14). With Standard8, hashed out useful engineering metrics for the near future, talked about possible uses for the new exception logging, and picked his brain about corner cases and likely sources of failures.
+* Finish sketch of Hello Session-Progress algo that groks midnight-spanning sessions. That's the last source of metrics inaccuracy I know about.
+
 ## 2015-07-22
 * Finish [porting rust's menu module to menu makers](https://github.com/mozilla/dxr/pull/453/), for a 25-50% clang indexing speed boost.
 * Move description of session computation [to the wiki](https://wiki.mozilla.org/Loop/Session).
+* Begin sketch of Hello Session-Progress algo that groks midnight-spanning sessions.
 
 ## 2015-07-21
 * More porting rust's menu module to menu makers
