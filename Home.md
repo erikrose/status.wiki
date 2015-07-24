@@ -1,7 +1,6 @@
 To do
 =====
 
-* Truncate crazy-long lines so ES doesn't time out: https://bugzilla.mozilla.org/show_bug.cgi?id=1183952
 
 Done Things
 ===========
