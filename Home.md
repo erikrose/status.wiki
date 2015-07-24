@@ -1,9 +1,14 @@
 To do
 =====
 
-
 Done Things
 ===========
+
+## 2015-07-24
+* Help fubar track down ES timeouts in stage. Bigdesk works these days, but it doesn't track shards and doesn't help me find the active nodes. No luck with Kopf or paramedic or elastichq.
+* Pretty up Hello Session-Progress midnight algo.
+* Review [https://github.com/mozilla/dxr/pull/455](infinite scroll fix).
+
 ## 2015-07-23
 * Hello meetings galore. Help dmose figure out [whether our new telemetry is inaccurate](https://bugzilla.mozilla.org/show_bug.cgi?id=1182031#c14). With Standard8, hashed out useful engineering metrics for the near future, talked about possible uses for the new exception logging, and picked his brain about corner cases and likely sources of failures.
 * Finish sketch of Hello Session-Progress algo that groks midnight-spanning sessions. That's the last source of metrics inaccuracy I know about.
