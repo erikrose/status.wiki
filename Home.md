@@ -4,6 +4,9 @@ To do
 Done Things
 ===========
 
+## 2015-07-27
+* [Chase a particular Hello bug through the logs.](https://bugzilla.mozilla.org/show_bug.cgi?id=1149097#c6)
+
 ## 2015-07-24
 * Help fubar track down ES timeouts in stage. Bigdesk works these days, but it doesn't track shards and doesn't help me find the active nodes. No luck with Kopf or paramedic or elastichq.
 * Pretty up Hello Session-Progress midnight algo.
