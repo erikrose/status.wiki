@@ -9,12 +9,12 @@ Done Things
 * Reviews
  * Review [path promotion and highlighting patch](https://github.com/mozilla/dxr/pull/443) some more.
  * Review [filter unioning](https://github.com/mozilla/dxr/pull/446) again.
- * Troubleshoot [ES timeouts for very long lines](https://bugzilla.mozilla.org/show_bug.cgi?id=1183952). Simply ignoring 1 ridiculous file did the trick.
  * Review [XPIDL plugin](https://github.com/mozilla/dxr/pull/456).
  * Review [https://github.com/mozilla/dxr/pull/455](infinite scroll fix).
  * Review [symlink handling](https://github.com/mozilla/dxr/pull/458).
  * Review [promoted results](https://github.com/mozilla/dxr/pull/443) again.
  * Review [https://github.com/mozilla/dxr/pull/455](infinite scroll fix).
+* Troubleshoot [ES timeouts for very long lines](https://bugzilla.mozilla.org/show_bug.cgi?id=1183952). Simply ignoring 1 ridiculous file did the trick.
 * Refactor rust plugin's menu module for 25% speed boost refactoring.
 * Coach new_one on his upcoming presentation.
 
