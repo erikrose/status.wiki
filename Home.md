@@ -4,6 +4,30 @@ To do
 Done Things
 ===========
 
+## Highlights since 2015-07-14
+### DXR
+* Reviews
+ * Review [path promotion and highlighting patch](https://github.com/mozilla/dxr/pull/443) some more.
+ * Review [filter unioning](https://github.com/mozilla/dxr/pull/446) again.
+ * Troubleshoot [ES timeouts for very long lines](https://bugzilla.mozilla.org/show_bug.cgi?id=1183952). Simply ignoring 1 ridiculous file did the trick.
+ * Review [XPIDL plugin](https://github.com/mozilla/dxr/pull/456).
+ * Review [https://github.com/mozilla/dxr/pull/455](infinite scroll fix).
+* Refactor rust plugin's menu module for 25% speed boost refactoring.
+* Coach new_one on his upcoming presentation.
+* Review [symlink handling](https://github.com/mozilla/dxr/pull/458).
+* Review [promoted results](https://github.com/mozilla/dxr/pull/443) again.
+* Review [https://github.com/mozilla/dxr/pull/455](infinite scroll fix).
+
+### Hello
+* Hello stats: hone metrics to make true errors stand out. Encouragingly, the more accurate I make them, the better our success rate.
+ * Filter out HTTP errors.
+ * Work around ES sorting bug.
+ * Filter out unsupported iPad browser which was falsely inflating our denominator and Join line.
+ * Implement timeout handling.
+* Design Hello Session-Progress algo that groks midnight-spanning sessions. That's the last source of metrics inaccuracy I know about.
+* Help dmose figure out [whether our new telemetry is inaccurate](https://bugzilla.mozilla.org/show_bug.cgi?id=1182031#c14). With Standard8, hashed out useful engineering metrics for the near future, talked about possible uses for the new exception logging, and picked his brain about corner cases and likely sources of failures.
+* [Chase a suspected-serious Hello bug through the logs.](https://bugzilla.mozilla.org/show_bug.cgi?id=1149097#c6)
+
 ## 2015-07-27
 * [Chase a particular Hello bug through the logs.](https://bugzilla.mozilla.org/show_bug.cgi?id=1149097#c6)
 * Review [promoted results](https://github.com/mozilla/dxr/pull/443) again.
@@ -54,6 +78,8 @@ Done Things
 * Submit Q3 goals.
 * Offer metrics help to Shell for PL review.
 * Book intern spin-down travel.
+
+
 
 ## 2015-07-13
 * Review big [path promotion and highlighting patch](https://github.com/mozilla/dxr/pull/443).
