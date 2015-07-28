@@ -4,6 +4,9 @@ To do
 Done Things
 ===========
 
+## 2015-07-28
+* Review [path promotion and highlighting patch](https://github.com/mozilla/dxr/pull/443) again.
+
 ## Highlights since 2015-07-14
 ### DXR
 * Reviews
