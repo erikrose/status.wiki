@@ -6,6 +6,7 @@ Done Things
 
 ## 2015-07-30
 * Finish reviewing [XPIDL support](https://github.com/mozilla/dxr/pull/456).
+* Review [symlink support](https://github.com/mozilla/dxr/pull/458).
 
 ## 2015-07-28
 * Review [path promotion and highlighting patch](https://github.com/mozilla/dxr/pull/443) again.
