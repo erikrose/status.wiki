@@ -4,6 +4,9 @@ To do
 Done Things
 ===========
 
+## 2015-07-30
+* Finish reviewing [XPIDL support](https://github.com/mozilla/dxr/pull/456).
+
 ## 2015-07-28
 * Review [path promotion and highlighting patch](https://github.com/mozilla/dxr/pull/443) again.
 * Add [a per-tree es_shards option](https://github.com/mozilla/dxr/commit/52d4ac144ed90182591bf752834a2921a30191dc) to see if that fixes our stage timeouts.
