@@ -6,6 +6,7 @@ Done Things
 
 ## 2015-08-03
 * Review [per-tree es_index option](https://github.com/mozilla/dxr/pull/462).
+* Review [symlink handling](https://github.com/mozilla/dxr/pull/458).
 
 ## 2015-07-31
 * Work on simplifying new menu system, turning MenuMakers into Ref subclasses.
