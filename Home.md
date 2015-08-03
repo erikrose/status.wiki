@@ -9,6 +9,7 @@ Done Things
 * Review [symlink handling](https://github.com/mozilla/dxr/pull/458).
 * Review [hglib upgrade](https://github.com/mozilla/dxr/pull/461).
 * Merge ES branch to master!!!
+* Troubleshoot deployment with fubar.
 
 ## 2015-07-31
 * Work on simplifying new menu system, turning MenuMakers into Ref subclasses.
