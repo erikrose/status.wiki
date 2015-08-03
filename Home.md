@@ -4,6 +4,12 @@ To do
 Done Things
 ===========
 
+## 2015-08-03
+* Review [per-tree es_index option](https://github.com/mozilla/dxr/pull/462).
+
+## 2015-07-31
+* Work on simplifying new menu system, turning MenuMakers into Ref subclasses.
+
 ## 2015-07-30
 * Finish reviewing [XPIDL support](https://github.com/mozilla/dxr/pull/456).
 * Review [symlink support](https://github.com/mozilla/dxr/pull/458).
