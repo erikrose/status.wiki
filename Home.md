@@ -4,6 +4,10 @@ To do
 Done Things
 ===========
 
+## 2015-08-04
+* Troubleshoot deployment some more. Jenkins isn't noticing new commits for some reason.
+* Vet Hello Session Progress security with ulfr.
+
 ## Weekly Highlights
 * Merge ES branch to master!!!
 * Troubleshoot deployment with fubar.
