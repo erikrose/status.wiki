@@ -10,6 +10,7 @@ Done Things
 * Review [hglib upgrade](https://github.com/mozilla/dxr/pull/461).
 * Merge ES branch to master!!!
 * Troubleshoot deployment with fubar.
+* Finish _refs_from_view() replacement sketch (should-work) and write the first clang Ref subclass.
 
 ## 2015-07-31
 * Work on simplifying new menu system, turning MenuMakers into Ref subclasses.
