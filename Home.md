@@ -4,6 +4,17 @@ To do
 Done Things
 ===========
 
+## Weekly Highlights
+* Merge ES branch to master!!!
+* Troubleshoot deployment with fubar.
+* Review [per-tree es_index option](https://github.com/mozilla/dxr/pull/462).
+* Review [symlink handling](https://github.com/mozilla/dxr/pull/458).
+* Review [hglib upgrade](https://github.com/mozilla/dxr/pull/461).
+* Review [promoted paths](https://github.com/mozilla/dxr/pull/443) again.
+* Finish reviewing [XPIDL support](https://github.com/mozilla/dxr/pull/456).
+* Add [a per-tree es_shards option](https://github.com/mozilla/dxr/commit/52d4ac144ed90182591bf752834a2921a30191dc) to see if that fixes our stage timeouts. It does!
+* Simplify design of new menu system, turning MenuMakers into Ref subclasses.
+
 ## 2015-08-03
 * Review [per-tree es_index option](https://github.com/mozilla/dxr/pull/462).
 * Review [symlink handling](https://github.com/mozilla/dxr/pull/458).
