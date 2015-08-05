@@ -7,7 +7,7 @@ Done Things
 ## 2015-08-04
 * Troubleshoot deployment some more. Jenkins isn't noticing new commits for some reason.
 * Vet Hello Session Progress security with ulfr.
-* Get clang-plugin Refs to a should-work state. This is toward out 25-50% indexing speedup.
+* Get clang-plugin Refs to a should-work state. This is toward our 25-50% indexing speedup.
 
 ## Weekly Highlights
 * Merge ES branch to master!!!
