@@ -4,6 +4,10 @@ To do
 Done Things
 ===========
 
+## 2015-08-05
+* Get clang-pluginRefs to a does-work state.
+* Review [spurious q= requests again](https://github.com/mozilla/dxr/pull/455).
+
 ## 2015-08-04
 * Troubleshoot deployment some more. Jenkins isn't noticing new commits for some reason. Fixed: bad branch identifier (don't believe the docs). Also discover that the ZLB was caching Jenkins API responses, feeding the deploy script a stale idea of where the tip is.
 * Vet Hello Session Progress security with ulfr.
