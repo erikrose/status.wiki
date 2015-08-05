@@ -5,7 +5,7 @@ Done Things
 ===========
 
 ## 2015-08-05
-* Get clang-pluginRefs to a does-work state.
+* Get clang-plugin Refs to a does-work state.
 * Review [spurious q= requests again](https://github.com/mozilla/dxr/pull/455).
 
 ## 2015-08-04
