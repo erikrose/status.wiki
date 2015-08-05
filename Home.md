@@ -5,7 +5,7 @@ Done Things
 ===========
 
 ## 2015-08-04
-* Troubleshoot deployment some more. Jenkins isn't noticing new commits for some reason.
+* Troubleshoot deployment some more. Jenkins isn't noticing new commits for some reason. Fixed: bad branch identifier (don't believe the docs). Also discover that the ZLB was caching Jenkins API responses, feeding the deploy script a stale idea of where the tip is.
 * Vet Hello Session Progress security with ulfr.
 * Get clang-plugin Refs to a should-work state. This is toward our 25-50% indexing speedup.
 
