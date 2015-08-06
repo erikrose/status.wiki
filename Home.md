@@ -7,7 +7,7 @@ Done Things
 ## 2015-08-05
 * Get clang-plugin Refs to a does-work state.
 * Review [spurious q= requests again](https://github.com/mozilla/dxr/pull/455).
-* r+ [path promotion[(https://github.com/mozilla/dxr/pull/443).
+* r+ [path promotion](https://github.com/mozilla/dxr/pull/443).
 * DXR 2.0 is in production!
 * Get Hello midnight-spanning algo to a should-work state.
 
