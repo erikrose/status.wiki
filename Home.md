@@ -2,14 +2,15 @@ To do
 =====
 
 * Measure Hello session durations, doing successful and failing ones separately.
-* Review search result truncation.
 * Enable Session Progress cron job.
+* Finish menu optimization refactor so new_one's PRs are unblocked.
 
 Done Things
 ===========
 
 ## 2015-08-06
 * Update Session Progress graph with new midnight-spanning algo numbers, manually.
+* Review search result truncation. Let's see if we can fix it with markup and CSS changes.
 
 ## 2015-08-05
 * Get clang-plugin Refs to a does-work state.
