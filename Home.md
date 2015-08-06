@@ -1,6 +1,10 @@
 To do
 =====
 
+* Measure Hello session durations, doing successful and failing ones separately.
+* Review search result truncation.
+* Enable Session Progress cron job.
+
 Done Things
 ===========
 
