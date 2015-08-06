@@ -11,6 +11,7 @@ Done Things
 ## 2015-08-06
 * Update Session Progress graph with new midnight-spanning algo numbers, manually.
 * Review search result truncation. Let's see if we can fix it with markup and CSS changes.
+* Approve https://github.com/mozilla/dxr/pull/455.
 
 ## 2015-08-05
 * Get clang-plugin Refs to a does-work state.
