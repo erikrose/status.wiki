@@ -9,6 +9,7 @@ Done Things
 * Review [spurious q= requests again](https://github.com/mozilla/dxr/pull/455).
 * r+ [path promotion[(https://github.com/mozilla/dxr/pull/443).
 * DXR 2.0 is in production!
+* Get Hello midnight-spanning algo to a should-work state.
 
 ## 2015-08-04
 * Troubleshoot deployment some more. Jenkins isn't noticing new commits for some reason. Fixed: bad branch identifier (don't believe the docs). Also discover that the ZLB was caching Jenkins API responses, feeding the deploy script a stale idea of where the tip is.
