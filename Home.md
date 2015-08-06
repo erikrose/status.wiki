@@ -8,6 +8,9 @@ To do
 Done Things
 ===========
 
+## 2015-08-06
+* Update Session Progress graph with new midnight-spanning algo numbers, manually.
+
 ## 2015-08-05
 * Get clang-plugin Refs to a does-work state.
 * Review [spurious q= requests again](https://github.com/mozilla/dxr/pull/455).
