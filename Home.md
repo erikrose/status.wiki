@@ -8,6 +8,12 @@ To do
 Done Things
 ===========
 
+## 2015-08-07
+* Do a couple of counts of mobile success rate for FF39 and 40 to (in)validate Gareth's GA numbers. Everything looks fine from the server end.
+* Review XPIDL support one more time. Landed!
+* Review [additional menu items for Python](https://github.com/mozilla/dxr/pull/459).
+* Write DXR 2.0 lightning talk for Monday.
+
 ## 2015-08-06
 * Update Session Progress graph with new midnight-spanning algo numbers, manually.
 * Review search result truncation. Let's see if we can fix it with markup and CSS changes.
