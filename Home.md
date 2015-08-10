@@ -12,6 +12,13 @@ To do
 Done Things
 ===========
 
+## 2015-08-10
+* Finish and give DXR lightning talk.
+* Update https://wiki.mozilla.org/Loop/Session and reply to Dan about session division algos.
+
+## 2015-08-09
+* Prep DXR lightning talk for Monday meeting.
+
 ## 2015-08-07
 * Do a couple of counts of mobile success rate for FF39 and 40 to (in)validate Gareth's GA numbers. Everything looks fine from the server end.
 * Review XPIDL support one more time. Landed!
