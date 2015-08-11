@@ -14,6 +14,7 @@ Done Things
 
 ## 2015-08-11
 * Fix [Python plugin unicode error](https://bugzilla.mozilla.org/show_bug.cgi?id=1193286) that was blocking indexing m-c and c-c.
+* Fix [double permalink bug](https://github.com/mozilla/dxr/pull/464).
 
 ## 2015-08-10
 * Finish and give DXR lightning talk.
