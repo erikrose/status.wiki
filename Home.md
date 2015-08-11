@@ -4,7 +4,6 @@ To do
 * Measure Hello session durations, doing successful and failing ones separately.
 * Enable Session Progress cron job.
 * Fix slow -path FILE queries.
-* Fix dupe Permalinks.
 * Direct search should favor real files over symlinks.
 * Add overrides/overridden back to context menus.
 * Finish menu optimization refactor so new_one's PRs are unblocked.
