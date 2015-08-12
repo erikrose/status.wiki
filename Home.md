@@ -2,7 +2,6 @@ To do
 =====
 
 * Measure Hello session durations, doing successful and failing ones separately.
-* Enable Session Progress cron job.
 * Fix slow -path FILE queries.
 * Direct search should favor real files over symlinks.
 * Add overrides/overridden back to context menus.
@@ -13,6 +12,9 @@ Done Things
 
 ## 2015-08-12
 * Take a 2nd swing at the double-permalink bug. The new fix changes less, is tested, and doesn't change the format version.
+* Take a look at [broken macro hovers](https://bugzilla.mozilla.org/show_bug.cgi?id=1193808).
+* Rig Jenkins to slide a "passed" branch along so we can trigger Docker builds off it.
+* Get Session Progress graph rigged up to midnight-spanning state bucket, and re-enable cron job.
 
 ## 2015-08-11
 * Fix [Python plugin unicode error](https://bugzilla.mozilla.org/show_bug.cgi?id=1193286) that was blocking indexing m-c and c-c.
