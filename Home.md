@@ -11,6 +11,9 @@ To do
 Done Things
 ===========
 
+## 2015-08-12
+* Take a 2nd swing at the double-permalink bug. The new fix changes less, is tested, and doesn't change the format version.
+
 ## 2015-08-11
 * Fix [Python plugin unicode error](https://bugzilla.mozilla.org/show_bug.cgi?id=1193286) that was blocking indexing m-c and c-c.
 * Fix [double permalink bug](https://github.com/mozilla/dxr/pull/464).
