@@ -13,7 +13,7 @@ Done Things
 ## 2015-08-12
 * Take a 2nd swing at the double-permalink bug. The new fix changes less, is tested, and doesn't change the format version.
 * Take a look at [broken macro hovers](https://bugzilla.mozilla.org/show_bug.cgi?id=1193808).
-* Rig Jenkins to slide a "passed" branch along so we can trigger Docker builds off it.
+* Rig Jenkins to slide a "passed" branch along so we can trigger Docker builds off it. This turned out not to be a great approach, as there was no good way to get secrets onto Jenkins that couldn't be straightforwardly read out by anybody who owns a job (or with LDAP creds?).
 * Get Session Progress graph rigged up to midnight-spanning state bucket, and re-enable cron job.
 
 ## 2015-08-11
