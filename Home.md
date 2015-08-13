@@ -10,6 +10,10 @@ To do
 Done Things
 ===========
 
+## 2015-08-13
+* Did preliminary measurements of how long a Hello tryst needs to exist for it to reach bidirectional communication. 90% make it in <8s, 99% in <30s.
+* Filed 2016 intern request.
+
 ## 2015-08-12
 * Take a 2nd swing at the double-permalink bug. The new fix changes less, is tested, and doesn't change the format version.
 * Take a look at [broken macro hovers](https://bugzilla.mozilla.org/show_bug.cgi?id=1193808).
