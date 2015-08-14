@@ -13,6 +13,7 @@ Done Things
 ## 2015-08-14
 * Chased down the Tokbox graph breakage to some files Tokbox is no longer remembering to upload.
 * Work on getting a more accurate measurement of the duration of Hello failures.
+* Gave feedback on [rust menu refactor](https://github.com/pelmers/dxr/commit/f40952d8ec25b585709fe62b77efa6d5e14a242c#diff-4be1ff386dc72e4704861aeb5cbe9b81R121).
 
 ## 2015-08-13
 * Did preliminary measurements of how long a Hello tryst needs to exist for it to reach bidirectional communication. 90% make it in <8s, 99% in <30s.
