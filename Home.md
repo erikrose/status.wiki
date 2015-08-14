@@ -10,6 +10,10 @@ To do
 Done Things
 ===========
 
+## 2015-08-14
+* Chased down the Tokbox graph breakage to some files Tokbox is no longer remembering to upload.
+* Work on getting a more accurate measurement of the duration of Hello failures.
+
 ## 2015-08-13
 * Did preliminary measurements of how long a Hello tryst needs to exist for it to reach bidirectional communication. 90% make it in <8s, 99% in <30s.
 * Filed 2016 intern request.
