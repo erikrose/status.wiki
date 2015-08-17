@@ -10,6 +10,9 @@ To do
 Done Things
 ===========
 
+## 2015-08-17
+* Review [PR porting Rust to new menu infra](https://github.com/erikrose/dxr/pull/2). Close it, and move the whole effort to a new integration branch. Fix urllib bug on the new branch, and start porting my left-behind refactorings to it.
+
 ## 2015-08-14
 * Chased down the Tokbox graph breakage to some files Tokbox is no longer remembering to upload.
 * Work on getting a more accurate measurement of the duration of Hello failures.
