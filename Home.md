@@ -12,6 +12,7 @@ Done Things
 
 ## 2015-08-18
 * Chase [broken C++ indexing in DXR and 3 dupes](https://bugzilla.mozilla.org/show_bug.cgi?id=1194273). We suspect it was due to the lack of `make clean` in our new build process. Yep! Fixed.
+* [Fix TypeError](https://github.com/mozilla/dxr/commit/4ae7a42e4c0d3492bd4f7b2e0fd512749a5f6fed) in config error message reporter.
 
 ## 2015-08-17
 * Review [PR porting Rust to new menu infra](https://github.com/erikrose/dxr/pull/2). Close it, and move the whole effort to a new integration branch. Fix urllib bug on the new branch, and start porting my left-behind refactorings to it.
