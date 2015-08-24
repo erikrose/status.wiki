@@ -10,6 +10,9 @@ To do
 Done Things
 ===========
 
+## 2015-08-24
+* [Bug](https://bugzilla.mozilla.org/show_bug.cgi?id=938222#c20) [gardening](https://bugzilla.mozilla.org/show_bug.cgi?id=1196917) [etc.](https://bugzilla.mozilla.org/show_bug.cgi?id=1197839) [etc.](https://bugzilla.mozilla.org/show_bug.cgi?id=1109011)
+
 ## 2015-08-18
 * Chase [broken C++ indexing in DXR and 3 dupes](https://bugzilla.mozilla.org/show_bug.cgi?id=1194273). We suspect it was due to the lack of `make clean` in our new build process. Yep! Fixed.
 * [Fix TypeError](https://github.com/mozilla/dxr/commit/4ae7a42e4c0d3492bd4f7b2e0fd512749a5f6fed) in config error message reporter.
