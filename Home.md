@@ -12,6 +12,7 @@ Done Things
 
 ## 2015-08-24
 * [Bug](https://bugzilla.mozilla.org/show_bug.cgi?id=938222#c20) [gardening](https://bugzilla.mozilla.org/show_bug.cgi?id=1196917) [etc.](https://bugzilla.mozilla.org/show_bug.cgi?id=1197839) [etc.](https://bugzilla.mozilla.org/show_bug.cgi?id=1109011)
+* With abr, decided to break down how many of Hello session failures are due to apparent client crashes. Within that, an OS split would test the hypothesis that Windows drivers are to blame.
 
 ## 2015-08-18
 * Chase [broken C++ indexing in DXR and 3 dupes](https://bugzilla.mozilla.org/show_bug.cgi?id=1194273). We suspect it was due to the lack of `make clean` in our new build process. Yep! Fixed.
