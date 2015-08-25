@@ -10,6 +10,26 @@ To do
 Done Things
 ===========
 
+## Weekly Highlights
+### DXR
+* Iron out post-go-live kinks in DXR 2.0
+ * Fix [Python plugin unicode error](https://bugzilla.mozilla.org/show_bug.cgi?id=1193286) that was blocking indexing m-c and c-c.
+ * Fix [double permalink bug](https://github.com/mozilla/dxr/pull/464).
+ * Try to rig Jenkins to slide a "passed" branch along so we can trigger Docker builds off it. This turned out not to be a great approach, as there was no good way to get secrets onto Jenkins that couldn't be straightforwardly read out by anybody who owns a job (or with LDAP creds?). We'll probably switch back to dockerhub (from quay), which has a more diverse selection of triggers.
+ * Chase [broken C++ indexing in DXR and 3 dupes](https://bugzilla.mozilla.org/show_bug.cgi?id=1194273). We suspect it was due to the lack of `make clean` in our new build process. Yep! Fixed. So now rust, moz-central, and comm-central analyze properly.
+* Gave feedback on [rust menu refactor](https://github.com/pelmers/dxr/commit/f40952d8ec25b585709fe62b77efa6d5e14a242c#diff-4be1ff386dc72e4704861aeb5cbe9b81R121).
+* [Fix TypeError](https://github.com/mozilla/dxr/commit/4ae7a42e4c0d3492bd4f7b2e0fd512749a5f6fed) in config error message reporter.
+
+### Hello
+* Get Session Progress graph rigged up to midnight-spanning state bucket, and re-enable cron job.
+* Did preliminary measurements of how long a Hello tryst needs to exist for it to reach bidirectional communication. 90% make it in <8s, 99% in <30s.
+* Chased down the Tokbox graph breakage to some files Tokbox is no longer remembering to upload.
+* Work on getting a more accurate measurement of the duration of Hello failures.
+* With abr, decided to break down how many of Hello session failures are due to apparent client crashes. Within that, an OS split would test the hypothesis that Windows drivers are to blame.
+
+### Other
+* Filed 2016 intern request.
+
 ## 2015-08-24
 * [Bug](https://bugzilla.mozilla.org/show_bug.cgi?id=938222#c20) [gardening](https://bugzilla.mozilla.org/show_bug.cgi?id=1196917) [etc.](https://bugzilla.mozilla.org/show_bug.cgi?id=1197839) [etc.](https://bugzilla.mozilla.org/show_bug.cgi?id=1109011)
 * With abr, decided to break down how many of Hello session failures are due to apparent client crashes. Within that, an OS split would test the hypothesis that Windows drivers are to blame.
@@ -40,6 +60,8 @@ Done Things
 ## 2015-08-11
 * Fix [Python plugin unicode error](https://bugzilla.mozilla.org/show_bug.cgi?id=1193286) that was blocking indexing m-c and c-c.
 * Fix [double permalink bug](https://github.com/mozilla/dxr/pull/464).
+
+
 
 ## 2015-08-10
 * Finish and give DXR lightning talk.
