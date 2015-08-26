@@ -10,6 +10,9 @@ To do
 Done Things
 ===========
 
+## 2015-08-25
+* Get optimize-refs branch ready to merge. Start benching it. Run into OOM killer killing ES.
+
 ## Weekly Highlights
 ### DXR
 * Iron out post-go-live kinks in DXR 2.0.
