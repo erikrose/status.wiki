@@ -10,10 +10,12 @@ To do
 Done Things
 ===========
 
-## 2015-08-25
-* Get optimize-refs branch ready to merge. Start benching it. Run into OOM killer killing ES. Get through an index of optimize-refs. Index is 14GB. Why is it huge? Is master huge now too, perhaps due to indexing generated files now? It crashes when I try to index.
+## 2015-08-26
 * Help Osmose with learning functional programming and writing up his intern job description.
 * Hello metrics: explicit timeout capturing, crash detection
+
+## 2015-08-25
+* Get optimize-refs branch ready to merge. Start benching it. Run into OOM killer killing ES. Get through an index of optimize-refs. Index is 14GB. Why is it huge? Is master huge now too, perhaps due to indexing generated files now? It crashes when I try to index.
 
 ## Weekly Highlights
 ### DXR
