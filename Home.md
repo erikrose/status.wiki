@@ -1,18 +1,20 @@
 To do
 =====
 
-* Measure Hello session durations, doing successful and failing ones separately.
 * Fix slow -path FILE queries.
 * Direct search should favor real files over symlinks.
 * Add overrides/overridden back to context menus.
-* Finish menu optimization refactor so new_one's PRs are unblocked.
 
 Done Things
 ===========
 
+## 2015-08-28
+* Write up Hello crash-analysis results.
+* Figure out what was wrong with my copy of DXR master (urllink package was hanging around from branch). Index moz-central to compare index size with optimize-refs before merging.
+
 ## 2015-08-26
 * Help Osmose with learning functional programming and writing up his intern job description.
-* Hello metrics: explicit and non-tryst timeout capturing, double-Join crash detection. Trying to see how many of our Hello failures are caused by client crashes and whether those are disproportionately Windows.
+* Hello metrics: explicit and non-tryst timeout capturing, double-Join crash detection. Trying to see how many of our Hello failures are caused by client crashes and whether those are disproportionately Windows. Start working on loading them into a local DB for crosscuts on clicker, browser, and version.
 
 ## 2015-08-25
 * Get optimize-refs branch ready to merge. Start benching it. Run into OOM killer killing ES. Get through an index of optimize-refs. Index is 14GB. Why is it huge? Is master huge now too, perhaps due to indexing generated files now? It crashes when I try to index.
