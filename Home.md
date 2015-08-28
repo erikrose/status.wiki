@@ -11,6 +11,7 @@ Done Things
 ## 2015-08-28
 * Write up Hello crash-analysis results.
 * Figure out what was wrong with my copy of DXR master (urllink package was hanging around from branch). Index moz-central to compare index size with optimize-refs before merging.
+* Help Peterbe understand ES flush() and refresh() and best-practice testing patterns.
 
 ## 2015-08-26
 * Help Osmose with learning functional programming and writing up his intern job description.
