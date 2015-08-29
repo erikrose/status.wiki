@@ -13,6 +13,7 @@ Done Things
 * Figure out what was wrong with my copy of DXR master (urllink package was hanging around from branch). Index moz-central to compare index size with optimize-refs before merging.
 * Help Peterbe understand ES flush() and refresh() and best-practice testing patterns.
 * Review [offset querystring param fix](https://github.com/mozilla/dxr/pull/466/).
+* Rewrite DXR makefile so it's not terrible anymore. Keeps track of npm install calls. One "make" does all. We can get rid of Grunt and maybe 30MB of node libs.
 
 ## 2015-08-26
 * Help Osmose with learning functional programming and writing up his intern job description.
