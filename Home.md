@@ -12,6 +12,7 @@ Done Things
 * Mused about having DXR's build farm read travis.yml files.
 * Got [better-makefile branch](https://github.com/mozilla/dxr/pull/467) working and merged.
 * Merged optimize-refs branch, taking 25 minutes off moz-central builds (and the rest).
+* Start looking into cachebusting to solve our JS deployment woes. webassets is nice and simple. webpack is the way the wind is blowing, but it's complicated.
 
 ## 2015-08-29
 * Got rid of Grunt, taking our node footprint from 30MB to 5MB. Upgraded nunjucks to 2.0. Upgraded npm-lockdown to 0.0.6.
