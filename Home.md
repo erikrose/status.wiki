@@ -8,6 +8,13 @@ To do
 Done Things
 ===========
 
+## 2015-08-31
+* Mused about having DXR's build farm read travis.yml files.
+* Got [better-makefile branch](https://github.com/mozilla/dxr/pull/467) working and merged.
+
+## 2015-08-29
+* Got rid of Grunt, taking our node footprint from 30MB to 5MB. Upgraded nunjucks to 2.0. Upgraded npm-lockdown to 0.0.6.
+
 ## 2015-08-28
 * Write up Hello crash-analysis results.
 * Figure out what was wrong with my copy of DXR master (urllink package was hanging around from branch). Index moz-central to compare index size with optimize-refs before merging.
