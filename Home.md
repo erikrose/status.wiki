@@ -8,6 +8,25 @@ To do
 Done Things
 ===========
 
+## Weekly Highlights
+### DXR
+* Indexing is now 20% faster, and context menu machinery is rerwitten, giving us an option on i18n in the future.
+* Redid build system. No more Grunt. Node footprint dropped from 30MB to 5MB. Unnecessary things no longer happen.
+* Start looking into cachebusting to solve our JS deployment woes. webassets is nice and simple. webpack is the way the wind is blowing, but it's complicated.
+* Merge fixes for spurious requests and for offset= and limit= getting into URLs.
+* Mused about having DXR's build farm read travis.yml files.
+* Merge fixes for spurious requests and for offset= and limit= getting into URLs.
+
+### Hello
+* A little over 12% of call attempt (session segment) failures are due to a crash. The rest of attempts that fail do so for some other reason.
+* 1.38% of all calls (session segments) crash.
+* The most disproportionate crashers are Android (which might also just be due to network timeouts, being on phones) and Windows 7 and 8 (which crash 1.6% of the time vs. 1.38%). p=?
+* Crashes are overwhelmingly timeouts; there are hardly any instances of rapid double-joins. So it takes people awhile to restart their browsers, or they just don't bother.
+
+### Advising
+* Advised dstufft on ES for PyPI. Talked about a PyPI DXR instance.
+* Help Peterbe understand ES flush() and refresh() and best-practice testing patterns.
+
 ## 2015-09-01
 * Got [VirtualBox fixed on Jenkins](https://bugzilla.mozilla.org/show_bug.cgi?id=1200306) again.
 * Advised dstufft on ES for PyPI. Talked about a PyPI DXR instance.
