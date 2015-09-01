@@ -8,6 +8,9 @@ To do
 Done Things
 ===========
 
+## 2015-09-01
+* Shaved yaks on the way to pip development: upgrade python, setuptools, virtualenv, brew.
+
 ## Weekly Highlights
 ### DXR
 * Indexing is now 20% faster, and context menu machinery is rerwitten, giving us an option on i18n in the future.
