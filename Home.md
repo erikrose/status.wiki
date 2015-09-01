@@ -8,6 +8,11 @@ To do
 Done Things
 ===========
 
+## 2015-09-01
+* Got [VirtualBox fixed on Jenkins](https://bugzilla.mozilla.org/show_bug.cgi?id=1200306) again.
+* Advised dstufft on ES for PyPI. Talked about a PyPI DXR instance.
+* Got started on [adding hashing to pip](https://github.com/erikrose/peep/wiki/PipHashing).
+
 ## 2015-08-31
 * Mused about having DXR's build farm read travis.yml files.
 * Got [better-makefile branch](https://github.com/mozilla/dxr/pull/467) working and merged.
