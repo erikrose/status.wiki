@@ -18,7 +18,6 @@ Done Things
 * Start looking into cachebusting to solve our JS deployment woes. webassets is nice and simple. webpack is the way the wind is blowing, but it's complicated.
 * Merge fixes for spurious requests and for offset= and limit= getting into URLs.
 * Mused about having DXR's build farm read travis.yml files.
-* Merge fixes for spurious requests and for offset= and limit= getting into URLs.
 
 ### Hello
 * A little over 12% of call attempt (session segment) failures are due to a crash. The rest of attempts that fail do so for some other reason.
