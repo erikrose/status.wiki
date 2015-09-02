@@ -8,6 +8,9 @@ To do
 Done Things
 ===========
 
+## 2015-09-02
+* A little design work on the [Firefox Pause](https://bugzilla.mozilla.org/show_bug.cgi?id=1200425#c8) feature.
+
 ## 2015-09-01
 * Shaved yaks on the way to pip development: upgrade python, setuptools, virtualenv, brew.
 
