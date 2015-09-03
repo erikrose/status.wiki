@@ -12,7 +12,7 @@ Done Things
 * PipHashing.
  * Decided that --no-deps and --require-hashes are implied by having any hashes in reqs.txt. This is a little surprising, but it fails safe: otherwise, dependencies of hashes packages will install without being hash-verified. If you want to be unsafe, you should say --ignore-hashes explicitly. Or have a --no-require-hashes.
  * optparse isn't really geared to expose option order (see its docs for a hacky approach), so we'll implement --sha256 for reqs.txt first and then come back to the CLI later.
- * Started working on the option parsing.
+ * [Got reqs.txt hash parsing working!](https://github.com/pypa/pip/compare/develop...erikrose:hashing?expand=1)
 
 ## 2015-09-02
 * A little design work on the [Firefox Pause](https://bugzilla.mozilla.org/show_bug.cgi?id=1200425#c8) feature.
