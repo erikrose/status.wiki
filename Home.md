@@ -8,6 +8,12 @@ To do
 Done Things
 ===========
 
+## 2015-09-08
+* Met Peter for lunch
+* PipHashing:
+ * Implement error reporting if hashes are missing or if versions are unpinned in hash-checking mode.
+ * Implement --no-deps flip when in hash-checking mode.
+
 ## 2015-09-03
 * PipHashing.
  * Decided that --no-deps and --require-hashes are implied by having any hashes in reqs.txt. This is a little surprising, but it fails safe: otherwise, dependencies of hashes packages will install without being hash-verified. If you want to be unsafe, you should say --ignore-hashes explicitly. Or have a --no-require-hashes.
