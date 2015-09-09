@@ -8,6 +8,10 @@ To do
 Done Things
 ===========
 
+## 2015-09-09
+* PipHashing:
+ * Plan how and where to do hashing: will refactor much of download.py. Will unify legacy URL- and new flag-based hash-checking, doing both in a Hashes object. URL-based hashes will suffice to satisfy --require-hashes but not to activate it. The lack of weaker hashes in flags will nudge people in the right direction. May factor discrimination of different types of URLs out of download.py and call it from req_set so we don't have to teach the download machinery about --require-hashes app logic.
+
 ## 2015-09-08
 * Met Peter for lunch
 * PipHashing:
