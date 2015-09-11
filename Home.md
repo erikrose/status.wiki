@@ -13,6 +13,7 @@ Done Things
  * Decide against big pip.download refactoring, which, while nice, will take a (larger) unknown amount of time and make reviews harder, delaying merging. I will, however, unify URL- and reqs-based hashing.
  * Implement unified hash checker class.
  * Come up with reasoning showing that they can be safely unified:
+
     If --require-hashes is off, all we have in `hashes` is, at most, the link hash (because otherwise we wouldn't get this far, since _check_for_missing_hashes() would have errored out), and it's required to match. If --require-hashes is on, we simply require any hash in `hashes` to match: if a requirements-file hash matches but the URL one pulled off the internet by populate_link() doesn't, fine. I can't think of an exploit for that: if someone already controls your requirements file, they can make you run any software they like in any case.
  * Start tracing through pip.download and req_set, checking hashes and raising errors where we can't.
 
