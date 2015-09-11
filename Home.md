@@ -8,6 +8,15 @@ To do
 Done Things
 ===========
 
+## 2015-09-11
+* [PipHashing](https://github.com/pypa/pip/compare/develop...erikrose:hashing?expand=1):
+ * Got it working! Hashes are now checked at install time.
+ * URL-based requirements (#md5=...) are treated just like flag-based ones, except they don't turn on --require-hashes.
+ * Internet-derived URL-based hashes do not satisfy --require-hashes mode when they match, but they are still used to guard against transmission errors.
+ * Make Hashes immutable, because it takes time- and order- dependence out of our brain while using it.
+ * Have InstallRequirement keep its original Link around so we can differentiate between URL hashes from requirements files and ones downloaded from the (untrustworthy) internet.
+
+
 ## 2015-09-10
 * [PipHashing](https://github.com/pypa/pip/compare/develop...erikrose:hashing?expand=1):
  * Decide against big pip.download refactoring, which, while nice, will take a (larger) unknown amount of time and make reviews harder, delaying merging. I will, however, unify URL- and reqs-based hashing.
