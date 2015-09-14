@@ -8,6 +8,11 @@ To do
 Done Things
 ===========
 
+## 2015-09-14
+* PipHashing:
+ * Simplify and failsafe hash-mismatch reporting.
+ * Work on integration tests for the various kinds of mismatches we can have (VCS, file, HTTP, and already downloaded URLs).
+
 ## 2015-09-11
 * [PipHashing](https://github.com/pypa/pip/compare/develop...erikrose:hashing?expand=1):
  * Got it working! Hashes are now checked at install time.
