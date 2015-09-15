@@ -8,6 +8,9 @@ To do
 Done Things
 ===========
 
+## 2015-09-15
+* Help Radika get DXR going on PC BSD.
+
 ## 2015-09-14
 * PipHashing:
  * Simplify and failsafe hash-mismatch reporting.
