@@ -10,6 +10,8 @@ Done Things
 
 ## 2015-09-15
 * Help Radika get DXR going on PC BSD.
+* Add tests for hash-unsupported requirement types.
+* Improve hash-supported error messages: they're no longer obliterated by hash-missing or unpinned ones.
 
 ## 2015-09-14
 * PipHashing:
