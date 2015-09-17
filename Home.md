@@ -8,6 +8,9 @@ To do
 Done Things
 ===========
 
+## 2015-09-17
+* Move all the PipHashing checking deeper, into _prepare_file(), where the final link is available. This lets us raise more useful errors messages for requirements that don't support hashes, like VCS checkouts--not just "please put a hash there". Also, collect *all* error messages for output all at once, not just those of a single type.
+
 ## 2015-09-15
 * Help Radika get DXR going on PC BSD.
 * Add tests for hash-unsupported requirement types.
