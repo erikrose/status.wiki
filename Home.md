@@ -8,6 +8,10 @@ To do
 Done Things
 ===========
 
+## 2015-09-21
+* Got DXR builds unstuck. (The build_* trees weren't triggered when the format version changed because, according to Fubar, Jenkins was having trouble at the time; and deploy was blocked on that.)
+* Made a date for a tour of the build system so I can help better get the rough edges sanded down.
+
 ## 2015-09-17
 * Move all the PipHashing checking deeper, into _prepare_file(), where the final link is available. This lets us raise more useful errors messages for requirements that don't support hashes, like VCS checkouts--not just "please put a hash there". Also, collect *all* error messages for output all at once, not just those of a single type.
 
