@@ -8,6 +8,10 @@ To do
 Done Things
 ===========
 
+## 2015-09-22
+* Talk with Standard8 about next steps in Hello metrics. Decide on the next 2-3 todos.
+* Get all the PipHashing tests passing. Next, test success, and make sure all 3 hashing spots in pip.download are tested.
+
 ## 2015-09-21
 * Got DXR builds unstuck. (The build_* trees weren't triggered when the format version changed because, according to Fubar, Jenkins was having trouble at the time; and deploy was blocked on that.)
 * Made a date for a tour of the build system so I can help better get the rough edges sanded down.
