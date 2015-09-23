@@ -8,6 +8,9 @@ To do
 Done Things
 ===========
 
+## 2015-09-23
+* Write unit tests for Hashes and MissingHashes.
+
 ## 2015-09-22
 * Talk with Standard8 about next steps in Hello metrics. Decide on the next 2-3 todos.
 * Get all the PipHashing tests passing. Next, test success, and make sure all 3 hashing spots in pip.download are tested.
