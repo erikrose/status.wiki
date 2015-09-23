@@ -11,6 +11,8 @@ Done Things
 ## 2015-09-23
 * Write unit tests for Hashes and MissingHashes.
 * Add test for --no-deps implication.
+* Rebase and clean up everything.
+* Chase a few last test regressions.
 
 ## 2015-09-22
 * Talk with Standard8 about next steps in Hello metrics. Decide on the next 2-3 todos.
