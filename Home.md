@@ -8,6 +8,19 @@ To do
 Done Things
 ===========
 
+## 2015-09-25
+* Fix unicode error in Hashes unit test under Python 3.
+* Decide against the -H short flag for --hashes for now.
+
+## 2015-09-24
+PipHashing:
+* Fix remaining broken old tests.
+* Move consume() to utils.
+* Refactor an old test to use `with requirments_files`.
+* Make Python-3-compatible.
+* Switch to --hash=sha256:abcde spelling.
+* Submit PR.
+
 ## 2015-09-23
 * Write unit tests for Hashes and MissingHashes.
 * Add test for --no-deps implication.
