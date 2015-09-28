@@ -8,6 +8,9 @@ To do
 Done Things
 ===========
 
+## 2015-09-28
+* Slog through the bad webpack documentation. Think about how to get cachebusting without rearranging all our JS.
+
 ## 2015-09-25
 * Fix unicode error in Hashes unit test under Python 3.
 * Decide against the -H short flag for --hashes for now.
