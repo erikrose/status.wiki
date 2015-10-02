@@ -8,6 +8,10 @@ To do
 Done Things
 ===========
 
+## 2015-10-01
+* Throw away webpack. It does everything in the universe, but it *insists* on doing everything in the universe. I have neither the time nor the inclination to restructure the whole of DXR (not just the JS!) as ES6 modules.
+* Give up and start building my own out of makefiles. Bundling is going out of style with HTTP2 anyway.
+
 ## 2015-09-28
 * Slog through the bad webpack documentation. Think about how to get cachebusting without rearranging all our JS.
 
