@@ -9,6 +9,7 @@ Done Things
 ===========
 
 ## 2015-10-05
+* Run dump of Tokbox session failures for September, so we can troubleshoot.
 * Merge [cachebusting](https://github.com/mozilla/dxr/pull/470).
 * Put out DXR, which caught on fire. It lost most of its indices, probably due to some manual intervention fubar had to do awhile back, which in turn was due to deploying a non-CI-passing version off master, which in turn was due to not having CD for awhile.
 * Met with fubar about getting CD working again. He will...
