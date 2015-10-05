@@ -8,6 +8,17 @@ To do
 Done Things
 ===========
 
+## 2015-10-05
+* Merge cachebusting.
+
+## 2015-10-04
+* Finish cachebusting makefile.
+* Write Flask extension for hashing static-asset URLs.
+
+## 2015-10-02
+* Work on cachebusting.
+* Take a look at hello stats to see whether we can quickly isolate failing Tokbox sessions so they can troubleshoot.
+
 ## 2015-10-01
 * Throw away webpack. It does everything in the universe, but it *insists* on doing everything in the universe. I have neither the time nor the inclination to restructure the whole of DXR (not just the JS!) as ES6 modules.
 * Give up and start building my own out of makefiles. Bundling is going out of style with HTTP2 anyway.
