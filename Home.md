@@ -18,6 +18,8 @@ Done Things
  * Move our docker stuff to DockerHub if quay.io doesn't have the build hooks we need. DockerHub has a POST URL you can hit to request a build. We'll hit that from 2 Jenkinses: both the one that builds DXR and the one that builds the docker repo(?).
 * I will...
  * Get a decent `dxr list` command going so fubar can see what's in the catalog. Maybe have it highlight dangling pointers, in the case that an index that should exist doesn't.
+* We'll think about...
+ * Merging the docker and DXR repos. Downside: there's Mozilla-specific stuff in the docker repo. It's actually nothing but. Upside: Simpler deploy setup. Potential to share Docker setup once we switch our dev setup to Docker.
 
 ## 2015-10-04
 * Finish cachebusting makefile.
