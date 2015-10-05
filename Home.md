@@ -10,6 +10,14 @@ Done Things
 
 ## 2015-10-05
 * Merge [cachebusting](https://github.com/mozilla/dxr/pull/470).
+* Put out DXR, which caught on fire. It lost most of its indices, probably due to some manual intervention fubar had to do awhile back, which in turn was due to deploying a non-CI-passing version off master, which in turn was due to not having CD for awhile.
+* Met with fubar about getting CD working again. He will...
+ * Put a ci.m.o query (for the latest passing version) at https://github.com/klibby/dxr-docker/blob/master/docker/ubuntu-indexer/bin/dxr-setup.sh#L24, symmetric with what the web app deploy script now does.
+ * Add timer to build* repos so they build regardless of not being updated. These 2 things will get us back to CD.
+ * Add me to tree-build-failure notifications, which will suffice as a basic form of monitoring.
+ * Move our docker stuff to DockerHub if quay.io doesn't have the build hooks we need. DockerHub has a POST URL you can hit to request a build. We'll hit that from 2 Jenkinses: both the one that builds DXR and the one that builds the docker repo(?).
+* I will...
+ * Get a decent `dxr list` command going so fubar can see what's in the catalog. Maybe have it highlight dangling pointers, in the case that an index that should exist doesn't. Maybe also consider a `dxr delete`.
 
 ## 2015-10-04
 * Finish cachebusting makefile.
