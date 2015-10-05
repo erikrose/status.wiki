@@ -9,7 +9,7 @@ Done Things
 ===========
 
 ## 2015-10-05
-* Merge cachebusting.
+* Merge [cachebusting](https://github.com/mozilla/dxr/pull/470).
 
 ## 2015-10-04
 * Finish cachebusting makefile.
