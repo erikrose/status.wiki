@@ -8,6 +8,11 @@ To do
 Done Things
 ===========
 
+## 2015-10-06
+* Led WebDev Extravaganza. Talked about shipping static file cachebusting in DXR and about make in general.
+* Helped jeffbradberry troubleshoot what turned out to be a VBox bug while setting up a DXR dev environment (to work on the Python plugin).
+* Wrote pip docs on hash-checking mode.
+
 ## 2015-10-05
 * Run dump of Tokbox session failures for September, so we can troubleshoot.
 * Merge [cachebusting](https://github.com/mozilla/dxr/pull/470).
