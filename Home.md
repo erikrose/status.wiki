@@ -10,7 +10,7 @@ Done Things
 
 ## 2015-10-07
 * Finish pip docs on hash-checking mode](https://github.com/erikrose/pip/commit/14506f82611c914d3190a301fa8d8b2d0ee49168).
-* Add `--require-hashes` support on `pip download` and `pip wheel`.
+* [Add `--require-hashes` support on `pip download` and `pip wheel`](https://github.com/erikrose/pip/commit/c62cd71f0f6349689db5bd85b5fc3cc4b84d41c8).
 
 ## 2015-10-06
 * Led WebDev Extravaganza. Talked about shipping static file cachebusting in DXR and about make in general.
