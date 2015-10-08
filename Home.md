@@ -4,6 +4,7 @@ To do
 * Fix slow -path FILE queries.
 * Direct search should favor real files over symlinks.
 * Add overrides/overridden back to context menus.
+* Rip out case-sensitive checkbox. It's really bothering Gijs.
 
 Done Things
 ===========
