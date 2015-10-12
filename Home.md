@@ -9,6 +9,9 @@ To do
 Done Things
 ===========
 
+## 2015-10-10
+* Respond to review comments on pip hashing: doc clarity, a whitelist for strong hashes, style, support for the upcoming === as a pinning operator.
+
 ## 2015-10-08
 * Resolve merge conflicts on pip hashing branch.
 * Hook up with a Telefonica person who can chase failures with me.
