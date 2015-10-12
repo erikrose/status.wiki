@@ -11,7 +11,7 @@ Done Things
 
 ## 2015-10-12
 * Polish PipHashing PR
- * [Restore docs about alternate hash algoes in URLs.](https://github.com/pypa/pip/commit/76983f363acd3cff673b64cbcdd2eb1340a7a710)
+ * [Restore docs about alternate hash algos in URLs.](https://github.com/pypa/pip/commit/76983f363acd3cff673b64cbcdd2eb1340a7a710)
  * [Factor up the idiom of reading chunks from a file until EOF.](https://github.com/pypa/pip/commit/be6dccb0345be31886f6647251c7c188fc7e1560)
  * [Add an --algorithm option to `pip hash`.](https://github.com/pypa/pip/commit/9e5e34e9f76f0855ed452d9b418abc5880eaa564)
 
