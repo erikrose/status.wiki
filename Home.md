@@ -13,6 +13,7 @@ Done Things
 * Polish PipHashing PR
  * [Restore docs about alternate hash algoes in URLs.](https://github.com/pypa/pip/commit/76983f363acd3cff673b64cbcdd2eb1340a7a710)
  * [Factor up the idiom of reading chunks from a file until EOF.](https://github.com/pypa/pip/commit/be6dccb0345be31886f6647251c7c188fc7e1560)
+ * [Add an --algorithm option to `pip hash`.](https://github.com/pypa/pip/commit/9e5e34e9f76f0855ed452d9b418abc5880eaa564)
 
 ## 2015-10-10
 * Respond to review comments on pip hashing: doc clarity, a whitelist for strong hashes, style, support for the upcoming === as a pinning operator.
