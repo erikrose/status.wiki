@@ -11,7 +11,7 @@ Done Things
 
 ## Highlights since long ago
 * A little design work on the [Firefox Pause](https://bugzilla.mozilla.org/show_bug.cgi?id=1200425#c8) feature.
-* Took [pip hashing](https://github.com/pypa/pip/issues/3137) from start to ready-to-merge. Advantages over peep:
+* Took [pip hashing](https://github.com/pypa/pip/issues/1175) from start to ready-to-merge. Advantages over peep:
  * Built into pip
  * Catches and complains about unfrozen dependencies at install time rather than deferring ImportErrors to runtime.
  * Everything else in the PR
@@ -20,15 +20,15 @@ Done Things
  * [Cachebusting](https://github.com/mozilla/dxr/pull/470)
  * Put out DXR, which caught on fire. It lost most of its indices, probably due to some manual intervention fubar had to do awhile back, which in turn was due to deploying a non-CI-passing version off master, which in turn was due to not having CD for awhile.
  * Met with fubar about getting CD working again.
-  * He will...
-   * Put a ci.m.o query (for the latest passing version) at https://github.com/klibby/dxr-docker/blob/master/docker/ubuntu-indexer/bin/dxr-setup.sh#L24, symmetric with what the web app deploy script now does.
-   * Add timer to build* repos so they build regardless of not being updated. These 2 things will get us back to CD.
-   * Add me to tree-build-failure notifications, which will suffice as a basic form of monitoring.
-   * Move our docker stuff to DockerHub if quay.io doesn't have the build hooks we need. DockerHub has a POST URL you can hit to request a build. We'll hit that from 2 Jenkinses: both the one that builds DXR and the one that builds the docker repo(?).
-  * I will...
-   * Get a decent `dxr list` command going so fubar can see what's in the catalog. Maybe have it highlight dangling pointers, in the case that an index that should exist doesn't.
-  * We'll think about...
-   * Merging the docker and DXR repos. Downside: there's Mozilla-specific stuff in the docker repo. It's actually nothing but. Upside: Simpler deploy setup. Potential to share Docker setup once we switch our dev setup to Docker.
+   * He will...
+     * Put a ci.m.o query (for the latest passing version) at https://github.com/klibby/dxr-docker/blob/master/docker/ubuntu-indexer/bin/dxr-setup.sh#L24, symmetric with what the web app deploy script now does.
+     * Add timer to build* repos so they build regardless of not being updated. These 2 things will get us back to CD.
+     * Add me to tree-build-failure notifications, which will suffice as a basic form of monitoring.
+     * Move our docker stuff to DockerHub if quay.io doesn't have the build hooks we need. DockerHub has a POST URL you can hit to request a build. We'll hit that from 2 Jenkinses: both the one that builds DXR and the one that builds the docker repo(?).
+   * I will...
+     * Get a decent `dxr list` command going so fubar can see what's in the catalog. Maybe have it highlight dangling pointers, in the case that an index that should exist doesn't.
+   * We'll think about...
+     * Merging the docker and DXR repos. Downside: there's Mozilla-specific stuff in the docker repo. It's actually nothing but. Upside: Simpler deploy setup. Potential to share Docker setup once we switch our dev setup to Docker.
 * Hello
  * Did a dump of a month's successes and failures we can drill into with TokBox.
  * Hooked up with a Telefonica person who can chase failures with me. Started explaining our metrics.
