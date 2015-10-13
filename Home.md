@@ -14,7 +14,9 @@ Done Things
 * Took [pip hashing](https://github.com/pypa/pip/issues/1175) from start to ready-to-merge. Advantages over peep:
  * Built into pip
  * Catches and complains about unfrozen dependencies at install time rather than deferring ImportErrors to runtime.
- * Everything else in the PR
+ * `pip download` and `pip wheel` now have hash support.
+ * Nice error messages about unsupported requirement types (VCS checkouts, dirs, unpinned reqs)
+ * Sensical interaction with legacy URL-dwelling hashes (#md5=...)
 * DXR
  * Got DXR builds unstuck. (The build_* trees weren't triggered when the format version changed because, according to Fubar, Jenkins was having trouble at the time; and deploy was blocked on that.)
  * [Cachebusting](https://github.com/mozilla/dxr/pull/470)
