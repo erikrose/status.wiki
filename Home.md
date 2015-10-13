@@ -12,7 +12,7 @@ Done Things
 ## Highlights since long ago
 * A little design work on the [Firefox Pause](https://bugzilla.mozilla.org/show_bug.cgi?id=1200425#c8) feature.
 * Took [pip hashing](https://github.com/pypa/pip/issues/1175) from start to ready-to-merge. Advantages over peep:
- * Built into pip
+ * Built into pip. Won't break every time a new pip release comes out.
  * Catches and complains about unfrozen dependencies at install time rather than deferring ImportErrors to runtime.
  * `pip download` and `pip wheel` now have hash support.
  * Nice error messages about unsupported requirement types (VCS checkouts, dirs, unpinned reqs)
