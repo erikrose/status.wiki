@@ -11,7 +11,7 @@ Done Things
 
 ## Highlights since long ago
 * A little design work on the [Firefox Pause](https://bugzilla.mozilla.org/show_bug.cgi?id=1200425#c8) feature.
-* Took [pip hashing](https://github.com/pypa/pip/issues/1175) from start to ready-to-merge. Advantages over peep:
+* Took [pip hashing](https://github.com/pypa/pip/issues/3137) from start to ready-to-merge. Advantages over peep:
  * Built into pip
  * Catches and complains about unfrozen dependencies at install time rather than deferring ImportErrors to runtime.
  * Everything else in the PR
