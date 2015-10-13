@@ -9,6 +9,10 @@ To do
 Done Things
 ===========
 
+## 2015-10-13
+* Deploy new Hello session progress metrics which end each tryst with the terminating event (so we can measure failing trysts' lengths).
+* Work on teaching metrics about the built-in client's state reporting.
+
 ## Highlights since long ago
 * A little design work on the [Firefox Pause](https://bugzilla.mozilla.org/show_bug.cgi?id=1200425#c8) feature.
 * Took [pip hashing](https://github.com/pypa/pip/issues/1175) from start to ready-to-merge. Advantages over peep:
