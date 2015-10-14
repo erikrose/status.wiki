@@ -9,6 +9,11 @@ To do
 Done Things
 ===========
 
+## 2015-10-14
+* Fix Hello metrics crasher in prod.
+* Work on teaching metrics about the built-in client's state reporting.
+* Explain segment failures to TokBox at length.
+
 ## 2015-10-13
 * Deploy new Hello session progress metrics which end each tryst with the terminating event (so we can measure failing trysts' lengths).
 * Work on teaching metrics about the built-in client's state reporting.
