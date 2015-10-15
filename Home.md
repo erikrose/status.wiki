@@ -9,6 +9,9 @@ To do
 Done Things
 ===========
 
+## 2015-10-15
+* Did some exploratory testing of pip hashing. Found [an unpleasantness with repeated installs](https://github.com/pypa/pip/pull/3137#issuecomment-148511757).
+
 ## 2015-10-14
 * Fix Hello metrics crasher in prod.
 * Work on teaching metrics about the built-in client's state reporting.
