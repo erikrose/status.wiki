@@ -9,6 +9,9 @@ To do
 Done Things
 ===========
 
+## 2015-10-16
+* Try to get wheel caching disabled when pip hashing is enabled.
+
 ## 2015-10-15
 * Did some exploratory testing of pip hashing. Found [an unpleasantness with repeated installs](https://github.com/pypa/pip/pull/3137#issuecomment-148511757).
 
