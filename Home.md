@@ -9,6 +9,10 @@ To do
 Done Things
 ===========
 
+## 2015-10-19
+* [Politic](https://github.com/pypa/pip/pull/3137#issuecomment-149272981) toward getting pip hashing merged. Work out how it could merge smoothly into a later "lockfile" implementation.
+* Document wheel-cache disabling under hash-checking mode.
+
 ## 2015-10-16
 * Disable wheel caching disabled when pip hashing is enabled. This fixes the default experience unpleasantness and keeps us down to 2 trust anchors, pip itself and the package hashes, without introducing the wheel cache as a third one.
 
