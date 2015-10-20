@@ -9,6 +9,21 @@ To do
 Done Things
 ===========
 
+## Weekly Highlights
+### Hello
+* Deploy new Hello session progress metrics which end each tryst with the terminating event (so we can measure failing trysts' lengths).
+* Deploy new Hello session progress metrics which end each tryst with the terminating event (so we can measure failing trysts' lengths).
+* Work on teaching metrics about the built-in client's state reporting.
+* Explain segment failures to TokBox at length.
+
+### Pip
+* [Disable wheel caching](https://github.com/erikrose/pip/commit/925e4b44667105426de5326f59dcc6daf123c5fa) when pip hashing is enabled. This fixes the default experience unpleasantness and keeps us down to 2 trust anchors, pip itself and the package hashes, without introducing the wheel cache as a third one.
+* [Politic](https://github.com/pypa/pip/pull/3137#issuecomment-149272981) toward getting pip hashing merged. Work out how it could merge smoothly into a later "lockfile" implementation.
+* Come up with a potential way to have wheel caching *and* security.
+
+### DXR
+* Field bugs about a few fires that have cropped up.
+
 ## 2015-10-19
 * [Politic](https://github.com/pypa/pip/pull/3137#issuecomment-149272981) toward getting pip hashing merged. Work out how it could merge smoothly into a later "lockfile" implementation.
 * Document wheel-cache disabling under hash-checking mode.
