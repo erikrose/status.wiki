@@ -9,6 +9,9 @@ To do
 Done Things
 ===========
 
+## 2015-10-20
+* Work through UX implications of wheel caches and durability limits of "reproducible" wheel hashes, and make a [stronger pitch](https://github.com/pypa/pip/pull/3137#issuecomment-149794463) that we should launch pip 8 with the wheel cache disabled during hash-checking.
+
 ## Weekly Highlights
 ### Hello
 * Deploy new Hello session progress metrics which end each tryst with the terminating event (so we can measure failing trysts' lengths).
