@@ -9,6 +9,10 @@ To do
 Done Things
 ===========
 
+## 2015-10-21
+* Add support for the `--require-hashes` option within requirements files.
+* [Replied](https://github.com/pypa/pip/pull/3137#issuecomment-149924857) to review comments. Got a +1 for merging!
+
 ## 2015-10-20
 * Work through UX implications of wheel caches and durability limits of "reproducible" wheel hashes, and make a [stronger pitch](https://github.com/pypa/pip/pull/3137#issuecomment-149794463) that we should launch pip 8 with the wheel cache disabled during hash-checking.
 
