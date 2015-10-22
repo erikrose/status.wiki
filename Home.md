@@ -10,7 +10,7 @@ Done Things
 ===========
 
 ## 2015-10-22
-* Reviewed [new MDN subscription feature](https://github.com/mozilla/kuma/compare/watch-tree-842340?expand=1) based on django-tidings.
+* Reviewed [new MDN subscription feature](https://github.com/mozilla/kuma/compare/watch-tree-842340?expand=1) based on django-tidings. Contribute [a design](https://bugzilla.mozilla.org/show_bug.cgi?id=1157747#c7).
 
 ## 2015-10-21
 * [Add support](https://github.com/erikrose/pip/commit/f38fc903f27aff9d7a903f65d3c51aca8384b740) for the `--require-hashes` option within requirements files.
