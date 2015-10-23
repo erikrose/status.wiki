@@ -9,6 +9,10 @@ To do
 Done Things
 ===========
 
+## 2015-10-23
+* Write `peep port` to port peep requirements files to pip 8's hashing.
+* Review [MDN tidings work](https://github.com/mozilla/kuma/commit/60b03b6113baae52cc9b5bf8ec277ff1def698cf#commitcomment-13955263) again.
+
 ## 2015-10-22
 * Review [new MDN subscription feature](https://github.com/mozilla/kuma/compare/watch-tree-842340?expand=1) based on django-tidings. Contribute [a design](https://bugzilla.mozilla.org/show_bug.cgi?id=1157747#c7).
 * Review [DXR patch for SVG search](https://github.com/mozilla/dxr/pull/472).
