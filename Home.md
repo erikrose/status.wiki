@@ -10,7 +10,7 @@ Done Things
 ===========
 
 ## 2015-10-23
-* Write `peep port` to port peep requirements files to pip 8's hashing.
+* [Write `peep port`](https://github.com/erikrose/peep/pull/109) to port peep requirements files to pip 8's hashing.
 * Review [MDN tidings work](https://github.com/mozilla/kuma/commit/60b03b6113baae52cc9b5bf8ec277ff1def698cf#commitcomment-13955263) again.
 
 ## 2015-10-22
