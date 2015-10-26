@@ -12,6 +12,7 @@ Done Things
 ## 2015-10-26
 * Finalize `peep port`.
 * Do one final round of testing on pip hashing. Turns out it doesn't complain about unpinned requirements if they're already installed (because they're checked only when collecting files), but that's not a showstopper.
+* Review and merge [the last of the removal of the useless called-by filters](https://github.com/mozilla/dxr/pull/473).
 
 ## 2015-10-23
 * [Write `peep port`](https://github.com/erikrose/peep/pull/109) to port peep requirements files to pip 8's hashing.
