@@ -9,8 +9,30 @@ To do
 Done Things
 ===========
 
+## Weekly Highlights
+### Pip
+* Work through UX implications of wheel caches and durability limits of "reproducible" wheel hashes, and make a [stronger pitch](https://github.com/pypa/pip/pull/3137#issuecomment-149794463) that we should launch pip 8 with the wheel cache disabled during hash-checking.
+* [Replied](https://github.com/pypa/pip/pull/3137#issuecomment-149924857) to review comments. Got a +1 for merging!
+* [Add support](https://github.com/erikrose/pip/commit/f38fc903f27aff9d7a903f65d3c51aca8384b740) for the `--require-hashes` option within requirements files.
+* [Write `peep port`](https://github.com/erikrose/peep/pull/109) to port peep requirements files to pip 8's hashing.
+
+## DXR
+* Review [DXR patch for SVG search](https://github.com/mozilla/dxr/pull/472).
+* Do some design toward new case-sensitivity syntax.
+* Review and merge [the last of the removal of the useless called-by filters](https://github.com/mozilla/dxr/pull/473).
+
+## Hello
+* Send a fresh set of success/failure dumps over to Tokbox.
+* Walked Tokbox through why a certain failure was considered a failure.
+* Work on refactoring Hello metrics to pay attention to built-in client state as well.
+
+## MDN
+* Review [new MDN subscription feature](https://github.com/mozilla/kuma/compare/watch-tree-842340?expand=1) based on django-tidings. Suggest [a design](https://bugzilla.mozilla.org/show_bug.cgi?id=1157747#c7).
+* Review a second round of [MDN tidings work](https://github.com/mozilla/kuma/commit/60b03b6113baae52cc9b5bf8ec277ff1def698cf#commitcomment-13955263).
+
 ## 2015-10-27
-* Walked Tokbox why a certain failure was considered a failure.
+* Walked Tokbox through why a certain failure was considered a failure.
+* Work on refactoring Hello metrics to pay attention to built-in client state as well.
 
 ## 2015-10-26
 * Finalize `peep port`.
@@ -35,7 +57,6 @@ Done Things
 
 ## Weekly Highlights
 ### Hello
-* Deploy new Hello session progress metrics which end each tryst with the terminating event (so we can measure failing trysts' lengths).
 * Deploy new Hello session progress metrics which end each tryst with the terminating event (so we can measure failing trysts' lengths).
 * Work on teaching metrics about the built-in client's state reporting.
 * Explain segment failures to TokBox at length.
