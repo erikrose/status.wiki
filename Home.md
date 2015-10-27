@@ -9,6 +9,9 @@ To do
 Done Things
 ===========
 
+## 2015-10-27
+* Walked Tokbox why a certain failure was considered a failure.
+
 ## 2015-10-26
 * Finalize `peep port`.
 * Do one final round of testing on pip hashing. Turns out it doesn't complain about unpinned requirements if they're already installed (because they're checked only when collecting files), but that's not a showstopper. Ask for merge.
