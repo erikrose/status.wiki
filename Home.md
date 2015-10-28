@@ -9,6 +9,10 @@ To do
 Done Things
 ===========
 
+## 2015-10-28
+* Success! Got Hello stats to [take browser-reported state into account](https://github.com/erikrose/hello_stats/commit/c07869d27c8f21fefdf360fe53462a5a87c9732e).
+* [Reorganize Hello metrics code into modules](https://github.com/erikrose/hello_stats/commit/7e6b0b5469358f094456dcf20e6c6151a67b71a0) so I don't go insane.
+
 ## Weekly Highlights
 ### Pip
 * Work through UX implications of wheel caches and durability limits of "reproducible" wheel hashes, and make a [stronger pitch](https://github.com/pypa/pip/pull/3137#issuecomment-149794463) that we should launch pip 8 with the wheel cache disabled during hash-checking.
