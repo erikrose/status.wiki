@@ -12,7 +12,7 @@ Done Things
 ## 2015-10-29
 * Turns out ci.m.o is going away (not getting its cert renewed), so that's more work for me.
 * Went to letsencrypt dev meeting. I'll start on nginx support in about a week, after I finish up DXR fires and Hello metrics.
-* Worked on getting Hello metrics to take exceptions into account.
+* Worked on getting Hello metrics to take exceptions into account. Got the Python going.
 
 ## 2015-10-28
 * Success! Got Hello stats to [take browser-reported state into account](https://github.com/erikrose/hello_stats/commit/c07869d27c8f21fefdf360fe53462a5a87c9732e).
