@@ -9,6 +9,10 @@ To do
 Done Things
 ===========
 
+## 2015-10-30
+* Session Progress metrics now take exceptions into account.
+* Did an ad hoc analysis of a day's Hello data. Found a common cause of 40% of failures.
+
 ## 2015-10-29
 * Turns out ci.m.o is going away (not getting its cert renewed), so that's more work for me.
 * Went to letsencrypt dev meeting. I'll start on nginx support in about a week, after I finish up DXR fires and Hello metrics.
