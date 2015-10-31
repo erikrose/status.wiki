@@ -12,6 +12,7 @@ Done Things
 ## 2015-10-30
 * Session Progress metrics now take exceptions into account.
 * Did an ad hoc analysis of a day's Hello data. Found a common cause of 40% of failures.
+* Invented starfield charts. Used them to find patterns in the Hello noise. Found a lot of interesting and actionable stuff.
 
 ## 2015-10-29
 * Turns out ci.m.o is going away (not getting its cert renewed), so that's more work for me.
