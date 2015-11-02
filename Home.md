@@ -10,8 +10,8 @@ Done Things
 ===========
 
 ## 2015-11-02
-* Upgrade to El Cap. Upgrade a bunch of other yakky things as a result.
-* Add python requirement installation to DXR build system for fewer contrib missteps.
+* Upgrade to El Cap. Upgrade a bunch of other yakky things as a result: iStat Menus, vagrant, VirtualBox. Fight with my mouse driver.
+* [Add python requirement installation to DXR build system](https://github.com/mozilla/dxr/pull/477) so new-to-Python contribs have a chance of ever getting their requirements updated.
 
 ## 2015-10-30
 * Session Progress metrics now take exceptions into account.
