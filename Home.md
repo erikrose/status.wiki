@@ -9,6 +9,10 @@ To do
 Done Things
 ===========
 
+## 2015-11-02
+* Upgrade to El Cap. Upgrade a bunch of other yakky things as a result.
+* Add python requirement installation to DXR build system for fewer contrib missteps.
+
 ## 2015-10-30
 * Session Progress metrics now take exceptions into account.
 * Did an ad hoc analysis of a day's Hello data. Found a common cause of 40% of failures.
