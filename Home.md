@@ -9,6 +9,9 @@ To do
 Done Things
 ===========
 
+## 2015-11-03
+* Fixed a couple of [scroll-blanking](https://bugzilla.mozilla.org/show_bug.cgi?id=1212956) and [case-sensitivity](https://bugzilla.mozilla.org/show_bug.cgi?id=1072546) DXR bugs that were driving everyone crazy.
+
 ## Weekly Highlights
 ### Hello
 * Got Hello stats to [take browser-reported state into account](https://github.com/erikrose/hello_stats/commit/c07869d27c8f21fefdf360fe53462a5a87c9732e).
