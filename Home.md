@@ -9,10 +9,14 @@ To do
 Done Things
 ===========
 
+## 2015-11-05
+* Presented Hello starfield charts. Well-received.
+* letsencrypt meeting
+
 ## 2015-11-04
 * [Add `dxr list` command](https://github.com/mozilla/dxr/commit/b1dfbfb4b67b0ef0822bbdb5d8a06fa8d7d03a58), both for fubar but more immediately toward troubleshooting [large-file loading slowness](https://bugzilla.mozilla.org/show_bug.cgi?id=1216266).
 * Nudged pip hashing PR again.
-* Chased slow large-file-rendering behavior.
+* Chased slow large-file-rendering behavior. Got it from 17s to 3s locally.
 
 ## 2015-11-03
 * Fixed a couple of [scroll-blanking](https://bugzilla.mozilla.org/show_bug.cgi?id=1212956) and [case-sensitivity](https://bugzilla.mozilla.org/show_bug.cgi?id=1072546) DXR bugs that were driving everyone crazy.
