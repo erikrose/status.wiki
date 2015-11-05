@@ -12,6 +12,8 @@ Done Things
 ## 2015-11-05
 * Presented Hello starfield charts. Well-received.
 * letsencrypt meeting. [Advised the team](https://github.com/letsencrypt/letsencrypt/issues/1185#issuecomment-154196175) on hash-based release repeatability.
+* Help nrc get nosetests working (outside the Vagrant box) so he could write some Rust tests.
+* Review [Rust plugin fix](https://github.com/mozilla/dxr/pull/483).
 
 ## 2015-11-04
 * [Add `dxr list` command](https://github.com/mozilla/dxr/commit/b1dfbfb4b67b0ef0822bbdb5d8a06fa8d7d03a58), both for fubar but more immediately toward troubleshooting [large-file loading slowness](https://bugzilla.mozilla.org/show_bug.cgi?id=1216266).
