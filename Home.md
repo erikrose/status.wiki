@@ -14,6 +14,7 @@ Done Things
 * Stop installing in editable mode on prod.
 * Update the docs in a few places where they had fallen behind.
 * Polish and merge pelmers' [SVG patch](https://github.com/mozilla/dxr/pull/472). We can now both view and search inside SVGs.
+* Review [patch letting us index Python files with coding cookies](https://github.com/mozilla/dxr/pull/476).
 
 ## 2015-11-05
 * Presented Hello starfield charts. Well-received.
