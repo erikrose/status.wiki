@@ -9,6 +9,12 @@ To do
 Done Things
 ===========
 
+## 2015-11-06
+* Merged slow-rendering patch. Files now render 4x as fast.
+* Stop installing in editable mode on prod.
+* Update the docs in a few places where they had fallen behind.
+* Polish and merge pelmers' [SVG patch](https://github.com/mozilla/dxr/pull/472). We can now both view and search inside SVGs.
+
 ## 2015-11-05
 * Presented Hello starfield charts. Well-received.
 * letsencrypt meeting. [Advised the team](https://github.com/letsencrypt/letsencrypt/issues/1185#issuecomment-154196175) on hash-based release repeatability.
