@@ -9,6 +9,10 @@ To do
 Done Things
 ===========
 
+## 2015-11-09
+* Got xhyve and docker going on OS X.
+* Reviewed Peter's [docker port of DXR](https://github.com/mozilla/dxr/pull/488).
+
 ## 2015-11-06
 * Merged slow-rendering patch. Files now render 4x as fast.
 * Stop installing in editable mode on prod.
