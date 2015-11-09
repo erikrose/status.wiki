@@ -12,6 +12,7 @@ Done Things
 ## 2015-11-09
 * Got xhyve and docker going on OS X.
 * Reviewed Peter's [docker port of DXR](https://github.com/mozilla/dxr/pull/488).
+* Filed schedule request for Mozlando session: Sgt. Rose's Lonely Coders Club BOF.
 
 ## 2015-11-06
 * Merged slow-rendering patch. Files now render 4x as fast.
