@@ -17,6 +17,7 @@ Done Things
 * Review [patch letting us index Python files with coding cookies](https://github.com/mozilla/dxr/pull/476).
 * Review and merge a [fix to pop-up handling](https://github.com/mozilla/dxr/pull/480).
 * Review (and close) the [`npm install --production` patch](https://github.com/mozilla/dxr/pull/380).
+* [Refactor remaining C++ assumptions out of top-level testing harness.](https://github.com/mozilla/dxr/commit/ea076e827004d7d40bc307a82c8617bb44998a78)
 
 ## 2015-11-05
 * Presented Hello starfield charts. Well-received.
