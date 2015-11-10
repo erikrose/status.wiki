@@ -12,7 +12,7 @@ Done Things
 ## Weekly Highlights
 ### DXR
 * Fixed a couple of [scroll-blanking](https://bugzilla.mozilla.org/show_bug.cgi?id=1212956) and [case-sensitivity](https://bugzilla.mozilla.org/show_bug.cgi?id=1072546) DXR bugs that were driving everyone crazy.
-* Made DXR page rendering 4x faster. It was taking 17s before on a 13KLOC file.
+* [Made DXR page rendering 4x faster.](https://github.com/mozilla/dxr/pull/485) It was taking 17s before on a 13KLOC file.
 * [Add `dxr list` command](https://github.com/mozilla/dxr/commit/b1dfbfb4b67b0ef0822bbdb5d8a06fa8d7d03a58), both for fubar but more immediately toward troubleshooting [large-file loading slowness](https://bugzilla.mozilla.org/show_bug.cgi?id=1216266).
 * Review [Rust plugin fix](https://github.com/mozilla/dxr/pull/483).
 * [Refactor remaining C++ assumptions out of top-level testing harness.](https://github.com/mozilla/dxr/commit/ea076e827004d7d40bc307a82c8617bb44998a78)
