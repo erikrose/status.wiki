@@ -11,20 +11,22 @@ Done Things
 
 ## Weekly Highlights
 ### DXR
+#### Shoring up before switching to letsencrypt
 * Fixed a couple of [scroll-blanking](https://bugzilla.mozilla.org/show_bug.cgi?id=1212956) and [case-sensitivity](https://bugzilla.mozilla.org/show_bug.cgi?id=1072546) DXR bugs that were driving everyone crazy.
-* [Made DXR page rendering 4x faster.](https://github.com/mozilla/dxr/pull/485) It was taking 17s before on a 13KLOC file.
 * [Add `dxr list` command](https://github.com/mozilla/dxr/commit/b1dfbfb4b67b0ef0822bbdb5d8a06fa8d7d03a58), both for fubar but more immediately toward troubleshooting [large-file loading slowness](https://bugzilla.mozilla.org/show_bug.cgi?id=1216266).
+* [Made DXR page rendering 4x faster.](https://github.com/mozilla/dxr/pull/485) It was taking 17s before on a 13KLOC file.
 * Review [Rust plugin fix](https://github.com/mozilla/dxr/pull/483).
+#### Empty the patch queue
 * [Refactor remaining C++ assumptions out of top-level testing harness.](https://github.com/mozilla/dxr/commit/ea076e827004d7d40bc307a82c8617bb44998a78)
 * Review and merge a [fix to pop-up handling](https://github.com/mozilla/dxr/pull/480).
 * Polish and merge pelmers' [SVG patch](https://github.com/mozilla/dxr/pull/472). We can now both view and search inside SVGs.
 * Reviewed Peter's [docker port of DXR](https://github.com/mozilla/dxr/pull/488).
 
 ### Other
-* Presented Hello starfield charts. Well-received.
+* Presented Hello starfield charts. Well-received. We now know what's causing 40% of our failures and have some idea on a common cause for another 51%.
 * letsencrypt meeting. [Advised the team](https://github.com/letsencrypt/letsencrypt/issues/1185#issuecomment-154196175) on hash-based release repeatability.
 * Filed schedule request for Mozlando session: Sgt. Rose's Lonely Coders Club BOF.
-* Got xhyve and docker going on OS X. xhyve a replacement for VBox, not a panacea reimplementation of libcontainer on Darwin.
+* Got xhyve and docker going on OS X. xhyve is a replacement for VBox, not a panacea reimplementation of libcontainer on Darwin.
 * My [peep-style hash checking patch](https://github.com/pypa/pip/pull/3137/) has been merged into pip! It'll be part of pip 8, out early 2016.
 
 ## 2015-11-09
