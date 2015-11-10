@@ -25,6 +25,7 @@ Done Things
 * letsencrypt meeting. [Advised the team](https://github.com/letsencrypt/letsencrypt/issues/1185#issuecomment-154196175) on hash-based release repeatability.
 * Filed schedule request for Mozlando session: Sgt. Rose's Lonely Coders Club BOF.
 * Got xhyve and docker going on OS X. xhyve a replacement for VBox, not a panacea reimplementation of libcontainer on Darwin.
+* My [peep-style hash checking patch](https://github.com/pypa/pip/pull/3137/) has been merged into pip! It'll be part of pip 8, out early 2016.
 
 ## 2015-11-09
 * Got xhyve and docker going on OS X.
