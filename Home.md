@@ -16,7 +16,8 @@ Done Things
 * [Add `dxr list` command](https://github.com/mozilla/dxr/commit/b1dfbfb4b67b0ef0822bbdb5d8a06fa8d7d03a58), both for fubar but more immediately toward troubleshooting [large-file loading slowness](https://bugzilla.mozilla.org/show_bug.cgi?id=1216266).
 * [Made DXR page rendering 4x faster.](https://github.com/mozilla/dxr/pull/485) It was taking 17s before on a 13KLOC file.
 * Review [Rust plugin fix](https://github.com/mozilla/dxr/pull/483).
-#### Empty the patch queue
+
+#### Emptying the patch queue
 * [Refactor remaining C++ assumptions out of top-level testing harness.](https://github.com/mozilla/dxr/commit/ea076e827004d7d40bc307a82c8617bb44998a78)
 * Review and merge a [fix to pop-up handling](https://github.com/mozilla/dxr/pull/480).
 * Polish and merge pelmers' [SVG patch](https://github.com/mozilla/dxr/pull/472). We can now both view and search inside SVGs.
