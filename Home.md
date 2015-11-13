@@ -11,7 +11,7 @@ Done Things
 
 ## 2015-11-12
 * Review letsencrypt nginx PRs.
-* Plan letsencrypt non-dev release machinery.
+* [Plan letsencrypt non-dev release machinery.](https://github.com/letsencrypt/letsencrypt/issues/1185#issuecomment-156309112)
 
 ## Weekly Highlights
 ### DXR
