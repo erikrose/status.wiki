@@ -12,6 +12,7 @@ Done Things
 * Review [patch to restore overrides/overriddens in menus](https://github.com/mozilla/dxr/pull/489).
 * Review [Python coding cookie patch](https://github.com/mozilla/dxr/pull/476) again. Merged.
 * [Advised Cliquet on use of peep](https://github.com/mozilla-services/cliquet/issues/273#issuecomment-156567214).
+* Chase down [Rust permalink 404ing](https://bugzilla.mozilla.org/show_bug.cgi?id=1216356).
 
 ## 2015-11-12
 * Review letsencrypt [nginx](https://github.com/letsencrypt/letsencrypt/pull/1372) [PRs](https://github.com/letsencrypt/letsencrypt/pull/1388).
