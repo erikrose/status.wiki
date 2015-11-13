@@ -9,6 +9,10 @@ To do
 Done Things
 ===========
 
+## 2015-11-12
+* Review letsencrypt nginx PRs.
+* Plan letsencrypt non-dev release machinery.
+
 ## Weekly Highlights
 ### DXR
 #### Shoring up before switching to letsencrypt
