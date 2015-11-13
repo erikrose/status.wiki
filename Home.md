@@ -3,11 +3,13 @@ To do
 
 * Fix slow -path FILE queries.
 * Direct search should favor real files over symlinks.
-* Add overrides/overridden back to context menus.
 * Rip out case-sensitive checkbox.
 
 Done Things
 ===========
+
+## 2015-11-13
+* Review [patch to restore overrides/overriddens in menus](https://github.com/mozilla/dxr/pull/489).
 
 ## 2015-11-12
 * Review letsencrypt [nginx](https://github.com/letsencrypt/letsencrypt/pull/1372) [PRs](https://github.com/letsencrypt/letsencrypt/pull/1388).
