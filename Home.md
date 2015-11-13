@@ -13,6 +13,9 @@ Done Things
 * Review letsencrypt [nginx](https://github.com/letsencrypt/letsencrypt/pull/1372) [PRs](https://github.com/letsencrypt/letsencrypt/pull/1388).
 * [Plan letsencrypt non-dev release machinery.](https://github.com/letsencrypt/letsencrypt/issues/1185#issuecomment-156309112)
 
+## 2015-11-11
+* Fight with Docker.
+
 ## Weekly Highlights
 ### DXR
 #### Shoring up before switching to letsencrypt
