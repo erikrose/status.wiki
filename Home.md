@@ -8,6 +8,9 @@ To do
 Done Things
 ===========
 
+## 2015-11-16
+* Re-reviewed [nginx directive deduplication patch](https://github.com/letsencrypt/letsencrypt/pull/1388) and okayed for mege.
+
 ## 2015-11-13
 * Review [patch to restore overrides/overriddens in menus](https://github.com/mozilla/dxr/pull/489).
 * Review [Python coding cookie patch](https://github.com/mozilla/dxr/pull/476) again. Merged.
