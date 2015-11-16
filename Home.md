@@ -11,6 +11,7 @@ Done Things
 ## 2015-11-16
 * Re-reviewed [nginx directive deduplication patch](https://github.com/letsencrypt/letsencrypt/pull/1388) and okayed for mege.
 * Re-reviewed [nginx HTTPS redirection](https://github.com/letsencrypt/letsencrypt/pull/1372).
+* Re-reviewed and merged [restoration of overridden/overrides context menus for C++](https://github.com/mozilla/dxr/pull/489).
 
 ## 2015-11-13
 * Review [patch to restore overrides/overriddens in menus](https://github.com/mozilla/dxr/pull/489).
