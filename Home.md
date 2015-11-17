@@ -8,6 +8,9 @@ To do
 Done Things
 ===========
 
+# 2015-11-17
+* Approve [nginx HTTPS redirection](https://github.com/letsencrypt/letsencrypt/pull/1372) for merge.
+
 ## 2015-11-16
 * Re-reviewed [nginx directive deduplication patch](https://github.com/letsencrypt/letsencrypt/pull/1388) and okayed for mege.
 * Re-reviewed [nginx HTTPS redirection](https://github.com/letsencrypt/letsencrypt/pull/1372).
