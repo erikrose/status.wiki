@@ -13,6 +13,7 @@ Done Things
 * Write long response to a contrib who tested our [Indexing Firefox instructions](https://dxr.readthedocs.org/en/es/indexing-firefox.html) and will update them.
 * Review [Python plugin fix](https://github.com/mozilla/dxr/pull/491) to unbreak indexing of everything.
 * Learn ci.m.o is going away in 8 days. Feverishly potter around with Docker to get free.
+* Pull together the best of https://github.com/mozilla/dxr/pull/488 and https://github.com/mozilla/dxr/pull/415 and https://github.com/klibby/dxr-docker/tree/master/docker to create a Docker setup for DXR.
 
 ## 2015-11-16
 * Re-reviewed [nginx directive deduplication patch](https://github.com/letsencrypt/letsencrypt/pull/1388) and okayed for mege.
