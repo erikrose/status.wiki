@@ -11,6 +11,7 @@ Done Things
 # 2015-11-18
 * Get independent Docker images building for DXR.
 * With Jeff, decide to try chardet as a fallback for un-decodeable files in DXR and swallow-and-log UnicodeDecodeErrors during Python analysis as a second-level fallback.
+* Scrub remaining references to DVSNI out of the letsencrypt code. Decent tour of the codebase.
 
 # 2015-11-17
 * Approve [nginx HTTPS redirection](https://github.com/letsencrypt/letsencrypt/pull/1372) for merge.
