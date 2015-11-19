@@ -10,7 +10,8 @@ Done Things
 
 ## 2015-11-19
 * [Remove remaining mentions of DVSNI from letsencrypt.](https://github.com/letsencrypt/letsencrypt/pull/1568)
-* Review [fix for Python unicode errors](https://github.com/mozilla/dxr/pull/492).
+* Review [fix for Python unicode errors](https://github.com/mozilla/dxr/pull/492). Merge it.
+* Design [specifics of an update process for letsencrypt](https://github.com/letsencrypt/letsencrypt/issues/1185#issuecomment-158210841).
 
 ## 2015-11-18
 * Get independent Docker images building for DXR.
