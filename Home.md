@@ -8,12 +8,15 @@ To do
 Done Things
 ===========
 
-# 2015-11-18
+## 2015-11-19
+* https://github.com/letsencrypt/letsencrypt/pull/1568
+
+## 2015-11-18
 * Get independent Docker images building for DXR.
 * With Jeff, decide to try chardet as a fallback for un-decodeable files in DXR and swallow-and-log UnicodeDecodeErrors during Python analysis as a second-level fallback.
 * Scrub remaining references to DVSNI out of the letsencrypt code. Decent tour of the codebase.
 
-# 2015-11-17
+## 2015-11-17
 * Approve [nginx HTTPS redirection](https://github.com/letsencrypt/letsencrypt/pull/1372) for merge.
 * Write long response to a contrib who tested our [Indexing Firefox instructions](https://dxr.readthedocs.org/en/es/indexing-firefox.html) and will update them.
 * Review [Python plugin fix](https://github.com/mozilla/dxr/pull/491) to unbreak indexing of everything.
