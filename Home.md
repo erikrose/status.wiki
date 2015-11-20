@@ -8,6 +8,10 @@ To do
 Done Things
 ===========
 
+## 2015-11-20
+* Design letsencrypt-auto bootstrapping. Leaning toward peep-till-8.0,-then-just-pip strategy, along with probably one-file packing.
+* Flee Jenkins. Figure out Docker migration path.
+
 ## 2015-11-19
 * [Remove remaining mentions of DVSNI from letsencrypt.](https://github.com/letsencrypt/letsencrypt/pull/1568)
 * Review [fix for Python unicode errors](https://github.com/mozilla/dxr/pull/492). Merge it.
