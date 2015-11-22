@@ -8,6 +8,13 @@ To do
 Done Things
 ===========
 
+## 2015-11-22
+* Get Dockerization of CI and dev envs half figured out.
+ * Move the venv inside the source dir so we don't need to reinstall deps every time the container restarts.
+ * Write a `make shell` to support interactive debugging.
+ * Got volume sharing with the host figured out.
+ * `make docker_test` from the host machine runs the DXR tests in Docker. All but a few pass, and those are due to the ES image being misconfigured.
+
 ## 2015-11-20
 * Design letsencrypt-auto bootstrapping. Leaning toward peep-till-8.0,-then-just-pip strategy, along with probably one-file packing.
 * Flee Jenkins. Figure out Docker migration path. docker-machine [makes it fairly easy to share your VCS checkout onto the nested container](https://docs.docker.com/v1.8/installation/mac/#mount-a-volume-on-the-container). Do that. Could even put the whole venv in there to save reinstalls, but mozilla-payments just has the practice of leaving the dev container up for long periods. They manually type `py.test` to test.
