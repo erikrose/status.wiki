@@ -11,7 +11,7 @@ Done Things
 ## 2015-11-22
 * Get Dockerization of CI and dev envs half figured out.
  * Move the venv inside the source dir so we don't need to reinstall deps every time the container restarts.
- * Write a `make shell` to support interactive debugging.
+ * Write a `make docker_shell` to support interactive debugging.
  * Got volume sharing with the host figured out.
  * `make docker_test` from the host machine runs the DXR tests in Docker. All but a few pass, and those are due to the ES image being misconfigured.
 
