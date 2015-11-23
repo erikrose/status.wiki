@@ -8,6 +8,9 @@ To do
 Done Things
 ===========
 
+## 2015-11-23
+* Figured out [why letsencrypt-auto isn't working for people with modern pips](https://github.com/letsencrypt/letsencrypt/issues/1469#issuecomment-158991645).
+
 ## 2015-11-22
 * Get Dockerization of CI and dev envs half figured out.
  * Move the venv inside the source dir so we don't need to reinstall deps every time the container restarts.
