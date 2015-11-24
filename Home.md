@@ -8,8 +8,17 @@ To do
 Done Things
 ===========
 
+## 2015-11-24
+* Got DXR builds going on Travis. Fought and won against file ownership issues. The same issues on Linux dev hosts will have to wait until docker-compose supports a --build-arg option.
+* Moved tooling cruft out of project root.
+* Got images automatically updating before running.
+* Reviewed and merged in [Tom Klein's doc patches](https://github.com/mozilla/dxr/pull/493).
+* Reviewed docs for Vagrant → Docker.
+* Fixed [bug where CI wouldn't necessarily test with the same dependencies we deployed with](https://bugzilla.mozilla.org/show_bug.cgi?id=1220965).
+
 ## 2015-11-23
 * Figured out [why letsencrypt-auto isn't working for people with modern pips](https://github.com/letsencrypt/letsencrypt/issues/1469#issuecomment-158991645).
+* Got docker-compose going, port forwarding figured out.
 
 ## 2015-11-22
 * Get Dockerization of CI and dev envs half figured out.
