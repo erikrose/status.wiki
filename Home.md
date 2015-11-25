@@ -15,6 +15,7 @@ Done Things
 * Reviewed and merged in [Tom Klein's doc patches](https://github.com/mozilla/dxr/pull/493).
 * Reviewed docs for Vagrant → Docker.
 * Fixed [bug where CI wouldn't necessarily test with the same dependencies we deployed with](https://bugzilla.mozilla.org/show_bug.cgi?id=1220965).
+* Plan how deploys will work with Travis. Get Travis sliding a release tag along.
 
 ## 2015-11-23
 * Figured out [why letsencrypt-auto isn't working for people with modern pips](https://github.com/letsencrypt/letsencrypt/issues/1469#issuecomment-158991645).
