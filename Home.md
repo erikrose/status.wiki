@@ -19,7 +19,7 @@ Done Things
 
 ## 2015-11-23
 * Figured out [why letsencrypt-auto isn't working for people with modern pips](https://github.com/letsencrypt/letsencrypt/issues/1469#issuecomment-158991645).
-* Got docker-compose going, port forwarding figured out.
+* Got docker-compose going, port forwarding figured out, and many other bits lost to the mists of git rebase.
 
 ## 2015-11-22
 * Get Dockerization of CI and dev envs half figured out.
