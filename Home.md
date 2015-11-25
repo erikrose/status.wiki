@@ -8,6 +8,10 @@ To do
 Done Things
 ===========
 
+## 2015-11-25
+* letsencrypt-auto. Looked at rustup as another example. It's terrifying, and I don't want to write or maintain one of those in shell.
+* Revised [DVSNI renaming PR](https://github.com/letsencrypt/letsencrypt/pull/1568).
+
 ## 2015-11-24
 * Got DXR builds going on Travis. Fought and won against file ownership issues. The same issues on Linux dev hosts will have to wait until docker-compose supports a --build-arg option.
 * Moved tooling cruft out of project root.
