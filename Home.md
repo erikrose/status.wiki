@@ -13,7 +13,7 @@ Done Things
 * Moved tooling cruft out of project root.
 * Got images automatically updating before running.
 * Reviewed and merged in [Tom Klein's doc patches](https://github.com/mozilla/dxr/pull/493).
-* Reviewed docs for Vagrant → Docker.
+* Revised docs for Vagrant → Docker.
 * Fixed [bug where CI wouldn't necessarily test with the same dependencies we deployed with](https://bugzilla.mozilla.org/show_bug.cgi?id=1220965).
 * Plan how deploys will work with Travis. Get Travis sliding a release tag along.
 
