@@ -9,8 +9,9 @@ Done Things
 ===========
 
 ## 2015-11-25
-* letsencrypt-auto. Looked at rustup as another example. It's terrifying, and I don't want to write or maintain one of those in shell.
+* letsencrypt-auto. Looked at rustup as another example. It's terrifying, and I don't want to write or maintain one of those in shell. Came up with [a design that doesn't complicate things tooooo much](https://github.com/letsencrypt/letsencrypt/issues/1572#issuecomment-159827232).
 * Revised [DVSNI renaming PR](https://github.com/letsencrypt/letsencrypt/pull/1568).
+* [Ported DXR deploy script to Travis.](https://github.com/mozilla/dxr/commit/060137c2e17ba5744ccc190f0e1c98f41a9879f1)
 
 ## 2015-11-24
 * Got DXR builds going on Travis. Fought and won against file ownership issues. The same issues on Linux dev hosts will have to wait until docker-compose supports a --build-arg option.
