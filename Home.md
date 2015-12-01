@@ -8,6 +8,9 @@ To do
 Done Things
 ===========
 
+## 2015-12-01
+* Merged DXR docker branch. We're now on Docker, not Vagrant! And Travis, not Jenkins! And elsewhere, not PHX1! Babysat the deploy. Went pretty smoothly.
+
 ## Highlights since 2015-11-11
 ### DXR
 * Port DXR to Docker and Travis (which supports nested Docker as of August). No more flakey tests. No more allocating RAM on Linux dev envs. No more dependency on boxes people don't love. Better factoring opportunities with prod.
