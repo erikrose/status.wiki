@@ -14,7 +14,8 @@ Done Things
 ## Highlights since 2015-11-11
 ### DXR
 * Port DXR to Docker and Travis (which supports nested Docker as of August). No more flakey tests. No more allocating RAM on Linux dev envs. No more dependency on boxes people don't love. Better factoring opportunities with prod.
-* [Ported DXR deploy script to Travis.](https://github.com/mozilla/dxr/commit/060137c2e17ba5744ccc190f0e1c98f41a9879f1)* Chase down [broken buglink on prod](https://bugzilla.mozilla.org/show_bug.cgi?id=1212597#c1), which turned out to be a [configobj bug](https://github.com/DiffSK/configobj/issues/97). Worked around it with [a config patch](https://github.com/klibby/dxr-docker/pull/6).
+* [Ported DXR deploy script to Travis.](https://github.com/mozilla/dxr/commit/060137c2e17ba5744ccc190f0e1c98f41a9879f1)
+* Chase down [broken buglink on prod](https://bugzilla.mozilla.org/show_bug.cgi?id=1212597#c1), which turned out to be a [configobj bug](https://github.com/DiffSK/configobj/issues/97). Worked around it with [a config patch](https://github.com/klibby/dxr-docker/pull/6).
 * Reviewed and merged [restoration of overridden/overrides context menus for C++](https://github.com/mozilla/dxr/pull/489).
 * Merge a major doc update from a contrib.
 * Fixed [bug where CI wouldn't necessarily test with the same dependencies we deployed with](https://bugzilla.mozilla.org/show_bug.cgi?id=1220965).
