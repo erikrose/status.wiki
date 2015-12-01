@@ -8,6 +8,27 @@ To do
 Done Things
 ===========
 
+## Highlights since 2015-11-11
+### DXR
+* Port DXR to Docker and Travis (which supports nested Docker as of August). No more flakey tests. No more allocating RAM on Linux dev envs. No more dependency on boxes people don't love. Better factoring opportunities with prod.
+* Chase down [broken buglink on prod](https://bugzilla.mozilla.org/show_bug.cgi?id=1212597#c1), which turned out to be a [configobj bug](https://github.com/DiffSK/configobj/issues/97). Worked around it with [a config patch](https://github.com/klibby/dxr-docker/pull/6).
+* Reviewed and merged [restoration of overridden/overrides context menus for C++](https://github.com/mozilla/dxr/pull/489).
+* Merge a major doc update from a contrib.
+* Fixed [bug where CI wouldn't necessarily test with the same dependencies we deployed with](https://bugzilla.mozilla.org/show_bug.cgi?id=1220965).
+* [Ported DXR deploy script to Travis.](https://github.com/mozilla/dxr/commit/060137c2e17ba5744ccc190f0e1c98f41a9879f1)
+
+### Let's Encrypt
+* [Plan letsencrypt non-dev release machinery.](https://github.com/letsencrypt/letsencrypt/issues/1185#issuecomment-156309112). Currently implementing it.
+* Reviewed [nginx directive deduplication patch](https://github.com/letsencrypt/letsencrypt/pull/1388) and okayed for mege.
+* Reviewed [nginx HTTPS redirection](https://github.com/letsencrypt/letsencrypt/pull/1372).
+* [Remove remaining mentions of DVSNI from letsencrypt.](https://github.com/letsencrypt/letsencrypt/pull/1568)
+* Figured out [why letsencrypt-auto isn't working for people with modern pips](https://github.com/letsencrypt/letsencrypt/issues/1469#issuecomment-158991645).
+* Got it to the point where it can look up the latest LE release on PyPI, hit the corresponding GH tag, pull down the le_auto script and signature from there, check the signature, upgrade itself, and run the upgraded version.
+
+### Other
+* [Advised Cliquet on use of peep](https://github.com/mozilla-services/cliquet/issues/273#issuecomment-156567214).
+
+
 ## 2015-12-01
 * Figured out what was wrong with my heredocs (quoted terminators). Merge le-auto with old le-auto to make it make venvs and bootstrap OS packages.
 
