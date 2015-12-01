@@ -8,6 +8,15 @@ To do
 Done Things
 ===========
 
+## 2015-12-01
+* Figured out what was wrong with my heredocs (quoted terminators). Merge le-auto with old le-auto to make it make venvs and bootstrap OS packages.
+
+## 2015-11-30
+* More letsencrypt-auto. Now it can upgrade itself and run the upgraded version.
+
+## 2015-11-29
+* Got release-suitable letsencrypt-auto to the point where it can look up the latest LE release on PyPI, hit the corresponding GH tag, pull down the le_auto script and signature from there, and check the signature.
+
 ## 2015-11-25
 * letsencrypt-auto. Looked at rustup as another example. It's terrifying, and I don't want to write or maintain one of those in shell. Came up with [a design that doesn't complicate things tooooo much](https://github.com/letsencrypt/letsencrypt/issues/1572#issuecomment-159827232).
 * Revised [DVSNI renaming PR](https://github.com/letsencrypt/letsencrypt/pull/1568).
