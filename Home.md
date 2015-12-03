@@ -8,8 +8,14 @@ To do
 Done Things
 ===========
 
+## 2015-12-02
+* Gather requirement hashes for LE.
+* With kouk, make peep compatible with pip 7.x. Release peep 2.5.
+* Work on le-auto some more. Make --no-self-upgrade public for paranoid users. rm temp dirs when done. Bootstrap only if needed. Move venv creation to Phase 2. (Besides the practical benefit of ensuring there's a venv if a user passes --no-self-upgrade, this has the philosophical advantage of making Phase 1 more minimal, giving us more latitude to change behavior in updates.) Fix bugs and test.
+
 ## 2015-12-01
 * Merged DXR docker branch. We're now on Docker, not Vagrant! And Travis, not Jenkins! And elsewhere, not PHX1! Babysat the deploy. Went pretty smoothly.
+* Worked on letsencrypt-auto. Build a build system to create the monolithic script out of manageable pieces. Refactored bootstrap scripts and made them private. le-auto will now do bootstrapping itself, automatically dispatching by OS rather than making people read dev docs. Simplified dev docs.
 
 ## Highlights since 2015-11-11
 ### DXR
