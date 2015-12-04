@@ -8,6 +8,12 @@ To do
 Done Things
 ===========
 
+## 2015-12-04
+* Make le-auto testable. Make the hard-coded things replacement via env vars. Create a Python HTTPS server and test harness that uses a fake CA with a cert issued to localhost. Teach openssl to trust my fake CA.
+
+## 2015-12-03
+* Teach le-auto to upgrade (itself in Phase 1, LE in Phase 2) only when necessary. This makes everything wonderfully elegant: each phase checks the staleness only of what it owns the upgrade process for. (46779da3b5eea7b4a768820eab24bd417b746e50 and 5cc69d92e7fc67c52a967af9f9af65df1016d177)
+
 ## 2015-12-02
 * Gather requirement hashes for LE.
 * With kouk, make peep compatible with pip 7.x. Release peep 2.5.
