@@ -9,7 +9,7 @@ Done Things
 ===========
 
 ## 2015-12-14
-* [Make venv access in Docker on non-Linux platforms 10x faster.](https://github.com/mozilla/dxr/pull/499)
+* [Make venv access in Docker on non-Linux platforms 10x faster.](https://github.com/mozilla/dxr/pull/499) This means we can interact during development at a reasonable rate while still not rebuilding our venv every time we tear down the container.
 
 ## Mozlando
 * Led Sgt. Rose's Lonely Coders Club BOF. Talked about giving away and shutting down projects, care and feeding of contribs, and lots more.
