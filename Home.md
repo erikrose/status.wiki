@@ -8,6 +8,13 @@ To do
 Done Things
 ===========
 
+## 2015-12-14
+* [Make venv access in Docker on non-Linux platforms 10x faster.](https://github.com/mozilla/dxr/pull/499)
+
+## Mozlando
+* Led Sgt. Rose's Lonely Coders Club BOF. Talked about giving away and shutting down projects, care and feeding of contribs, and lots more.
+* With fubar, decided not to factor out package installation on indexers between prod and dev. It's about 5 package names, so the cross-repo glue isn't worth it.
+
 ## 2015-12-04
 * Make le-auto testable. Make the hard-coded things replacement via env vars. Create a Python HTTPS server and test harness that uses a fake CA with a cert issued to localhost. Teach openssl to trust my fake CA.
 
