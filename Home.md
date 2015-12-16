@@ -10,6 +10,7 @@ Done Things
 
 ## 2015-12-16
 * Finish reviewing rust plugin updates.
+* Review and merge [patch that lets us recognize overrides of pure virtual functions](https://github.com/mozilla/dxr/pull/497).
 
 ## 2015-12-15
 * Shared the venv-on-a-data-volume-container approach with jezdez and pmac, who run projects that use docker as a dev environment. It removes the only remaining reservation I had about my approach.
