@@ -8,10 +8,15 @@ To do
 Done Things
 ===========
 
+## 2015-12-17
+* Work on letsencrypt-auto test harness.
+* Have Travis trigger Quay to build a new indexer image when tests pass. This brings us back to full continuous deployment on both the webapp and indexer sides, though Quay itself still fails a lot.
+
 ## 2015-12-16
 * Finish reviewing rust plugin updates.
 * Review and merge [patch that lets us recognize overrides of pure virtual functions](https://github.com/mozilla/dxr/pull/497).
 * Review [recognition of multiple directly overridden virtual methods](https://github.com/mozilla/dxr/pull/500).
+* Work on letsencrypt-auto test harness.
 
 ## 2015-12-15
 * Shared the venv-on-a-data-volume-container approach with jezdez and pmac, who run projects that use docker as a dev environment. It removes the only remaining reservation I had about my approach.
