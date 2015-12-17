@@ -11,6 +11,7 @@ Done Things
 ## 2015-12-17
 * Work on letsencrypt-auto test harness.
 * Have Travis trigger Quay to build a new indexer image when tests pass. This brings us back to full continuous deployment on both the webapp and indexer sides, though Quay itself still fails a lot.
+* Review [Rust-plugin support for Cargo packages](https://github.com/mozilla/dxr/pull/495) like Servo. Merge it into DXR.
 
 ## 2015-12-16
 * Finish reviewing rust plugin updates.
