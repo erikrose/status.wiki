@@ -9,6 +9,10 @@ Done Things
 ===========
 
 ## 2015-12-21
+* Try to get the le-auto tests to pass.
+* Review [DXR patch to offer to search for sub/super-classes only when some exist](https://github.com/mozilla/dxr/pull/502).
+
+## 2015-12-21
 * Got tests for le-auto going to the point that we mock out network IO using a local CA and off-thread HTTPS server, keep the venv segmented off into an ephemeral temp dir, and generate and sign arbitrarily versioned le-auto scripts for testing version-comparison-driven branches.
 
 ## 2015-12-17
