@@ -8,6 +8,9 @@ To do
 Done Things
 ===========
 
+## 2015-12-21
+* Got tests for le-auto going to the point that we mock out network IO using a local CA and off-thread HTTPS server, keep the venv segmented off into an ephemeral temp dir, and generate and sign arbitrarily versioned le-auto scripts for testing version-comparison-driven branches.
+
 ## 2015-12-17
 * Work on letsencrypt-auto test harness.
 * Have Travis trigger Quay to build a new indexer image when tests pass. This brings us back to full continuous deployment on both the webapp and indexer sides, though Quay itself still fails a lot.
