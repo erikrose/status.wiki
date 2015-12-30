@@ -12,6 +12,8 @@ Done Things
 * Sort through vacation emails.
 * Make a design call on [symlink traversals of direct search results](https://bugzilla.mozilla.org/show_bug.cgi?id=1223862#c2).
 * Commit [a non-makeshift fix for compiler plugin builds under clang 3.4](https://github.com/mozilla/dxr/commit/4cf94e6a3ee0ef47f0b060a00bb95da44743c307) to dodge [a transient incompatibility between moz-central and clang 3.5](https://bugzilla.mozilla.org/show_bug.cgi?id=1235053).
+* Review ["Untracked file" bug fix](https://github.com/mozilla/dxr/pull/505#issuecomment-168094692). Let's make it work right, not just better.
+* Review [patch to show subclass/superclass context menu items only when those exist](https://github.com/mozilla/dxr/pull/502). Merge it.
 
 ## 2015-12-21
 * Try to get the le-auto tests to pass.
