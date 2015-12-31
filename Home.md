@@ -8,6 +8,9 @@ To do
 Done Things
 ===========
 
+## 2015-12-31
+* Work on letsencrypt-auto test suite.
+
 ## 2015-12-30
 * Sort through vacation emails.
 * Make a design call on [symlink traversals of direct search results](https://bugzilla.mozilla.org/show_bug.cgi?id=1223862#c2).
