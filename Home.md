@@ -9,7 +9,7 @@ Done Things
 ===========
 
 ## 2016-01-04
-* Work on letsencrypt-auto test suite: add docker to get passwordless sudo (to make the tests noninteractive) and a globally installed fake CA (so we can hit both PyPI and our fake server in one process).
+* Work on letsencrypt-auto test suite: add docker to get passwordless sudo (to make the tests noninteractive) and a globally installed fake CA (so we can hit both PyPI and our fake server in one process). First scenario now passes, demonstrating le-auto's ability to self-upgrade, invoke the new version, and use it to install letsencrypt.
 
 ## 2015-12-31
 * Work on letsencrypt-auto test suite.
