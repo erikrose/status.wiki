@@ -8,6 +8,27 @@ To do
 Done Things
 ===========
 
+## Highlights since 2015-12-01
+### DXR
+* Merged DXR docker branch. We're now on Docker, not Vagrant! And Travis, not Jenkins! And elsewhere, not PHX1! Babysat the deploy. Went pretty smoothly.
+* [Make venv access in Docker on non-Linux platforms 10x faster.](https://github.com/mozilla/dxr/pull/499) This means we can interact during development at a reasonable rate while still not rebuilding our venv every time we tear down the container.
+* Have Travis trigger Quay to build a new indexer image when tests pass. This brings us back to full continuous deployment on both the webapp and indexer sides, though Quay itself still fails a lot.
+* With fubar, decided not to factor out package installation on indexers between prod and dev. It's about 5 package names, so the cross-repo glue isn't worth it.
+
+### Letsencrypt
+* Remake letsencrypt-auto, the beginners' letsencrypt installer. Gets rid of our dependency on git and teaching people to git clone. Collapses it to a single file. Uses hashes and signatures to authenticate what's being installed.
+ * Build a build system to create the monolithic script out of manageable pieces.
+ * Refactor bootstrap scripts and make them private. le-auto will now do bootstrapping itself, automatically dispatching by OS rather than making people read dev docs. Simplified dev docs.
+ * Divide into elegant phases. Each phase checks the staleness only of what it owns the upgrade process for. (46779da3b5eea7b4a768820eab24bd417b746e50 and 5cc69d92e7fc67c52a967af9f9af65df1016d177)
+ * Make le-auto testable. Make the hard-coded things replacement via env vars. Create a Python HTTPS server and test harness that uses a fake CA with a cert issued to localhost. Teach openssl to trust my fake CA.
+ * Got tests for le-auto going to the point that we mock out network IO using a local CA and off-thread HTTPS server, keep the venv segmented off into an ephemeral temp dir, and generate and sign arbitrarily versioned le-auto scripts for testing version-comparison-driven branches.
+ * Work on letsencrypt-auto test suite: add docker to get passwordless sudo (to make the tests noninteractive) and a globally installed fake CA (so we can hit both PyPI and our fake server in one process). First scenario now passes, demonstrating le-auto's ability to self-upgrade, invoke the new version, and use it to install letsencrypt.
+
+### Other
+* With kouk, make peep compatible with pip 7.x. Release peep 2.5.
+* Led Sgt. Rose's Lonely Coders Club BOF. Talked about giving away and shutting down projects, care and feeding of contribs, and lots more.
+
+
 ## 2016-01-04
 * Work on letsencrypt-auto test suite: add docker to get passwordless sudo (to make the tests noninteractive) and a globally installed fake CA (so we can hit both PyPI and our fake server in one process). First scenario now passes, demonstrating le-auto's ability to self-upgrade, invoke the new version, and use it to install letsencrypt.
 
