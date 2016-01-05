@@ -10,7 +10,7 @@ Done Things
 
 ## Highlights since 2015-12-01
 ### DXR
-* Merged DXR docker branch. We're now on Docker, not Vagrant! And Travis, not Jenkins! And elsewhere, not PHX1! Babysat the deploy. Went pretty smoothly.
+* Merged DXR docker branch. We're now on Docker, not Vagrant! And Travis, not Jenkins! And elsewhere, not PHX1! Babysat the deploy. Went pretty smoothly. Over 40 builds, no spurious failures. Jenkins used to fail a third of the time.
 * [Make venv access in Docker on non-Linux platforms 10x faster.](https://github.com/mozilla/dxr/pull/499) This means we can interact during development at a reasonable rate while still not rebuilding our venv every time we tear down the container.
 * Have Travis trigger Quay to build a new indexer image when tests pass. This brings us back to full continuous deployment on both the webapp and indexer sides, though Quay itself still fails a lot.
 * With fubar, decided not to factor out package installation on indexers between prod and dev. It's about 5 package names, so the cross-repo glue isn't worth it.
