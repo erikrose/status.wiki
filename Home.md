@@ -8,6 +8,12 @@ To do
 Done Things
 ===========
 
+## 2016-01-06
+* Get the human-test version of le-auto done.
+
+## 2016-01-05
+* Work toward 100-person human test of le-auto across real-world boxes. Come up with test scenarios, and set up mock infra (package servers, signatures, etc.).
+
 ## Highlights since 2015-12-01
 ### DXR
 * Merged DXR docker branch. We're now on Docker, not Vagrant! And Travis, not Jenkins! And elsewhere, not PHX1! Babysat the deploy. Went pretty smoothly. Over 40 builds, no spurious failures. Jenkins used to fail a third of the time.
