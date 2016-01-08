@@ -8,6 +8,10 @@ To do
 Done Things
 ===========
 
+## 2016-01-08
+* Review cryptography package rollback for letsencrypt.
+* Draft le-auto testing invitation.
+
 ## 2016-01-07
 * Finish le-auto's automated tests.
 
