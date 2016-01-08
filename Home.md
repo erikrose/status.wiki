@@ -12,6 +12,7 @@ Done Things
 * Review cryptography package rollback for letsencrypt.
 * Post [le-auto testing invitation](https://community.letsencrypt.org/t/help-test-the-new-letsencrypt-auto-script/8544).
 * Teach le-auto [how to do conditional dependencies](https://github.com/erikrose/letsencrypt/commit/1d719bd89c54adb5f8a4f225bee870a1e1e886e9).
+* Get le-auto tests running on Travis (and break the Boulder ones, apparently).
 
 ## 2016-01-07
 * Finish le-auto's automated tests.
