@@ -10,7 +10,8 @@ Done Things
 
 ## 2016-01-08
 * Review cryptography package rollback for letsencrypt.
-* Draft le-auto testing invitation.
+* Post [le-auto testing invitation](https://community.letsencrypt.org/t/help-test-the-new-letsencrypt-auto-script/8544).
+* Teach le-auto [how to do conditional dependencies](https://github.com/erikrose/letsencrypt/commit/1d719bd89c54adb5f8a4f225bee870a1e1e886e9).
 
 ## 2016-01-07
 * Finish le-auto's automated tests.
