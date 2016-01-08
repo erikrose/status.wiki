@@ -8,6 +8,9 @@ To do
 Done Things
 ===========
 
+## 2016-01-07
+* Finish le-auto's automated tests.
+
 ## 2016-01-06
 * Get the human-test version of le-auto done.
 
