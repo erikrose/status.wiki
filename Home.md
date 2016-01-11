@@ -8,6 +8,11 @@ To do
 Done Things
 ===========
 
+## 2016-01-11
+* Go through results of public le-auto test.
+* Remove mock from install requirements of LE packages.
+* Remove le-auto tests from Travis until we can get all the other ones passing under sudo:required.
+
 ## 2016-01-08
 * Review cryptography package rollback for letsencrypt.
 * Post [le-auto testing invitation](https://community.letsencrypt.org/t/help-test-the-new-letsencrypt-auto-script/8544).
