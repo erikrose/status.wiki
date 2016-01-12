@@ -13,6 +13,7 @@ Done Things
 * Remove mock from install requirements of LE packages.
 * Remove le-auto tests from Travis until we can get all the other ones passing under sudo:required.
 * Upgrade DXR to peep 2.5.
+* Remove mock as an installation dependencies of LE. This solves the setuptools>=17.1 crasher on old Debian-based distros and simplifies the test setup. Taught all packages to `setup.py test` themselves.
 
 ## 2016-01-08
 * Review cryptography package rollback for letsencrypt.
