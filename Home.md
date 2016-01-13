@@ -8,6 +8,15 @@ To do
 Done Things
 ===========
 
+## 2016-01-12
+* Chase down and fix all test-farm regressions of le-auto:
+ * Fedora 23 crasher due to missing openssl dependency
+ * Ubuntu 14 crasher which I couldn't repro and disappeared on a subsequent run
+* File a new [non-regression bug](https://github.com/letsencrypt/letsencrypt/issues/2158) we turned up.
+* Got manual-testing branch's merge behavior cleaned up. It should be sane in the future.
+* Run a new manual test of le-auto.
+* [Get all tests, even le_auto, working on Travis.](https://github.com/letsencrypt/letsencrypt/commit/7ee23b723af6b7cb62f23f2bfdc2e472d80f89ec)
+
 ## 2016-01-11
 * Go through results of public le-auto test.
 * Remove mock from install requirements of LE packages.
