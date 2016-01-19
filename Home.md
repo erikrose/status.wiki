@@ -10,6 +10,7 @@ Done Things
 
 ## 2016-01-19
 * Review [pyelasticsearch encoding patch](https://github.com/pyelasticsearch/pyelasticsearch/pull/186).
+* Polish [le-auto rewrite](https://github.com/letsencrypt/letsencrypt/issues/1665) yet some more, in an effort to politic it in.
 
 ## 2016-01-15
 * LE: Unconditionalize dependencies, revert moving mock to test_requires, update installed known-good set, and politic toward getting the new le-auto merged.
