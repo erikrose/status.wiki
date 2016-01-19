@@ -8,6 +8,12 @@ To do
 Done Things
 ===========
 
+## 2016-01-19
+* Review [pyelasticsearch encoding patch](https://github.com/pyelasticsearch/pyelasticsearch/pull/186).
+
+## 2016-01-15
+* LE: Unconditionalize dependencies, revert moving mock to test_requires, update installed known-good set, and politic toward getting the new le-auto merged.
+
 ## 2016-01-12
 * Chase down and fix all test-farm regressions of le-auto:
  * Fedora 23 crasher due to missing openssl dependency
