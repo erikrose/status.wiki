@@ -14,6 +14,7 @@ Done Things
 
 ## 2016-01-15
 * LE: Unconditionalize dependencies, revert moving mock to test_requires, update installed known-good set, and politic toward getting the new le-auto merged.
+* Research [what to do about conditional dependencies in LE](https://github.com/letsencrypt/letsencrypt/pull/2182#issuecomment-172099220).
 
 ## 2016-01-12
 * Chase down and fix all test-farm regressions of le-auto:
