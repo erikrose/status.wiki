@@ -11,6 +11,8 @@ Done Things
 ## 2016-01-20
 * Build and try Brave. It's noticeably faster than both Chrome and FF. But a big chunk of the page is taken up by ads, relative to just running an ad blocker. The UI is still under construction.
 * Review [pip-8 compatibility patch for peep](https://github.com/erikrose/peep/pull/113) to ease migration.
+* Help decide what to do about [the version conflict experienced by old le-auto users](https://github.com/letsencrypt/letsencrypt/issues/2243).
+* [Make LE argparse dependency unconditional.](https://github.com/letsencrypt/letsencrypt/pull/2249)
 
 ## 2016-01-19
 * Review [pyelasticsearch encoding patch](https://github.com/pyelasticsearch/pyelasticsearch/pull/186).
