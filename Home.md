@@ -13,6 +13,7 @@ Done Things
 * Review [pip-8 compatibility patch for peep](https://github.com/erikrose/peep/pull/113) to ease migration.
 * Help decide what to do about [the version conflict experienced by old le-auto users](https://github.com/letsencrypt/letsencrypt/issues/2243).
 * [Make LE argparse dependency unconditional.](https://github.com/letsencrypt/letsencrypt/pull/2249)
+* Release peep 3.0, and include race-free upgrade instructions to pip 8.
 
 ## 2016-01-19
 * Review [pyelasticsearch encoding patch](https://github.com/pyelasticsearch/pyelasticsearch/pull/186).
