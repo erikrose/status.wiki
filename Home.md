@@ -8,6 +8,9 @@ To do
 Done Things
 ===========
 
+## 2016-01-21
+* Review and merge [universal wheels for acme](https://github.com/letsencrypt/letsencrypt/pull/2177).
+
 ## 2016-01-20
 * Build and try Brave. It's noticeably faster than both Chrome and FF. But a big chunk of the page is taken up by ads, relative to just running an ad blocker. The UI is still under construction.
 * Review [pip-8 compatibility patch for peep](https://github.com/erikrose/peep/pull/113) to ease migration.
