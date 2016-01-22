@@ -12,6 +12,7 @@ Done Things
 * Review and merge [universal wheels for acme](https://github.com/letsencrypt/letsencrypt/pull/2177).
 * Write up [an upgrade plan from peep to pip 8](https://github.com/erikrose/peep/wiki/UpgradeToPip8).
 * Open [a PR to fix the old le-auto's ConfigArgParse version conflict](https://github.com/kuba/ConfigArgParse/pull/1).
+* [Upgrade LE's peep to 3.0.](https://github.com/letsencrypt/letsencrypt/pull/2257)
 
 ## 2016-01-20
 * Build and try Brave. It's noticeably faster than both Chrome and FF. But a big chunk of the page is taken up by ads, relative to just running an ad blocker. The UI is still under construction.
