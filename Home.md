@@ -10,7 +10,7 @@ Done Things
 
 ## 2016-01-21
 * Review and merge [universal wheels for acme](https://github.com/letsencrypt/letsencrypt/pull/2177).
-* Write up an upgrade plan from peep to pip 8.
+* Write up [an upgrade plan from peep to pip 8](https://github.com/erikrose/peep/wiki/UpgradeToPip8).
 * Open [a PR to fix the old le-auto's ConfigArgParse version conflict](https://github.com/kuba/ConfigArgParse/pull/1).
 
 ## 2016-01-20
