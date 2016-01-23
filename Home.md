@@ -13,6 +13,7 @@ Done Things
 * [Try to make sure unconditional argparse dependency doesn't cause trouble on Arch.](https://github.com/letsencrypt/letsencrypt/pull/2249#issuecomment-173970320)
 * [Explain the weirdness around ConfigArgParse versioning, toward working around a bug in the old le-auto for -v users.](https://github.com/kuba/ConfigArgParse/pull/1#issuecomment-173963940)
 * Prodded by a lot of good questions on the webdev list, whipped up [pipstrap](https://github.com/erikrose/pipstrap).
+* Review [Kuba's testing cleanup](https://github.com/letsencrypt/letsencrypt/pull/2141) (via IRC).
 
 ## 2016-01-21
 * Review and merge [universal wheels for acme](https://github.com/letsencrypt/letsencrypt/pull/2177).
