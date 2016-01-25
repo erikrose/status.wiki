@@ -15,6 +15,7 @@ Done Things
 * Reply to Jack Marr about DXR server specs.
 * Upgrade DXR to peep 3.1.
 * Merged [downgrade of ConfigArgParse to 0.9.3 on LE to dodge old le-auto's misbehavior](https://github.com/letsencrypt/letsencrypt/pull/2248).
+* Noticed that [the Jenkins farm is stuck at an old format version](https://bugzilla.mozilla.org/show_bug.cgi?id=1242790).
 
 ## 2016-01-22
 * [Port a CentOS fix to the new le-auto so we can merge it in and get closer to 0.3.0.](https://github.com/letsencrypt/letsencrypt/pull/2266)
