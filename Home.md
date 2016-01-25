@@ -11,8 +11,9 @@ Done Things
 ## 2016-01-25
 * Release pipstrap.
 * Release peep 3.1.
-* Review Gij's [solution to the DXR scroll blanking bug that only he could reproduce](https://github.com/mozilla/dxr/pull/510).
+* Review Gij's [solution to the DXR scroll blanking bug that only he could reproduce](https://github.com/mozilla/dxr/pull/510). Land it.
 * Reply to Jack Marr about DXR server specs.
+* Upgrade DXR to peep 3.1.
 
 ## 2016-01-22
 * [Port a CentOS fix to the new le-auto so we can merge it in and get closer to 0.3.0.](https://github.com/letsencrypt/letsencrypt/pull/2266)
