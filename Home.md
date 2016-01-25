@@ -8,6 +8,12 @@ To do
 Done Things
 ===========
 
+## 2016-01-25
+* Release pipstrap.
+* Release peep 3.1.
+* Review Gij's [solution to the DXR scroll blanking bug that only he could reproduce](https://github.com/mozilla/dxr/pull/510).
+* Reply to Jack Marr about DXR server specs.
+
 ## 2016-01-22
 * [Port a CentOS fix to the new le-auto so we can merge it in and get closer to 0.3.0.](https://github.com/letsencrypt/letsencrypt/pull/2266)
 * [Try to make sure unconditional argparse dependency doesn't cause trouble on Arch.](https://github.com/letsencrypt/letsencrypt/pull/2249#issuecomment-173970320)
