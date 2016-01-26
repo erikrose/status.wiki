@@ -8,6 +8,10 @@ To do
 Done Things
 ===========
 
+## 2016-01-26
+* [Dug into DXR support for Windows builds](https://bugzilla.mozilla.org/show_bug.cgi?id=1241182) in response to a mail.
+* Reviewed hashin, peepin's successor. Recommended it make sure it's checking HTTPS certs, especially on Python <2.7.9.
+
 ## Weekly Highlights
 ### Let's Encrypt
 * [Port a CentOS fix to the new le-auto so we can merge it in and get closer to 0.3.0.](https://github.com/letsencrypt/letsencrypt/pull/2266)
