@@ -8,10 +8,27 @@ To do
 Done Things
 ===========
 
+## Weekly Highlights
+### Let's Encrypt
+* [Port a CentOS fix to the new le-auto so we can merge it in and get closer to 0.3.0.](https://github.com/letsencrypt/letsencrypt/pull/2266)
+* [Try to make sure unconditional argparse dependency doesn't cause trouble on Arch.](https://github.com/letsencrypt/letsencrypt/pull/2249#issuecomment-173970320)
+* [Explain the weirdness around ConfigArgParse versioning, toward working around a bug in the old le-auto for -v users.](https://github.com/kuba/ConfigArgParse/pull/1#issuecomment-173963940)
+* My new letsencrypt-auto has landed!
+
+### Packaging ecosystem
+* Review [pip-8 compatibility patch for peep](https://github.com/erikrose/peep/pull/113) to ease migration.
+* Release peep 3.0, and include race-free upgrade instructions to pip 8.
+* Write up [an upgrade plan from peep to pip 8](https://github.com/erikrose/peep/wiki/UpgradeToPip8).
+* Prodded by a lot of good questions on the webdev list, whipped up [pipstrap](https://github.com/erikrose/pipstrap).
+
+### DXR
+* Review Gijs' [solution to the DXR scroll blanking bug that only he could reproduce](https://github.com/mozilla/dxr/pull/510). Land it.
+* With fubar, fix DXR indexing farm, which had fallen off the update wagon.
+
 ## 2016-01-25
 * Release pipstrap.
 * Release peep 3.1.
-* Review Gij's [solution to the DXR scroll blanking bug that only he could reproduce](https://github.com/mozilla/dxr/pull/510). Land it.
+* Review Gijs' [solution to the DXR scroll blanking bug that only he could reproduce](https://github.com/mozilla/dxr/pull/510). Land it.
 * Reply to Jack Marr about DXR server specs.
 * Upgrade DXR to peep 3.1.
 * Merged [downgrade of ConfigArgParse to 0.9.3 on LE to dodge old le-auto's misbehavior](https://github.com/letsencrypt/letsencrypt/pull/2248).
@@ -40,6 +57,9 @@ Done Things
 ## 2016-01-19
 * Review [pyelasticsearch encoding patch](https://github.com/pyelasticsearch/pyelasticsearch/pull/186).
 * Polish [le-auto rewrite](https://github.com/letsencrypt/letsencrypt/issues/1665) yet some more, in an effort to politic it in.
+
+## Weekly Highlights
+*
 
 ## 2016-01-15
 * LE: Unconditionalize dependencies, revert moving mock to test_requires, update installed known-good set, and politic toward getting the new le-auto merged.
