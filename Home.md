@@ -8,6 +8,10 @@ To do
 Done Things
 ===========
 
+## 2016-01-27
+* Help shepherd LE 0.3.0 release.
+* Make sure le-auto has py2.6 deps.
+
 ## 2016-01-26
 * [Dug into DXR support for Windows builds](https://bugzilla.mozilla.org/show_bug.cgi?id=1241182) in response to a mail.
 * Reviewed hashin, peepin's successor. Recommended it make sure it's checking HTTPS certs, especially on Python <2.7.9.
