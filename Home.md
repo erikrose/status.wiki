@@ -8,6 +8,14 @@ To do
 Done Things
 ===========
 
+## 2016-01-28
+* Chased down Hello exception spike on 1/26 with Mark. Looks like a spike in 1554 and 1553 (ICE) and sdk.datachannel.sub: likely something wrong on Tokbox's side. They're looking into it.
+* Release pipstrap 1.0.1, with flake8 compliance for easier embedding.
+* pip 8 found 8 missing packages in Socorro's reqs.txt. :-)
+* Reviewed [pip 8 port of Socorro](https://github.com/mozilla/socorro/pull/3179).
+* LE meetings
+* Post invitiation to try new le-auto.
+
 ## 2016-01-27
 * Help shepherd LE 0.3.0 release.
 * Make sure le-auto has py2.6 deps.
