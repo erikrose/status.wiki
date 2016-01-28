@@ -14,7 +14,7 @@ Done Things
 * pip 8 found 8 missing packages in Socorro's reqs.txt. :-)
 * Reviewed [pip 8 port of Socorro](https://github.com/mozilla/socorro/pull/3179).
 * LE meetings
-* Post invitiation to try new le-auto.
+* Post invitation to try new le-auto.
 
 ## 2016-01-27
 * Help shepherd LE 0.3.0 release.
