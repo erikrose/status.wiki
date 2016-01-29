@@ -18,7 +18,7 @@ Done Things
  * Ehsan's got clang-cl builds working on moz-central. He's going to get it into treeherder so they don't regress, perhaps as early as next week. He'll let me know once he has clang-cl loading plugins; he's not sure how to do that right now.
  * Got him set up with DXR docker. He wasn't sure where to put source code so it'd be durable.
  * Apparently, there's a "clang compilation DB", a JSON file full of mappings between source files and the clang commandlines to run over them. The idea is to have a build system generate that, then run a clang-provided tool over it. moz-central's build system does have some support for generating a compilation DB. If we can get that perfected, we can teach DXR how to take in a compilation DB and run each command, dodging the need to invoke an entire arbitrary build system that does unneeded things like generate code and link libs. We might also consider rewriting the clang compiler plugin atop clang's libtooling, which has facilities for reading the compilation DB itself: we wouldn't even need Python to drive it. I'm not sure which would be simpler.
-* Post invitation to try new le-auto.
+* [Add a /code dir to DXR where code to be indexed can live durably.](https://github.com/mozilla/dxr/commit/f3c5db88e8d8d9a5f2394606871952d26a5dee36)
 
 ## 2016-01-27
 * Help shepherd LE 0.3.0 release.
