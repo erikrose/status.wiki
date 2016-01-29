@@ -4,6 +4,8 @@ To do
 * Fix slow -path FILE queries.
 * Direct search should favor real files over symlinks.
 * Rip out case-sensitive checkbox.
+* Post invitation to try new le-auto.
+
 
 Done Things
 ===========
