@@ -6,9 +6,15 @@ To do
 * Rip out case-sensitive checkbox.
 * Post invitation to try new le-auto.
 
-
 Done Things
 ===========
+
+## 2016-01-29
+* Pin rustc. It's broken on Travis. And on prod?
+* Try xhyve again; it looks like the 3GB RAM limit has been repealed.
+ * Got an xhyve-hosted docker-machine up and the container up. Looks good.
+ * The "highly experimental" NFS sharing works.
+ * The only immediately obvious thing to solve is the wrong ownership on the shared dir, probably needing some NFS config.
 
 ## 2016-01-28
 * Chased down Hello exception spike on 1/26 with Mark. Looks like a spike in 1554 and 1553 (ICE) and sdk.datachannel.sub: likely something wrong on Tokbox's side. They're looking into it.
