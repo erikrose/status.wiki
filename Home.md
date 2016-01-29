@@ -4,7 +4,6 @@ To do
 * Fix slow -path FILE queries.
 * Direct search should favor real files over symlinks.
 * Rip out case-sensitive checkbox.
-* Post invitation to try new le-auto.
 
 Done Things
 ===========
@@ -15,6 +14,8 @@ Done Things
  * Got an xhyve-hosted docker-machine up and the container up. Looks good.
  * The "highly experimental" NFS sharing works.
  * The only immediately obvious thing to solve is the wrong ownership on the shared dir, probably needing some NFS config.
+* [Post invitation to try new le-auto.
+](https://community.letsencrypt.org/t/help-test-the-new-letsencrypt-auto-again/9794)
 
 ## 2016-01-28
 * Chased down Hello exception spike on 1/26 with Mark. Looks like a spike in 1554 and 1553 (ICE) and sdk.datachannel.sub: likely something wrong on Tokbox's side. They're looking into it.
