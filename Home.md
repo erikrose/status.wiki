@@ -14,8 +14,8 @@ Done Things
  * Got an xhyve-hosted docker-machine up and the container up. Looks good.
  * The "highly experimental" NFS sharing works.
  * The only immediately obvious thing to solve is the wrong ownership on the shared dir, probably needing some NFS config.
-* [Post invitation to try new le-auto.
-](https://community.letsencrypt.org/t/help-test-the-new-letsencrypt-auto-again/9794)
+* [Post invitation to try new le-auto.](https://community.letsencrypt.org/t/help-test-the-new-letsencrypt-auto-again/9794)
+* [Remove dopey error message from le-auto.](https://github.com/letsencrypt/letsencrypt/pull/2255)
 
 ## 2016-01-28
 * Chased down Hello exception spike on 1/26 with Mark. Looks like a spike in 1554 and 1553 (ICE) and sdk.datachannel.sub: likely something wrong on Tokbox's side. They're looking into it.
