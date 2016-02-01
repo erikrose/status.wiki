@@ -8,6 +8,9 @@ To do
 Done Things
 ===========
 
+## 2016-02-01
+* [Get le-auto tests running on Travis.](https://github.com/letsencrypt/letsencrypt/pull/2318)
+
 ## 2016-01-29
 * Pin rustc. It's broken on Travis. And on prod?
 * Try xhyve again; it looks like the 3GB RAM limit has been repealed.
