@@ -10,6 +10,7 @@ Done Things
 
 ## 2016-02-01
 * [Get le-auto tests running on Travis.](https://github.com/letsencrypt/letsencrypt/pull/2318)
+* Review [peterbe's pip hashing blog article](http://www.peterbe.com/plog/bestest-python-dependencies). Correct the purpose of pipstrap. (It doesn't free you of trust in a local pip.)
 
 ## 2016-01-29
 * Pin rustc. It's broken on Travis. And on prod?
