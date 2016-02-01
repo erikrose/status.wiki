@@ -12,7 +12,7 @@ Done Things
 * [Get le-auto tests running on Travis.](https://github.com/letsencrypt/letsencrypt/pull/2318)
 * Review [peterbe's pip hashing blog article](http://www.peterbe.com/plog/bestest-python-dependencies). Correct the purpose of pipstrap. (It doesn't free you of trust in a local pip.)
 * Reply to a bunch of LE tickets and comments.
-* Review [peepin cert warning](https://github.com/peterbe/hashin/pull/10).
+* Review [hashin cert warning](https://github.com/peterbe/hashin/pull/10).
 
 ## 2016-01-29
 * Pin rustc. It's broken on Travis. And on prod?
