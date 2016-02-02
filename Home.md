@@ -10,6 +10,8 @@ Done Things
 
 ## 2016-02-02
 * Fix [le-auto deps bug under 2.6](https://github.com/letsencrypt/letsencrypt/pull/2343).
+* Move to [ship the new le-auto](https://github.com/letsencrypt/letsencrypt/issues/2332#issuecomment-178892353).
+* Review [new nginx parser](https://github.com/letsencrypt/letsencrypt/pull/2285/files).
 
 ## 2016-02-01
 * [Get le-auto tests running on Travis.](https://github.com/letsencrypt/letsencrypt/pull/2318)
