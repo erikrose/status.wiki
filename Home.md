@@ -15,6 +15,7 @@ Done Things
 * Review [hashin cert warning](https://github.com/peterbe/hashin/pull/10).
 * Review [an improvement to peep's URL-based requirement handling](https://github.com/erikrose/peep/pull/116).
 * Help nrc troubleshoot DXR rust indexing hangs.
+* Chased [an le-auto regression about unittest2](https://github.com/letsencrypt/letsencrypt/issues/2334).
 
 ## 2016-01-29
 * Pin rustc. It's broken on Travis. And on prod?
