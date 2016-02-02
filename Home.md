@@ -8,6 +8,9 @@ To do
 Done Things
 ===========
 
+## 2016-02-02
+* Fix [le-auto deps bug under 2.6](https://github.com/letsencrypt/letsencrypt/pull/2343).
+
 ## 2016-02-01
 * [Get le-auto tests running on Travis.](https://github.com/letsencrypt/letsencrypt/pull/2318)
 * Review [peterbe's pip hashing blog article](http://www.peterbe.com/plog/bestest-python-dependencies). Correct the purpose of pipstrap. (It doesn't free you of trust in a local pip.)
