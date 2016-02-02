@@ -13,6 +13,8 @@ Done Things
 * Review [peterbe's pip hashing blog article](http://www.peterbe.com/plog/bestest-python-dependencies). Correct the purpose of pipstrap. (It doesn't free you of trust in a local pip.)
 * Reply to a bunch of LE tickets and comments.
 * Review [hashin cert warning](https://github.com/peterbe/hashin/pull/10).
+* Review [an improvement to peep's URL-based requirement handling](https://github.com/erikrose/peep/pull/116).
+* Help nrc troubleshoot DXR rust indexing hangs.
 
 ## 2016-01-29
 * Pin rustc. It's broken on Travis. And on prod?
