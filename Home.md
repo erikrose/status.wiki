@@ -9,7 +9,7 @@ Done Things
 ===========
 
 ## 2016-02-03
-* Review [DXR indexer plugin modernizations](https://github.com/mozilla/dxr/pull/507 in horrendous depth.
+* Review [DXR indexer plugin modernizations](https://github.com/mozilla/dxr/pull/507) in horrendous depth.
 
 ## 2016-02-02
 * Fix [le-auto deps bug under 2.6](https://github.com/letsencrypt/letsencrypt/pull/2343).
