@@ -8,6 +8,13 @@ To do
 Done Things
 ===========
 
+## 2016-02-05
+* Get gdb working. Attach to hanging DXR process. Looks like [a concurrent.futures bug](https://github.com/agronholm/pythonfutures/issues/52). Filed. I'm probably going to write my own concurrency stuff out of the multiprocessing primitives.
+
+## 2016-02-04
+* Chase hanging (segfaulting in prod) DXR indexing jobs. Oddly, they're not segfaulting in the process that runs the C++ code; they're crashing during Python-based indexing.
+* Scour the earth for the ancient lore that lets you attach to Python processes using gdb and get Python tracebacks out of them.
+
 ## 2016-02-03
 * Review [DXR indexer plugin modernizations](https://github.com/mozilla/dxr/pull/507) in horrendous depth.
 
