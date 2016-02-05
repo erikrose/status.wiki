@@ -10,6 +10,7 @@ Done Things
 
 ## 2016-02-05
 * Get gdb working. Attach to hanging DXR process. Looks like [a concurrent.futures bug](https://github.com/agronholm/pythonfutures/issues/52). Filed. I'm probably going to write my own concurrency stuff out of the multiprocessing primitives.
+* [PR to make new letsencrypt-auto the main one](https://github.com/letsencrypt/letsencrypt/pull/2383)
 
 ## 2016-02-04
 * Chase hanging (segfaulting in prod) DXR indexing jobs. Oddly, they're not segfaulting in the process that runs the C++ code; they're crashing during Python-based indexing.
