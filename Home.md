@@ -12,6 +12,7 @@ Done Things
 * Disabling concurrency turns the DXR hang into a segfault. Looks like there's a deep, deep recursion in itertools.chain: the C stack is 130768 frame deep. I bet we're overflowing the stack.
 * Chase the segfault [all over creation](https://bugzilla.mozilla.org/show_bug.cgi?id=1246700), confirming a stack overflow, finding that deep nestings of itertools have the potential to overflow the C stack without warning, and devising a solution.
 * Review [macro and macro-ref support](https://github.com/mozilla/dxr/pull/515) for DXR's rust plugin.
+* [Released](https://community.letsencrypt.org/t/announcement-transition-to-the-new-letsencrypt-auto-script/10532) [the new le-auto script](https://github.com/letsencrypt/letsencrypt/pull/2383)!
 
 ## 2016-02-05
 * Get gdb working. Attach to hanging DXR process. Looks like [a concurrent.futures bug](https://github.com/agronholm/pythonfutures/issues/52). Filed. I'm probably going to write my own concurrency stuff out of the multiprocessing primitives.
