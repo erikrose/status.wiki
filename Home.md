@@ -13,7 +13,7 @@ Done Things
 * Chase [a missing-callers bug](https://bugzilla.mozilla.org/show_bug.cgi?id=1247316) around a bit.
 
 ## 2016-02-09
-* Test [clang compiler plugin cleanups](https://github.com/mozilla/dxr/pull/507). This involved a lot of yak shaving, figuring out how to clear away unused docker images, and remaking my docker-machine VM with more HD.
+* Test [clang compiler plugin cleanups](https://github.com/mozilla/dxr/pull/507). This involved a lot of yak shaving so I could build moz-central, figuring out how to clear away unused docker images, and remaking my docker-machine VM with more HD.
 * Help nrc chase rust build hangs.
 * Get all trees indexed at format version 17 and deploy the head of the webapp.
 
