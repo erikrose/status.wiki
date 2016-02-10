@@ -11,6 +11,8 @@ Done Things
 ## 2016-02-10
 * Merge clang compiler plugin cleanups.
 * Chase [a missing-callers bug](https://bugzilla.mozilla.org/show_bug.cgi?id=1247316) around a bit.
+* Try to replicate hang on rust indexing.
+* Give [a hint in the right direction](https://github.com/mozilla/dxr/pull/515) for rust macro indexing support.
 
 ## 2016-02-09
 * Test [clang compiler plugin cleanups](https://github.com/mozilla/dxr/pull/507). This involved a lot of yak shaving so I could build moz-central, figuring out how to clear away unused docker images, and remaking my docker-machine VM with more HD.
