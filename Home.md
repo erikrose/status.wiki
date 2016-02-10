@@ -8,6 +8,15 @@ To do
 Done Things
 ===========
 
+## 2016-02-10
+* Merge clang compiler plugin cleanups.
+* Chase [a missing-callers bug](https://bugzilla.mozilla.org/show_bug.cgi?id=1247316) around a bit.
+
+## 2016-02-09
+* Test [clang compiler plugin cleanups](https://github.com/mozilla/dxr/pull/507). This involved a lot of yak shaving, figuring out how to clear away unused docker images, and remaking my docker-machine VM with more HD.
+* Help nrc chase rust build hangs.
+* Get all trees indexed at format version 17 and deploy the head of the webapp.
+
 ## 2016-02-08
 * Disabling concurrency turns the DXR hang into a segfault. Looks like there's a deep, deep recursion in itertools.chain: the C stack is 130768 frame deep. I bet we're overflowing the stack.
 * Chase the segfault [all over creation](https://bugzilla.mozilla.org/show_bug.cgi?id=1246700), confirming a stack overflow, finding that deep nestings of itertools have the potential to overflow the C stack without warning, and devising a solution.
