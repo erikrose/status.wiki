@@ -12,6 +12,7 @@ Done Things
 * Triaged LE 0.4.0 [release](https://github.com/letsencrypt/letsencrypt/issues/2433) bugs.
 * [Make le-auto recover from any bugs that would have been fixed by deleting the virtualenv.](https://github.com/letsencrypt/letsencrypt/pull/2450)
 * The Rust DXR plugin needs to become more memory-efficient; that's what's causing its indexing to hang: the OOM killer. In the meantime, we'll add more RAM to that VM and perhaps reduce the number of workers (already at 2 via a hack).
+* [Make le-auto --no-self-upgrade bootstrap the OS packages.](https://github.com/letsencrypt/letsencrypt/pull/2451)
 
 ## 2016-02-10
 * Merge clang compiler plugin cleanups.
