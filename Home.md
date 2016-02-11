@@ -8,6 +8,9 @@ To do
 Done Things
 ===========
 
+## 2016-02-11
+* Triaged LE 0.4.0 [release](https://github.com/letsencrypt/letsencrypt/issues/2433) bugs.
+
 ## 2016-02-10
 * Merge clang compiler plugin cleanups.
 * Chase [a missing-callers bug](https://bugzilla.mozilla.org/show_bug.cgi?id=1247316) around a bit.
