@@ -10,6 +10,7 @@ Done Things
 
 ## 2016-02-11
 * Triaged LE 0.4.0 [release](https://github.com/letsencrypt/letsencrypt/issues/2433) bugs.
+* [Make le-auto recover from any bugs that would have been fixed by deleting the virtualenv.](https://github.com/letsencrypt/letsencrypt/pull/2450)
 
 ## 2016-02-10
 * Merge clang compiler plugin cleanups.
