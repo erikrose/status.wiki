@@ -15,6 +15,7 @@ Done Things
 * [Make le-auto --no-self-upgrade bootstrap the OS packages.](https://github.com/letsencrypt/letsencrypt/pull/2451)
 * Triaged le-auto PRs.
  * Ported ["success" message after installation](https://github.com/letsencrypt/letsencrypt/pull/2214) to new le-auto.
+ * Ported [Gentoo fixes](https://github.com/letsencrypt/letsencrypt/pull/2117) to new le-auto.
 
 ## 2016-02-10
 * Merge clang compiler plugin cleanups.
