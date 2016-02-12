@@ -14,8 +14,11 @@ Done Things
  * Port [ancient-python fix](https://github.com/letsencrypt/letsencrypt/pull/2039).
  * Port [brew warning quieting](https://github.com/letsencrypt/letsencrypt/pull/1988).
  * Review [SUDO switch](https://github.com/letsencrypt/letsencrypt/pull/1969).
- * Closed [single-file installer bug](https://github.com/letsencrypt/letsencrypt/pull/1940).
+ * Close [single-file installer bug](https://github.com/letsencrypt/letsencrypt/pull/1940).
  * Ported [var-quoting PR](https://github.com/letsencrypt/letsencrypt/pull/1899).
+ * Ported [always-use-homebrew-python patch](https://github.com/letsencrypt/letsencrypt/pull/1895).
+ * Close [le-auto symlink thing](https://github.com/letsencrypt/letsencrypt/pull/1768).
+ * Say [MacPorts support](https://github.com/letsencrypt/letsencrypt/pull/1763) needs to be brought up to date.
 
 ## 2016-02-11
 * Triaged LE 0.4.0 [release](https://github.com/letsencrypt/letsencrypt/issues/2433) bugs.
