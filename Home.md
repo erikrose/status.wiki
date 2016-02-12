@@ -8,6 +8,15 @@ To do
 Done Things
 ===========
 
+## 2016-02-12
+* Triaged le-auto PRs.
+ * Close [OpenBSD](https://github.com/letsencrypt/letsencrypt/pull/2048) [stuff](https://github.com/letsencrypt/letsencrypt/pull/2211).
+ * Port [ancient-python fix](https://github.com/letsencrypt/letsencrypt/pull/2039).
+ * Port [brew warning quieting](https://github.com/letsencrypt/letsencrypt/pull/1988).
+ * Review [SUDO switch](https://github.com/letsencrypt/letsencrypt/pull/1969).
+ * Closed [single-file installer bug](https://github.com/letsencrypt/letsencrypt/pull/1940).
+ * Ported [var-quoting PR](https://github.com/letsencrypt/letsencrypt/pull/1899).
+
 ## 2016-02-11
 * Triaged LE 0.4.0 [release](https://github.com/letsencrypt/letsencrypt/issues/2433) bugs.
 * [Make le-auto recover from any bugs that would have been fixed by deleting the virtualenv.](https://github.com/letsencrypt/letsencrypt/pull/2450)
