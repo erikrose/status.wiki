@@ -20,6 +20,8 @@ Done Things
  * Close [le-auto symlink thing](https://github.com/letsencrypt/letsencrypt/pull/1768).
  * Say [MacPorts support](https://github.com/letsencrypt/letsencrypt/pull/1763) needs to be brought up to date.
  * Port [shell style fixes](https://github.com/letsencrypt/letsencrypt/pull/1751).
+ * Close [disabling of pip warnings](https://github.com/letsencrypt/letsencrypt/pull/1623).
+
 
 ## 2016-02-11
 * Triaged LE 0.4.0 [release](https://github.com/letsencrypt/letsencrypt/issues/2433) bugs.
