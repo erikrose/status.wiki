@@ -8,6 +8,9 @@ To do
 Done Things
 ===========
 
+## 2016-02-16
+* Garden community contribs: tklein & jmarr.
+
 ## 2016-02-12
 * Triaged le-auto PRs.
  * Close [OpenBSD](https://github.com/letsencrypt/letsencrypt/pull/2048) [stuff](https://github.com/letsencrypt/letsencrypt/pull/2211).
