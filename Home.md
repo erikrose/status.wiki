@@ -13,6 +13,12 @@ Done Things
 * Merge le-auto PRs.
  * Merge [venv deletion on le-auto failure](https://github.com/letsencrypt/letsencrypt/pull/2450)
  * Merge [the true public suitability of --no-self-upgrade](https://github.com/letsencrypt/letsencrypt/pull/2451)
+* Peep
+ * Gardened peep PRs. Closed a few as wontfix, favoring pip 8 instead.
+ * Merged fix for URL-based dependencies in `peep port`.
+ * Release new peep. Update version history.
+ * Update peep in LE: https://github.com/letsencrypt/letsencrypt/pull/2486
+
 
 ## Highlights since 2016-01-26
 ### DXR
