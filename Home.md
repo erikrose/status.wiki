@@ -8,7 +8,13 @@ To do
 Done Things
 ===========
 
-## Highlights
+## 2016-02-16
+* Garden community contribs: tklein & jmarr.
+* Merge le-auto PRs.
+ * Merge [venv deletion on le-auto failure](https://github.com/letsencrypt/letsencrypt/pull/2450)
+ * Merge [the true public suitability of --no-self-upgrade](https://github.com/letsencrypt/letsencrypt/pull/2451)
+
+## Highlights since 2016-01-26
 ### DXR
 * Met with Ehsan, and planned future DXR C++ analysis at a high level. Got him set up with Docker. He's going to move some of the inheritance analysis into the compiler plugin for speed. It turns out we can, in cases, build moz-central under DXR on Windows, so we could index a Windows build.
 * Help nrc troubleshoot DXR rust indexing hangs. The Rust DXR plugin needs to become more memory-efficient; that's what's causing its indexing to hang: the OOM killer. In the meantime, we'll add more RAM to that VM and perhaps reduce the number of workers (already at 2 via a hack).
@@ -42,10 +48,6 @@ Done Things
 * Review [peterbe's pip hashing blog article](http://www.peterbe.com/plog/bestest-python-dependencies). Correct the purpose of pipstrap. (It doesn't free you of trust in a local pip.)
 * Review [hashin cert warning](https://github.com/peterbe/hashin/pull/10).
 * Review [an improvement to peep's URL-based requirement handling](https://github.com/erikrose/peep/pull/116).
-
-
-## 2016-02-16
-* Garden community contribs: tklein & jmarr.
 
 ## 2016-02-12
 * Triaged le-auto PRs.
