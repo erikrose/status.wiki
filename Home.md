@@ -8,6 +8,42 @@ To do
 Done Things
 ===========
 
+## Highlights
+### DXR
+* Met with Ehsan, and planned future DXR C++ analysis at a high level. Got him set up with Docker. He's going to move some of the inheritance analysis into the compiler plugin for speed. It turns out we can, in cases, build moz-central under DXR on Windows, so we could index a Windows build.
+* Help nrc troubleshoot DXR rust indexing hangs. The Rust DXR plugin needs to become more memory-efficient; that's what's causing its indexing to hang: the OOM killer. In the meantime, we'll add more RAM to that VM and perhaps reduce the number of workers (already at 2 via a hack).
+* Review [DXR indexer plugin modernizations](https://github.com/mozilla/dxr/pull/507) in horrendous depth.
+* Chase hanging (segfaulting in prod) DXR indexing jobs. Oddly, they're not segfaulting in the process that runs the C++ code; they're crashing during Python-based indexing. Huge yak-shaving adventure, with setting up gdb to grok Python frames, subtracting stack ptrs, and fun like that. Found and filed [a concurrent.futures bug](https://github.com/agronholm/pythonfutures/issues/52). Turned out to be a stack overflow born of deeply nested itertools calls, itself born of recursive inheritance patterns.
+* Review [macro and macro-ref support](https://github.com/mozilla/dxr/pull/515) for DXR's rust plugin.
+* Get all trees indexed at format version 17 and deploy the head of the webapp.
+
+### Let's Encrypt
+* Help shepherd LE 0.3.0 release, which ships the new le-auto.
+* [Post invitation to try new le-auto.](https://community.letsencrypt.org/t/help-test-the-new-letsencrypt-auto-again/9794)
+* [Get le-auto tests running on Travis.](https://github.com/letsencrypt/letsencrypt/pull/2318)
+* Review [new nginx parser](https://github.com/letsencrypt/letsencrypt/pull/2285/files). Recommend against the approach.
+* [Released](https://community.letsencrypt.org/t/announcement-transition-to-the-new-letsencrypt-auto-script/10532) [the new le-auto script](https://github.com/letsencrypt/letsencrypt/pull/2383)!
+* Triaged about 17 le-auto PRs.
+
+
+### Other
+* Chased down Hello exception spike on 1/26 with Mark. Looks like a spike in 1554 and 1553 (ICE) and sdk.datachannel.sub: likely something wrong on Tokbox's side. They're looking into it.
+* Try xhyve again; it looks like the 3GB RAM limit has been repealed.
+ * Got an xhyve-hosted docker-machine up and the container up. Looks good.
+ * The "highly experimental" NFS sharing works.
+ * The only immediately obvious thing to solve is the wrong ownership on the shared dir, probably needing some NFS config.
+
+
+### Python packaging ecosystem
+* Reviewed hashin, peepin's successor. Recommended it make sure it's checking HTTPS certs, especially on Python <2.7.9.
+* Release pipstrap 1.0.1, with flake8 compliance for easier embedding.
+* pip 8 found 8 missing packages in Socorro's reqs.txt. :-)
+* Reviewed [pip 8 port of Socorro](https://github.com/mozilla/socorro/pull/3179).
+* Review [peterbe's pip hashing blog article](http://www.peterbe.com/plog/bestest-python-dependencies). Correct the purpose of pipstrap. (It doesn't free you of trust in a local pip.)
+* Review [hashin cert warning](https://github.com/peterbe/hashin/pull/10).
+* Review [an improvement to peep's URL-based requirement handling](https://github.com/erikrose/peep/pull/116).
+
+
 ## 2016-02-16
 * Garden community contribs: tklein & jmarr.
 
