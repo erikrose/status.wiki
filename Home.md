@@ -8,8 +8,10 @@ To do
 Done Things
 ===========
 
+## 2016-02-17
+
 ## 2016-02-16
-* Garden community contribs: tklein & jmarr.
+* Garden DXR community contribs: tklein & jmarr.
 * Merge le-auto PRs.
  * Merge [venv deletion on le-auto failure](https://github.com/letsencrypt/letsencrypt/pull/2450)
  * Merge [the true public suitability of --no-self-upgrade](https://github.com/letsencrypt/letsencrypt/pull/2451)
