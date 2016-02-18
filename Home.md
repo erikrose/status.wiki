@@ -10,6 +10,7 @@ Done Things
 
 ## 2016-02-18
 * Finished refactoring CSV map patch. Bench it against moz-central.
+* Reviewed bootstrapper fixes: https://github.com/letsencrypt/letsencrypt/pull/2485.
 
 ## 2016-02-17
 * Chase various LE issues.
