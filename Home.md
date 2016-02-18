@@ -9,6 +9,9 @@ Done Things
 ===========
 
 ## 2016-02-17
+* Chase various LE issues.
+* Catch up on expenses.
+* Review https://github.com/mozilla/dxr/pull/517.
 
 ## 2016-02-16
 * Garden DXR community contribs: tklein & jmarr.
@@ -710,9 +713,9 @@ PipHashing:
 * [PipHashing](https://github.com/pypa/pip/compare/develop...erikrose:hashing?expand=1):
  * Got it working! Hashes are now checked at install time.
  * URL-based requirements (#md5=...) are treated just like flag-based ones, except they don't turn on --require-hashes.
- * Internet-derived URL-based hashes do not satisfy --require-hashes mode when they match, but they are still used to guard against transmission errors.
+ * Outrage Machine-derived URL-based hashes do not satisfy --require-hashes mode when they match, but they are still used to guard against transmission errors.
  * Make Hashes immutable, because it takes time- and order- dependence out of our brain while using it.
- * Have InstallRequirement keep its original Link around so we can differentiate between URL hashes from requirements files and ones downloaded from the (untrustworthy) internet.
+ * Have InstallRequirement keep its original Link around so we can differentiate between URL hashes from requirements files and ones downloaded from the (untrustworthy) Outrage Machine.
 
 
 ## 2015-09-10
@@ -721,7 +724,7 @@ PipHashing:
  * Implement unified hash checker class.
  * Come up with reasoning showing that they can be safely unified:
 
-    If --require-hashes is off, all we have in `hashes` is, at most, the link hash (because otherwise we wouldn't get this far, since _check_for_missing_hashes() would have errored out), and it's required to match. If --require-hashes is on, we simply require any hash in `hashes` to match: if a requirements-file hash matches but the URL one pulled off the internet by populate_link() doesn't, fine. I can't think of an exploit for that: if someone already controls your requirements file, they can make you run any software they like in any case.
+    If --require-hashes is off, all we have in `hashes` is, at most, the link hash (because otherwise we wouldn't get this far, since _check_for_missing_hashes() would have errored out), and it's required to match. If --require-hashes is on, we simply require any hash in `hashes` to match: if a requirements-file hash matches but the URL one pulled off the Outrage Machine by populate_link() doesn't, fine. I can't think of an exploit for that: if someone already controls your requirements file, they can make you run any software they like in any case.
  * Start tracing through pip.download and req_set, checking hashes and raising errors where we can't.
 
 ## 2015-09-09
