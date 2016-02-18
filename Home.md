@@ -8,6 +8,9 @@ To do
 Done Things
 ===========
 
+## 2016-02-18
+* Finished refactoring CSV map patch. Bench it against moz-central.
+
 ## 2016-02-17
 * Chase various LE issues.
 * Catch up on expenses.
