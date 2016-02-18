@@ -11,7 +11,7 @@ Done Things
 ## 2016-02-17
 * Chase various LE issues.
 * Catch up on expenses.
-* Review https://github.com/mozilla/dxr/pull/517.
+* Review https://github.com/mozilla/dxr/pull/517. Start refactoring it.
 
 ## 2016-02-16
 * Garden DXR community contribs: tklein & jmarr.
