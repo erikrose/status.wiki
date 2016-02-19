@@ -11,6 +11,7 @@ Done Things
 ## 2016-02-19
 * Comment on various LE and peep tickets.
 * [Fix](https://github.com/letsencrypt/letsencrypt/pull/2509) the experience of people using the old git-pull-based LE update process.
+* Read and thought about Proposal.
 
 ## 2016-02-18
 * Finished refactoring CSV map patch. Bench it against moz-central. Blocked on [getting m-c to build](https://bugzilla.mozilla.org/show_bug.cgi?id=1249405).
