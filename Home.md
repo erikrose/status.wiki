@@ -8,6 +8,9 @@ To do
 Done Things
 ===========
 
+## 2016-02-19
+* Comment on various LE and peep tickets.
+
 ## 2016-02-18
 * Finished refactoring CSV map patch. Bench it against moz-central. Blocked on [getting m-c to build](https://bugzilla.mozilla.org/show_bug.cgi?id=1249405).
 * Reviewed bootstrapper fixes: https://github.com/letsencrypt/letsencrypt/pull/2485.
