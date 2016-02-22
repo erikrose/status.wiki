@@ -8,6 +8,10 @@ To do
 Done Things
 ===========
 
+## 2016-02-22
+* Blogged [an operational definition of privacy](http://grinchcentral.com/privacy-an-operational-definition).
+* Read and thought about Proposal.
+
 ## 2016-02-19
 * Comment on various LE and peep tickets.
 * [Fix](https://github.com/letsencrypt/letsencrypt/pull/2509) the experience of people using the old git-pull-based LE update process.
