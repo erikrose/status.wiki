@@ -8,6 +8,13 @@ To do
 Done Things
 ===========
 
+## Weekly Highlights
+* Blogged [an operational definition of privacy](http://grinchcentral.com/privacy-an-operational-definition).
+* Proposal
+* New peep with some bug fixes
+* Various letsencrypt-auto patches
+* Reviewed and refactored patch to speed DXR C++ indexing substantially. Blocked on a moz-central build bug atm.
+
 ## 2016-02-22
 * Blogged [an operational definition of privacy](http://grinchcentral.com/privacy-an-operational-definition).
 * Read and thought about Proposal.
