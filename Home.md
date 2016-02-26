@@ -8,6 +8,9 @@ To do
 Done Things
 ===========
 
+## 2016-02-26
+* Merged the restorationg of le-auto's ability to bootstrap on --no-self-upgrade.
+
 ## Weekly Highlights
 * Blogged [an operational definition of privacy](http://grinchcentral.com/privacy-an-operational-definition).
 * Proposal
