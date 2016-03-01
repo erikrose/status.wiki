@@ -8,12 +8,18 @@ To do
 Done Things
 ===========
 
+## 2016-03-01
+* Various meetings
+* Read & commented on v2 Proposal.
+* Chased a few (likely false) LE buglets.
+
 ## 2016-02-29
 * Nothing works. Filed bugs on…
  * [Qualtrics behavior in Firefox](https://github.com/webcompat/web-bugs/issues/2314)
  * webcompat.com itself not working (via IRC)
  * [CSS not loading on the intranet](https://bugzilla.mozilla.org/show_bug.cgi?id=1252202)
  * Then my airmo stream of the weekly meeting just evaporated, and I can't get it back.
+* Assisted with LE 0.4.1 launch.
 
 ## 2016-02-26
 * Merged the restoration of le-auto's ability to bootstrap on --no-self-upgrade.
