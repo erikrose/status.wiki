@@ -8,6 +8,11 @@ To do
 Done Things
 ===========
 
+## 2016-03-02
+* Interview
+* Offered to Recruiting to help improve screening process
+* Chased [LE cryptography bug](https://github.com/letsencrypt/letsencrypt/issues/2588)
+
 ## 2016-03-01
 * Various meetings
 * Read & commented on v2 Proposal.
