@@ -11,7 +11,8 @@ Done Things
 ## 2016-03-02
 * Interview
 * Offered to Recruiting to help improve screening process
-* Chased [LE cryptography bug](https://github.com/letsencrypt/letsencrypt/issues/2588)
+* Chased [LE cryptography bug](https://github.com/letsencrypt/letsencrypt/issues/2588). Turns out there are 2 bugs: a cryptography one which we need to fix by upgrading to the latest, and what's likely a pip 1.5.4 bug about unicode. We'll switch from peep to pipstrap/pip8 to deal with that.
+* Review [various](https://github.com/letsencrypt/letsencrypt/pull/2592) LE bug patches.
 
 ## 2016-03-01
 * Various meetings
