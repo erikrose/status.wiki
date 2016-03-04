@@ -10,7 +10,7 @@ Done Things
 
 ## 2016-03-04
 * [Respond](https://github.com/letsencrypt/letsencrypt/pull/2599#issuecomment-192351738) to RHEL 7 concerns about LE requiring setuptools>=1.0.
-* Get LE onto pip 8 instead of peep.
+* [Get LE onto pip 8 instead of peep.](https://github.com/letsencrypt/letsencrypt/pull/2608)
 * Update pipstrap to work on Python 2.6, like LE needs.
 
 ## 2016-03-03
