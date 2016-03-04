@@ -8,6 +8,15 @@ To do
 Done Things
 ===========
 
+## 2016-03-04
+* [Respond](https://github.com/letsencrypt/letsencrypt/pull/2599#issuecomment-192351738) to RHEL 7 concerns about LE requiring setuptools>=1.0.
+
+## 2016-03-03
+* Chase an LE install issue, resulting in pinning to setuptools>=1.0. Pip's lack of proper dependency resolution was causing pip-install failures.
+* Work on ditching peep in LE for pipstrap and pip8, so we can avoid crashing with unicode errors on ancient pip 1.5.x (or old setuptools or whatever's causing it).
+* [Move some dependencies around](https://github.com/letsencrypt/letsencrypt/pull/2593) to dodge unpinned code installed by a setup_requires in LE's cryptography lib.
+* Review several LE 0.4.2 PRs, like https://github.com/letsencrypt/letsencrypt/pull/2594.
+
 ## 2016-03-02
 * Interview
 * Offered to Recruiting to help improve screening process
