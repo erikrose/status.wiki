@@ -8,6 +8,10 @@ To do
 Done Things
 ===========
 
+## 2016-03-07
+* Chase Travis installation hang of MariaDB add-on on GCE infra.
+* Finish [pip 8 patch](https://github.com/letsencrypt/letsencrypt/pull/2608) for LE.
+
 ## 2016-03-04
 * [Respond](https://github.com/letsencrypt/letsencrypt/pull/2599#issuecomment-192351738) to RHEL 7 concerns about LE requiring setuptools>=1.0.
 * [Get LE onto pip 8 instead of peep.](https://github.com/letsencrypt/letsencrypt/pull/2608)
