@@ -8,6 +8,11 @@ To do
 Done Things
 ===========
 
+## Weekly Highlights
+* Improving recruiting pipeline
+* Proposal back-and-forth
+* LE pip 8 migration, other packaging consulting, and reviews. 0.4.1 is out.
+
 ## 2016-03-07
 * Chase Travis installation hang of MariaDB add-on on GCE infra.
 * Finish [pip 8 patch](https://github.com/letsencrypt/letsencrypt/pull/2608) for LE.
