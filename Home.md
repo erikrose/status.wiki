@@ -8,6 +8,9 @@ To do
 Done Things
 ===========
 
+## 2016-03-08
+* Work around an overzealous wheel cache for `cryptography` in le-auto: the Drown openssl fix was breaking cached wheels.
+
 ## Weekly Highlights
 * Improving recruiting pipeline
 * Proposal back-and-forth
