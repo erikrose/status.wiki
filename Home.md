@@ -8,6 +8,9 @@ To do
 Done Things
 ===========
 
+## 2016-03-11
+* Find the pattern in the Hello drops with 45. It's 2001s, disproportionately from built-ins, so it looks like a regression in 45.
+
 ## 2016-03-10
 * Chase Hello drops with the release of 45.
 
