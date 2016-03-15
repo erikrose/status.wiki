@@ -10,6 +10,7 @@ Done Things
 
 ## 2016-03-15
 * Help Standard8 understand Hello metrics.
+* Report [Dev Edition profile selection not sticking](https://bugzilla.mozilla.org/show_bug.cgi?id=1256991).
 
 ## 2016-03-14
 * Review and merge [peep testing against pip 8.0.2-8.1](https://github.com/erikrose/peep/pull/136).
