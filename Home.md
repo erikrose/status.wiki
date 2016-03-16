@@ -10,6 +10,7 @@ Done Things
 
 ## 2016-03-16
 * Work on indexing moz-{a,b,e,r} on DXR.
+* Develop Ketchup project vision.
 
 ## 2016-03-15
 * Help Standard8 understand Hello metrics.
