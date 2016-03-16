@@ -8,6 +8,9 @@ To do
 Done Things
 ===========
 
+## 2016-03-16
+* Work on indexing moz-{a,b,e,r} on DXR.
+
 ## 2016-03-15
 * Help Standard8 understand Hello metrics.
 * Report [Dev Edition profile selection not sticking](https://bugzilla.mozilla.org/show_bug.cgi?id=1256991).
