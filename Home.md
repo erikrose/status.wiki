@@ -10,6 +10,7 @@ Done Things
 
 ## 2016-03-18
 * Interview
+* Kick off Snuffy with a wiki and invitation.
 
 ## 2016-03-17
 * Read up on making JS tolerable:
