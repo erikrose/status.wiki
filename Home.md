@@ -8,11 +8,15 @@ To do
 Done Things
 ===========
 
+## 2016-03-18
+* Interview
+
 ## 2016-03-17
 * Read up on making JS tolerable:
  * JS: The Good Parts
  * lodash/[ES6](https://www.reindex.io/blog/you-might-not-need-underscore/). lodash normalizes iteration between Arrays and DOMNodeLists.
 * Put together Snuffy project infra.
+* Interview
 
 ## 2016-03-16
 * Work on indexing moz-{a,b,e,r} on DXR.
