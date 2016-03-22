@@ -8,6 +8,11 @@ To do
 Done Things
 ===========
 
+## 2016-03-21
+* Fail to find OmniWeb's relevant source code. Looks like it's gone.
+* Summarize Moz's changes to readability since the Arc90Labs work.
+* Meet with Dietrich and Nick, and collect more prior art, indicators, and extraction facets.
+
 ## 2016-03-18
 * Interview
 * Kick off Snuffy with a wiki and invitation.
