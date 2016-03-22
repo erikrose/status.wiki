@@ -12,6 +12,7 @@ Done Things
 * Fail to find OmniWeb's relevant source code. Looks like it's gone.
 * Summarize Moz's changes to readability since the Arc90Labs work.
 * Meet with Dietrich and Nick, and collect more prior art, indicators, and extraction facets.
+* Here's a [good reference to the state of the front end](https://medium.com/javascript-and-opinions/state-of-the-art-javascript-in-2016-ab67fc68eb0b).
 
 ## 2016-03-18
 * Interview
