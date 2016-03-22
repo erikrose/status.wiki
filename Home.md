@@ -8,6 +8,9 @@ To do
 Done Things
 ===========
 
+## 2016-03-22
+* Get an ES6-to-ES5 compilation pipeline with Babel and node going.
+
 ## 2016-03-21
 * Fail to find OmniWeb's relevant source code. Looks like it's gone.
 * Summarize Moz's changes to readability since the Arc90Labs work.
