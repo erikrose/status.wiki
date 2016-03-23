@@ -8,6 +8,14 @@ To do
 Done Things
 ===========
 
+## Weekly Highlights
+* Figure out how to make JS tolerable. Get an ES6-to-ES5 compilation pipeline with Babel and node going.
+* Collection of more prior art, indicators, and extraction facets for snuffy
+* Help people understand Hello metrics.
+* Find the pattern in the Hello drops with 45. It's 2001s, disproportionately from built-ins, so it looks like a regression in 45.
+* Figure out how to build WebExtensions.
+* Work around an overzealous wheel cache for `cryptography` in le-auto: the Drown openssl fix was breaking cached wheels.
+
 ## 2016-03-22
 * Get an ES6-to-ES5 compilation pipeline with Babel and node going.
 
@@ -30,7 +38,7 @@ Done Things
 
 ## 2016-03-16
 * Work on indexing moz-{a,b,e,r} on DXR.
-* Develop Ketchup project vision.
+* Develop Snuffy project vision.
 
 ## 2016-03-15
 * Help Standard8 understand Hello metrics.
