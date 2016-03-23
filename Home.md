@@ -8,6 +8,9 @@ To do
 Done Things
 ===========
 
+## 2016-03-23
+* Review [clang macro ref tooltip fix](https://github.com/mozilla/dxr/pull/518).
+
 ## Weekly Highlights
 ### Snuffy
 * Figure out how to make JS tolerable. Get an ES6-to-ES5 compilation pipeline with Babel and node going.
