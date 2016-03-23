@@ -9,11 +9,16 @@ Done Things
 ===========
 
 ## Weekly Highlights
+### Snuffy
 * Figure out how to make JS tolerable. Get an ES6-to-ES5 compilation pipeline with Babel and node going.
-* Collection of more prior art, indicators, and extraction facets for snuffy
+* Collection of more prior art, indicators, and extraction facets
+* Figure out how to build WebExtensions.
+
+### Hello
 * Help people understand Hello metrics.
 * Find the pattern in the Hello drops with 45. It's 2001s, disproportionately from built-ins, so it looks like a regression in 45.
-* Figure out how to build WebExtensions.
+
+### Let's Encrypt
 * Work around an overzealous wheel cache for `cryptography` in le-auto: the Drown openssl fix was breaking cached wheels.
 
 ## 2016-03-22
