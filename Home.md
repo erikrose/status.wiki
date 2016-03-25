@@ -9,6 +9,9 @@ Done Things
 ===========
 
 ## 2016-03-25
+* Book Mozlondo travel.
+
+## 2016-03-24
 * Review DXR PRs.
 * Meetingsmeetsingmeetings
 
