@@ -8,6 +8,10 @@ To do
 Done Things
 ===========
 
+## 2016-03-25
+* Review DXR PRs.
+* Meetingsmeetsingmeetings
+
 ## 2016-03-23
 * Review [clang macro ref tooltip fix](https://github.com/mozilla/dxr/pull/518).
 * Review [more accurate Jump To Definition for function refs](https://github.com/mozilla/dxr/pull/522)
