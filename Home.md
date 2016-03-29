@@ -9,6 +9,9 @@ Done Things
 ===========
 
 ## 2016-03-29
+* Got basic text extraction of readability-able content working. Next is fallback text for non-readability-able pages.
+
+## 2016-03-28
 * Peter is hacking away on snuffy. Took it public.
 * Work on text extraction based on Readability code.
 
