@@ -8,6 +8,10 @@ To do
 Done Things
 ===========
 
+## 2016-03-29
+* Peter is hacking away on snuffy. Took it public.
+* Work on text extraction based on Readability code.
+
 ## 2016-03-25
 * Book Mozlondo travel.
 
