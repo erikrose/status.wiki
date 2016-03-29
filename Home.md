@@ -10,6 +10,7 @@ Done Things
 
 ## 2016-03-29
 * Got basic text extraction of readability-able content working. Next is fallback text for non-readability-able pages.
+* Research Rete algo and cogitate on fuzzy rule-based classifiers so we can make this mess more maintainable and extensible (i18n, 3rd party contribs, different extraction facets).
 
 ## 2016-03-28
 * Peter is hacking away on snuffy. Took it public.
