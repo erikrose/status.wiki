@@ -10,7 +10,7 @@ Done Things
 
 ## 2016-03-30
 * Explore various rule-based engines (Rete, etc.) and formulations of rules, Prolog-style.
-* Dig into querySelector[All] impl in FF to see what's efficient. "Not much" is the answer. Go with a single ID selector (or maybe a class one?) for O(1) lookup. Everything else is a DOM tree walk, comparing each node to the selector as we go. I don't see any other fancy indexing.
+* Dig into querySelector[All] impl in FF to see what's efficient. "Not much" is the answer. Go with a single ID selector (or maybe a class one?) for [O(1) lookup](https://dxr.mozilla.org/mozilla-central/source/dom/base/nsDocument.cpp#4993). Everything else is a DOM tree walk, comparing each node to the selector as we go. I don't see any other fancy indexing.
 
 ## 2016-03-29
 * Got basic text extraction of readability-able content working. Next is fallback text for non-readability-able pages.
