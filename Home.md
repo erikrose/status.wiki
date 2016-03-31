@@ -11,6 +11,7 @@ Done Things
 ## 2016-03-31
 * Interview debrief
 * LE meeting. [Advise LE](https://github.com/letsencrypt/letsencrypt/issues/2647#issuecomment-204100916) how to migrate to a new package name.
+* Fix [500s on newly indexed DXR trees](https://bugzilla.mozilla.org/show_bug.cgi?id=1261182).
 
 ## 2016-03-30
 * Explore various rule-based engines (Rete, etc.) and formulations of rules, Prolog-style.
