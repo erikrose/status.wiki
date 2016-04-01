@@ -8,6 +8,9 @@ To do
 Done Things
 ===========
 
+## 2016-04-01
+* Try to get my work todo act together. Try OmniFocus.
+
 ## 2016-03-31
 * Interview debrief
 * LE meeting. [Advise LE](https://github.com/letsencrypt/letsencrypt/issues/2647#issuecomment-204100916) how to migrate to a new package name.
