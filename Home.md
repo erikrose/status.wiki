@@ -8,6 +8,9 @@ To do
 Done Things
 ===========
 
+## 2016-04-04
+* Merge Python 2.6 error-reporting bugfix in pipstrap. Release 1.1.1.
+
 ## 2016-04-01
 * Try to get my work todo act together. Try OmniFocus. It looks like the best bet. You can drag tasks in the Forecast perspective, though it's not shaped like a week, and it's not clear how to target brand new tasks in one step, though you can drag them to the Forecast icon to make them due today and then drag to reschedule. Fantastical is a nice try but looks buggy. GCal on Android might do it but needs a newer version of Android than I have in order to create tasks. BusyCal tries but has a lot of deficiencies. You can only scroll the week view a week at a time, and it doesn't scroll as you drag, which means you can't easily move a task from one week to the next. Same for months. And, of course, when you have to drill in and type a date, you have to guess blindly: you can't see what else is going on on the target date. DayLite had potential but wants $30 a month or $300 to run your own server.
 * [Reply](https://bugzilla.mozilla.org/show_bug.cgi?id=1222572#c4) to tomklein's analysis of DXR /rev/ crasher.
