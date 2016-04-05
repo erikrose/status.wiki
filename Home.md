@@ -9,6 +9,7 @@ Done Things
 ===========
 
 ## 2016-04-04
+* Decide CSS selectors (and thus querySelectorAll) won't suffice for rule engine, as we need to do things like case-insensitive comparison of IDs. querySelector and friends aren't designed to be applied to documents not designed to work with the provided selectors.
 * Merge Python 2.6 error-reporting bugfix in pipstrap. Release 1.1.1.
 * Drill into Firefox querySelector performance. It at least [walks the tree and compares each node to the selector](https://dxr.mozilla.org/mozilla-central/source/dom/base/nsINode.cpp#2660-2673). Single ID selectors [fast-path to a hash](https://dxr.mozilla.org/mozilla-central/source/dom/base/nsDocument.cpp#4993). Class names may too. I don't see any fanciness hidden in the comparison. It looks like an O(>=n) test of each node, following pointers where the selector cares about position in the tree: https://dxr.mozilla.org/mozilla-central/source/layout/style/nsCSSRuleProcessor.cpp#1691. Long, naive, and well-documented. The upshot is, if you want a lookup to be O(1), go with a single ID selector. I actually don't see a fast path for classes or tags, if they're in there. It may be that CSS uses a different code path than querySelector.
 * Read PSU capstone paper. Not much there of use except a little more depth on Chrome's distiller algorithm and their own high-level breakdown of the Readability algo.
