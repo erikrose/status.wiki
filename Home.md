@@ -8,6 +8,10 @@ To do
 Done Things
 ===========
 
+## 2016-04-05
+* Interview
+* Advise LE on gotchas when pip-installing into systemwide env.
+
 ## 2016-04-04
 * Decide CSS selectors (and thus querySelectorAll) won't suffice for rule engine, as we need to do things like case-insensitive comparison of IDs. querySelector and friends aren't designed to be applied to documents not designed to work with the provided selectors.
 * Merge Python 2.6 error-reporting bugfix in pipstrap. Release 1.1.1.
