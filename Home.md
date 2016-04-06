@@ -8,6 +8,11 @@ To do
 Done Things
 ===========
 
+## 2016-04-06
+* Get skeletal matching engine going.
+* Outfit project with jshint.
+* Choose jsdom to code against for exploratory purposes. It uses nwmatcher as its querySelector impl, which at least tries to be fast, falling through to a native querySelector if available. Headless Firefox is a pain, as is PhantomJS. This lets us get something working; later we can bench it in Firefox.
+
 ## 2016-04-05
 * Interview
 * Advise LE on gotchas when pip-installing into systemwide env.
