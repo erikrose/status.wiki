@@ -8,6 +8,10 @@ To do
 Done Things
 ===========
 
+## 2016-04-07
+* MEETINGS!
+* Work on rule executor design. Decide to move to our own data structure instead of trying to shoehorn all search and annotation into the DOM. You can't change tagnames in the DOM (without replacing the element), and tagname is about the only non-unique thing you can search for efficiently, so we might as well have a data structure that is better suited to our multiple scores on multiple axes. Invent cousins() scorer. Come up with a set of rules that could plausibly extract the main text of a page. They're shorter, maybe faster, and maybe harder to defeat than Readabiliy's. We shall see.
+
 ## 2016-04-06
 * Get skeletal matching engine going.
 * Outfit project with jshint.
