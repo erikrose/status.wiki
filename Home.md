@@ -11,6 +11,7 @@ Done Things
 ## 2016-04-11
 * Come up with "rank and yank" division.
 * Come up with "inline texts" idea which eliminates the "parents are always greater" problem and removes a bunch of special-casing.
+* Write should-work inline texts extractor.
 * Simplify to only multiplicative scores. It's not yet clear we'll need more.
 
 ## 2016-04-07
