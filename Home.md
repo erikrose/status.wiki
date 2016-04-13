@@ -8,6 +8,11 @@ To do
 Done Things
 ===========
 
+## 2016-04-12
+* Work on implementation of 2nd design of rule engine.
+* Add ruleset, knowledgebase.
+* Add lots of notes on future possibilities in case I have to bug out in a hurry.
+
 ## 2016-04-11
 * Come up with "rank and yank" division.
 * Come up with "inline texts" idea which eliminates the "parents are always greater" problem and removes a bunch of special-casing.
