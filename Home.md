@@ -8,6 +8,17 @@ To do
 Done Things
 ===========
 
+## 2016-04-15
+* Review [fix for Python recursion crash](https://github.com/mozilla/dxr/pull/524).
+
+## 2016-04-14
+* Reimplement score(), taking into account the new return shape of the rankers.
+* Add initial DOM fact, and implement resultsOf() and its children.
+
+## 2016-04-13
+* Track dirty rules. Despecialize DOM nodes. Hone data types.
+* Start sketching out design 3 for the rule engine, which takes into account the new return shape of rankers.
+
 ## 2016-04-12
 * Work on implementation of 2nd design of rule engine.
 * Add ruleset, knowledgebase.
