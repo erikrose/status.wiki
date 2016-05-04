@@ -8,6 +8,9 @@ To do
 Done Things
 ===========
 
+## 2016-05-04
+* Review [extmatch](https://github.com/mozilla/dxr/pull/533/files) DXR plugin.
+
 ## 2016-04-15
 * Review [fix for Python recursion crash](https://github.com/mozilla/dxr/pull/524).
 
