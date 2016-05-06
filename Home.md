@@ -10,6 +10,7 @@ Done Things
 
 ## 2016-05-06
 * Add a test harness, and turn the simple example into a test.
+* Make Fathom a proper ES6 module.
 
 ## 2016-05-05
 * Get node-inspector-based debugging set up.
