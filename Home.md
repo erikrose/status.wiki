@@ -8,6 +8,15 @@ To do
 Done Things
 ===========
 
+## 2016-05-06
+* Add a test harness, and turn the simple example into a test.
+
+## 2016-05-05
+* Get node-inspector-based debugging set up.
+* Remove Babel in favor of node's new built-in ES6 support.
+* Make linting useful: able to find accidental globals and tolerate of node's.
+* Get rank phase running!
+
 ## 2016-05-04
 * Review [extmatch](https://github.com/mozilla/dxr/pull/533/files) DXR plugin.
 
