@@ -8,6 +8,12 @@ To do
 Done Things
 ===========
 
+## 2016-05-09
+
+* Spin up pelmers.
+* File bug on [Hello head-in-new-window dropping the call](https://bugzilla.mozilla.org/show_bug.cgi?id=1271444).
+* Write Fathom readme.
+
 ## 2016-05-06
 * Add a test harness, and turn the simple example into a test.
 * Make Fathom a proper ES6 module.
