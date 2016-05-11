@@ -8,6 +8,15 @@ To do
 Done Things
 ===========
 
+## 2016-05-11
+* Release peep 3.1.2, a compat fix for pip 8.1.2.
+* Switch Fathom to eslint, which catches more errors and is more extensible.
+
+## 2016-05-10
+* License Fathom under the MPL.
+* Fix various Fathom bugs, and get type-driven rule dispatch test passing.
+* Expand Fathom readme with a decent example.
+
 ## 2016-05-09
 
 * Spin up pelmers.
