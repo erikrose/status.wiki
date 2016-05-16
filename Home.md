@@ -10,7 +10,7 @@ Done Things
 
 ## 2016-05-16
 * Review [case-sensitivity-inference DXR patch](https://github.com/mozilla/dxr/pull/539).
-
+* Review [path promotion DXR patch](https://github.com/mozilla/dxr/pull/541).
 * Polish Fathom infra:
  * fill out package.json
  * move away from `var`, and update lint settings to enforce it
