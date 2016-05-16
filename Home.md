@@ -8,6 +8,11 @@ To do
 Done Things
 ===========
 
+## 2016-05-16
+* Review [case-sensitivity-inference DXR patch](https://github.com/mozilla/dxr/pull/539).
+### Fathom
+ * Polish infra: fill out package.json, move away from `var`, and update lint settings to enforce it.
+
 ## 2016-05-11
 * Release peep 3.1.2, a compat fix for pip 8.1.2.
 * Switch Fathom to eslint, which catches more errors and is more extensible.
