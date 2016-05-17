@@ -8,6 +8,9 @@ To do
 Done Things
 ===========
 
+## 2016-05-17
+* Port the first of jkerim's simple rulesets to Fathom.
+
 ## 2016-05-16
 * Review [case-sensitivity-inference DXR patch](https://github.com/mozilla/dxr/pull/539).
 * Review [path promotion DXR patch](https://github.com/mozilla/dxr/pull/541).
