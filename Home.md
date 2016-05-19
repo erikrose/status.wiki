@@ -8,6 +8,11 @@ To do
 Done Things
 ===========
 
+## 2016-05-18
+* Wrap up tklein's contract, and chat about JS test harnesses.
+* Review [automatic case sensitivity](https://github.com/mozilla/dxr/pull/539) again. r+!
+* Make plans to make plans to merge searchfox into DXR.
+
 ## 2016-05-17
 * Port the first of jkerim's simple rulesets to Fathom.
 
