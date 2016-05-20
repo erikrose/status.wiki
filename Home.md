@@ -9,6 +9,7 @@ Done Things
 ===========
 
 ## 2016-05-20
+* Begin turning the sketch of a readability implementation into a running demo.
 
 ## 2016-05-19
 * Meetingsmeetingsmeetings.
