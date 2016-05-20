@@ -8,6 +8,12 @@ To do
 Done Things
 ===========
 
+## 2016-05-20
+
+## 2016-05-19
+* Meetingsmeetingsmeetings.
+* Talk to billm about merging searchfox into DXR. Roadblocks are DXR's slow indexing, which gives him a bad dev experience and searchfox's non-generality, which would hurt DXR's usefulness on other things than moz-central.
+
 ## 2016-05-18
 * Wrap up tklein's contract, and chat about JS test harnesses.
 * Review [automatic case sensitivity](https://github.com/mozilla/dxr/pull/539) again. r+!
