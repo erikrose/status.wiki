@@ -12,6 +12,7 @@ Done Things
 * Learn about Deep Leaning from Andrew Ng.
 * Research prior art in ML-based entity extraction from the web.
 * Get inlineTexts() feature going.
+* Debiasing Hiring workshop
 
 ## 2016-05-20
 * Begin turning the sketch of a readability implementation into a running demo.
