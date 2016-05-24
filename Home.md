@@ -12,7 +12,7 @@ Done Things
 * Get isBlock() and initial Readability scoring demo going.
 
 ## 2016-05-23
-* Learn about Deep Leaning from Andrew Ng.
+* Learn about Deep Learning from Andrew Ng.
 * Research prior art in ML-based entity extraction from the web.
 * Get inlineTexts() feature going.
 * Debiasing Hiring workshop
