@@ -7,6 +7,12 @@ To do
 Done Things
 ===========
 
+## Weekly Highlights
+### Fathom
+* First yanker: `max(flavor)`
+* Readability demo knows how to score paragraphs based on length of "own text".
+* Started digging into deep learning. Andrew Ng. Tensorflow. OpenCrawl. Wrappers, wrapper learning, WL^2, and other corners of the literature.
+
 ## 2016-05-24
 * Get isBlock() and initial Readability scoring demo going.
 
