@@ -7,6 +7,10 @@ To do
 Done Things
 ===========
 
+## 2016-05-25
+* Rule out Euclidean plane-based (and, more generally, any vector-based) clustering for DOM elements.
+* Review [DXR JS support](https://github.com/mozilla/dxr/pull/546/files).
+
 ## Weekly Highlights
 ### Fathom
 * First yanker: `max(flavor)`
