@@ -18,6 +18,11 @@ Done Things
 * Link-density scaling is implemented.
 * Started digging into deep learning. Andrew Ng. Tensorflow. OpenCrawl. Wrappers, wrapper learning, WL^2, and other corners of the literature.
 
+### DXR
+* It's about to get JS support. Peter ripped off the stuff from billm's fork.
+* It's about to be able to show context in search results.
+* Tom and Peter are reviewing each other's PRs and it's glorious.
+
 ## 2016-05-24
 * Get isBlock() and initial Readability scoring demo going.
 * Implement link-density scaling.
