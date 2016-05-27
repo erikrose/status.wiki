@@ -9,6 +9,7 @@ Done Things
 
 ## 2016-05-27
 * Merge the XPIDL activation into prod.
+* Re-review and merge [macro-definition-tooltip patch](https://github.com/mozilla/dxr/pull/518).
 
 ## 2016-05-26
 * Invite Peter to do a DXR: What's New thing at London.
