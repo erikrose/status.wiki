@@ -7,6 +7,12 @@ To do
 Done Things
 ===========
 
+## 2016-05-27
+* Merge the XPIDL activation into prod.
+
+## 2016-05-26
+* Invite Peter to do a DXR: What's New thing at London.
+
 ## 2016-05-25
 * Rule out Euclidean plane-based (and, more generally, any vector-based) clustering for DOM elements.
 * Review [DXR JS support](https://github.com/mozilla/dxr/pull/546/files).
