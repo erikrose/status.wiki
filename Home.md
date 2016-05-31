@@ -7,6 +7,9 @@ To do
 Done Things
 ===========
 
+## 2016-05-31
+* Chase broken DXR jobs, likely due to OOM killer. Guide Peter in chasing RAM use.
+
 ## 2016-05-27
 * Merge the XPIDL activation into prod.
 * Re-review and merge [macro-definition-tooltip patch](https://github.com/mozilla/dxr/pull/518).
