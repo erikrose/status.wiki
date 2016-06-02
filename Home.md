@@ -7,6 +7,13 @@ To do
 Done Things
 ===========
 
+## 2016-06-02
+* Help Mark Banner understand the Lua behind the Heka-based Hello graphs.
+* Review https://github.com/mozilla/dxr/pull/554 and chase DXR mem crashes with Peter.
+
+## 2016-06-01
+* Come up with a distance metric for DOM nodes. Nokia had some interesting work on that for segmenting pages for mobile devices. It wasn't directly applicable, but it's nice to see some treatment in the literature. Still needs to take interposed siblings into account.
+
 ## 2016-05-31
 * Chase broken DXR jobs, likely due to OOM killer. Guide Peter in chasing RAM use.
 
