@@ -10,10 +10,15 @@ Done Things
 ## 2016-06-03
 * Review [DXR memory cutting](https://github.com/mozilla/dxr/pull/554).
 
+### Fathom
+* Organize into submodules.
+* Test DOM distance algo further: show that similar structures (i.e. by tagName at the moment) rate as closer.
+* Teach distance algo to punish the existence of interposed ("stride") nodes at various levels.
+
 ## 2016-06-02
 * Help Mark Banner understand the Lua behind the Heka-based Hello graphs.
 * Review https://github.com/mozilla/dxr/pull/554 and chase DXR mem crashes with Peter.
-* Implement a little of DOM distance algo.
+* Implement basic DOM distance algo.
 
 ## 2016-06-01
 * Come up with a distance metric for DOM nodes. Nokia had some interesting work on that for segmenting pages for mobile devices. It wasn't directly applicable, but it's nice to see some treatment in the literature. Still needs to take interposed siblings into account.
