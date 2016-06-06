@@ -7,6 +7,9 @@ To do
 Done Things
 ===========
 
+## 2016-06-06
+* Review [fixes for new binary-file handling](https://github.com/mozilla/dxr/pull/557).
+
 ## 2016-06-03
 * Review [DXR memory cutting](https://github.com/mozilla/dxr/pull/554).
 
