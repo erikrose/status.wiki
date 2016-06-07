@@ -7,8 +7,13 @@ To do
 Done Things
 ===========
 
+## 2016-06-07
+* Ship no-globbing patch that makes DXR 100 minutes faster on moz-central.
+* Implement more of Fathom clustering.
+
 ## 2016-06-06
 * Review [fixes for new binary-file handling](https://github.com/mozilla/dxr/pull/557).
+* Work on Fathom clustering. Read up on hierarchal clustering techniques. Settle on single-linkage agglomerative.
 
 ## 2016-06-03
 * Review [DXR memory cutting](https://github.com/mozilla/dxr/pull/554).
