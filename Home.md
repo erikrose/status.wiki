@@ -7,6 +7,10 @@ To do
 Done Things
 ===========
 
+## 2016-06-08
+* Worked on clustering.
+* Merged [fix to make highlighting a zillion times faster on DXR](https://github.com/mozilla/dxr/pull/560).
+
 ## 2016-06-07
 * Ship no-globbing patch that makes DXR 100 minutes faster on moz-central.
 * Implement more of Fathom clustering.
