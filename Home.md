@@ -7,8 +7,11 @@ To do
 Done Things
 ===========
 
-# 2016-06-10
+## 2016-06-10
 * Merge fix for overrides/overriddens across translation units.
+
+## 2016-06-09
+* Get Peter's official goals filed.
 
 ## 2016-06-08
 * Worked on clustering.
