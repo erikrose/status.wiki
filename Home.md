@@ -7,6 +7,9 @@ To do
 Done Things
 ===========
 
+# 2016-06-10
+* Merge fix for overrides/overriddens across translation units.
+
 ## 2016-06-08
 * Worked on clustering.
 * Merged [fix to make highlighting a zillion times faster on DXR](https://github.com/mozilla/dxr/pull/560).
