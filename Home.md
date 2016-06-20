@@ -9,6 +9,7 @@ Done Things
 
 ## 2016-06-20
 * Clean up and land clustering on Fathom master.
+* [Release Fathom 1.0](https://www.npmjs.com/package/fathom-web).
 
 ## 2016-06-10
 * Merge fix for overrides/overriddens across translation units.
