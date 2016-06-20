@@ -7,6 +7,9 @@ To do
 Done Things
 ===========
 
+## 2016-06-20
+* Clean up and land clustering on Fathom master.
+
 ## 2016-06-10
 * Merge fix for overrides/overriddens across translation units.
 
