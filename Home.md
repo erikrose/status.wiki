@@ -7,6 +7,9 @@ To do
 Done Things
 ===========
 
+## 2016-06-21
+* Design most of Fathom 2.0 dialect.
+
 ## 2016-06-20
 * Clean up and land clustering on Fathom master.
 * [Release Fathom 1.0](https://www.npmjs.com/package/fathom-web).
