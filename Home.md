@@ -10,6 +10,7 @@ Done Things
 ## 2016-06-24
 * Review [DXR linting patch](https://github.com/mozilla/dxr/pull/573).
 * Review [path anchoring](https://github.com/mozilla/dxr/pull/574).
+* Review for…const fix for Fathom, so it runs in Firefox's idea of ES6 now.
 
 ## 2016-06-23
 * Various DXR firefighting in response to MXR shutdown
