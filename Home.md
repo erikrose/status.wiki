@@ -7,6 +7,15 @@ To do
 Done Things
 ===========
 
+## 2016-06-27
+* Talk about DXR's updates in weekly project meeting.
+* Review [splitlines factor-up](https://github.com/mozilla/dxr/pull/578/files).
+* File London expenses.
+* Increase text contrast on DXR.
+* Review SELinux docker fix.
+* Revert path search anchoring patch, which was throwing people off.
+* Write up Hello funnel analysis.
+
 ## 2016-06-24
 * Review [DXR linting patch](https://github.com/mozilla/dxr/pull/573).
 * Review [path anchoring](https://github.com/mozilla/dxr/pull/574).
