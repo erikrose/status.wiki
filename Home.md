@@ -7,6 +7,10 @@ To do
 Done Things
 ===========
 
+## 2016-06-28
+* Hello analysis future plans & polish
+* Review [XBL language plugin for DXR](https://github.com/mozilla/dxr/pull/569/files).
+
 ## 2016-06-27
 * Talk about DXR's updates in weekly project meeting.
 * Review [splitlines factor-up](https://github.com/mozilla/dxr/pull/578/files).
@@ -14,6 +18,7 @@ Done Things
 * Increase text contrast on DXR.
 * Review SELinux docker fix.
 * Revert path search anchoring patch, which was throwing people off.
+* Release Fathom 1.1.
 * Write up Hello funnel analysis.
 
 ## 2016-06-24
