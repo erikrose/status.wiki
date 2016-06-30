@@ -7,6 +7,10 @@ To do
 Done Things
 ===========
 
+## 2016-06-29
+* Review a million DXR patches.
+* Make DXR 2-year roadmap and resourcing estimate.
+
 ## 2016-06-28
 * Hello analysis future plans & polish
 * Review [XBL language plugin for DXR](https://github.com/mozilla/dxr/pull/569/files).
