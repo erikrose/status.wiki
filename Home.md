@@ -7,6 +7,17 @@ To do
 Done Things
 ===========
 
+## Weekly Highlights
+* DXR PR
+* 2-year horizon
+* DXR patches like mad. MXR features.
+ * XBL
+ * linter
+ * SELinux for dev
+* Fathom 1.1, now FF native-happy
+* Linter on DXR
+* Hello failure analysis
+
 ## 2016-06-29
 * Review a million DXR patches.
 * Make DXR 2-year roadmap and resourcing estimate.
