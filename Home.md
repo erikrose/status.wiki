@@ -7,6 +7,11 @@ To do
 Done Things
 ===========
 
+# 2016-07-05
+* Review patch to use context-menu cursor over folder links in search results.
+* Review .gitignore /dxr/build patch.
+* Respond to [RFC about incremental builds in DXR](https://github.com/mozilla/dxr/issues/586).
+
 ## Weekly Highlights
 * DXR PR
 * 2-year horizon
