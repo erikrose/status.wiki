@@ -11,6 +11,7 @@ Done Things
 * Review patch to use context-menu cursor over folder links in search results.
 * Review .gitignore /dxr/build patch.
 * Respond to [RFC about incremental builds in DXR](https://github.com/mozilla/dxr/issues/586).
+* Fix [ES6 incompatibilities in DXR JS](https://bugzilla.mozilla.org/show_bug.cgi?id=1283645).
 
 ## Weekly Highlights
 * DXR PR
