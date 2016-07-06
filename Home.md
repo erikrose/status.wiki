@@ -7,6 +7,9 @@ To do
 Done Things
 ===========
 
+# 2016-07-06
+* Fix [additional Safari and IE compatibility bugs in DXR](https://github.com/mozilla/dxr/pull/590).
+
 # 2016-07-05
 * Review patch to use context-menu cursor over folder links in search results.
 * Review .gitignore /dxr/build patch.
