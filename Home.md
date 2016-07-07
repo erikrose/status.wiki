@@ -1,14 +1,9 @@
-To do
-=====
-
-* Fix slow -path FILE queries.
-* Direct search should favor real files over symlinks.
-
 Done Things
 ===========
 
 # 2016-07-06
 * Fix [additional Safari and IE compatibility bugs in DXR](https://github.com/mozilla/dxr/pull/590).
+* Figure out most of Fathom 2.0 syntax.
 
 # 2016-07-05
 * Review patch to use context-menu cursor over folder links in search results.
