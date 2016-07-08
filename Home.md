@@ -1,6 +1,10 @@
 Done Things
 ===========
 
+# 2016-07-08
+* Interview.
+* Review [descriptor plugin](https://github.com/mozilla/dxr/pull/561) again.
+
 # 2016-07-06
 * Fix [additional Safari and IE compatibility bugs in DXR](https://github.com/mozilla/dxr/pull/590).
 * Figure out most of Fathom 2.0 syntax.
