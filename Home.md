@@ -1,15 +1,21 @@
 Done Things
 ===========
 
-# 2016-07-08
+## 2016-07-11
+* Advise on Java DXR plugin and camel-case RFCs.
+* Sort out MXR/DXR redirects.
+* DXR update at weekly meeting
+
+## 2016-07-08
 * Interview.
 * Review [descriptor plugin](https://github.com/mozilla/dxr/pull/561) again.
+* Put together a GTD system for work.
 
-# 2016-07-06
+## 2016-07-06
 * Fix [additional Safari and IE compatibility bugs in DXR](https://github.com/mozilla/dxr/pull/590).
 * Figure out most of Fathom 2.0 syntax.
 
-# 2016-07-05
+## 2016-07-05
 * Review patch to use context-menu cursor over folder links in search results.
 * Review .gitignore /dxr/build patch.
 * Respond to [RFC about incremental builds in DXR](https://github.com/mozilla/dxr/issues/586).
