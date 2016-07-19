@@ -1,6 +1,11 @@
 Done Things
 ===========
 
+## 2016-07-19
+* Get fubar on llvm upgrade for c-c.
+* padenot is fixing mach Ubuntu deps installer to fix m-c.
+* Review XBL plugin again.
+
 ## 2016-07-11
 * Advise on Java DXR plugin and camel-case RFCs.
 * Sort out MXR/DXR redirects.
