@@ -1,6 +1,19 @@
 Done Things
 ===========
 
+## Highlights from the last little while
+### DXR
+* path promotion review
+* XBL review
+* language badging review
+* blame-link line anchors review
+* chasing m-c segfaults and hangs and link errors and in-tree dependency bugs
+* make workers per-tree
+
+### Other
+* writing Constructive Code Reviews talk
+* Oriented 2 new Fathom contribs
+
 ## 2016-07-19
 * Get fubar on llvm upgrade for c-c.
 * padenot is fixing mach Ubuntu deps installer to fix m-c.
