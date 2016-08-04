@@ -1,6 +1,12 @@
 Done Things
 ===========
 
+## Highlights from the week of 8/1/2016
+* moz-central is indexing again.
+* Retooled DXR to [deal with non-Unicode-representable, bag-of-bytes paths](https://github.com/mozilla/dxr/commit/c8924053c7ced8118a2f29c3dcd970f69a9a5f9e) so add-ons tree will index.
+* Gave [a talk about GTD](https://air.mozilla.org/webdev-extravaganza-august-2016/#@17m25s) at WebDev Extravaganza.
+* Fathom 2.0 algo in progress. Language looks really concise, declarative, memorable, DRY.
+
 ## Highlights from the last little while
 ### DXR
 * path promotion review
