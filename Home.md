@@ -1,6 +1,21 @@
 Done Things
 ===========
 
+## Highlights from the week of 8/22/2016
+### Fathom 2
+* bound rulesets w/caches
+* separate caches to get around no way of building === compound objects in JS
+* Is it a problem for multiple rules to take type A and emit the same type? No, it turns out.
+
+### DXR
+* comm-aurora building now thank to an upgrade to clang 3.8.
+* Only addons remains red. Figuring out how to deal with 88MB-long lines without ES timing out.
+* Lost another ES node. Doing DXR new-hardware (or AWS) planning.
+
+### Certbot
+* Solving conditional-packaging problems
+* Wacthing the Certbot shop
+
 ## Highlights from the week of 8/1/2016
 * moz-central is indexing again.
 * Retooled DXR to [deal with non-Unicode-representable, bag-of-bytes paths](https://github.com/mozilla/dxr/commit/c8924053c7ced8118a2f29c3dcd970f69a9a5f9e) so add-ons tree will index.
