@@ -1,6 +1,20 @@
 Done Things
 ===========
 
+## Highlights up till 9/8/2016
+### Fathom
+* Figured out caching delegation scheme
+* Wrote optimizer for type().max()
+* Wrote out() rules, with through() callbacks
+* Decide the semantics of type(): advisory or imperative (both, depending on arg count)
+* Solve "two senses of type()" problem with Side abstraction
+* Implement RHS computation
+* Decide against the abilty to specify additional output types on a constructed RHS, since the last func() overrides all previous ones.
+
+### Other
+* Plone conf sponsorship intro
+* Updated DXR dev env to clang 3.8
+
 ## Highlights from the week of 8/22/2016
 ### Fathom 2
 * bound rulesets w/caches
