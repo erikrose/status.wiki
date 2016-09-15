@@ -14,6 +14,7 @@ Done Things
 
 ### Other
 * Parsimonious 0.7.0 is out, with experimental token-based parsing, unified Python 2/3 codebase, and bug fixes.
+* DXR is moving to AWS (eventually).
 
 ## Highlights up till 9/8/2016
 ### Fathom
