@@ -1,6 +1,19 @@
 Done Things
 ===========
 
+## Highlights up till 9/15/2016
+### Other
+* Parsimonious 0.7.0 is out, with experimental token-based parsing, unified Python 2/3 codebase, and bug fixes.
+### Fathom
+* Decide about many RHS tricky semantics:
+ * `.type().type()` (and anything else of the same name) overrides rather than ANDing or interacting in other hard-to-remember, hard-to-explain ways, even for the multi-arg variant of `type()`
+ * Multi-arg variant of `type()`, which acts as a runtime check and optimizer hint only, is now spelled `typeIn(...)`.
+ * `max()` RHS call is now spelled `scoreUpTo()` to reduce conflation with LHS call of same name.
+ * Decide to have typeIn and scoreUnder apply until explicitly cleared. That way, if somebody did it as a safety thing way up the override chain that you aren't aware of, you won't stomp on it and break their invariants accidentally.
+* Discover that our simple typeMax optimization doesn't work in the face of global scores. We'll disable it for now and do full-on graph traversal post-2.0 if it helps. We'll focus on making/proving the language useful first, and then we'll make it fast.
+* Discover that we need to run downstream rules when you query by type, lest the correct final score not come out.
+* Start designing interaction between type blackboxes so we can both search *in* a header for nav links and build up a Related Items box *from* nav links. An in() and a containing() seem likely.
+
 ## Highlights up till 9/8/2016
 ### Fathom
 * Figured out caching delegation scheme
