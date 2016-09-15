@@ -4,7 +4,9 @@ Done Things
 ## Highlights up till 9/15/2016
 ### Other
 * Parsimonious 0.7.0 is out, with experimental token-based parsing, unified Python 2/3 codebase, and bug fixes.
+
 ### Fathom
+* Finish RHS "should-work" implementation.
 * Decide about many RHS tricky semantics:
  * `.type().type()` (and anything else of the same name) overrides rather than ANDing or interacting in other hard-to-remember, hard-to-explain ways, even for the multi-arg variant of `type()`
  * Multi-arg variant of `type()`, which acts as a runtime check and optimizer hint only, is now spelled `typeIn(...)`.
