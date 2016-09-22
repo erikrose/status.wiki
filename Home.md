@@ -1,6 +1,12 @@
 Done Things
 ===========
 
+## Highlights up till 9/22/2016
+* Designed per-type scoring, which allows optimization. This lets you deliver multiple independent scores per ruleset. It also lets Fathom optimize out downstream rules in many cases, since downstream rules' scores no longer back-propagate to upstream types. In the future, per-type scores will enable complex computations with types as composable units of abstraction, open the possibility of over-such-and-such-a-score yankers, and make non-multiplication-based score factors a possibility. The old behavior remains largely available through `.conserveScore()`.
+* Jkerim saw a demo of Fathom running on iOS by one of our iOS devs.
+* The Fathom-based page-metadata-service is about to roll out to prod Activity Stream.
+* Wrote the last pieces of the type-based optimizer.
+
 ## Highlights up till 9/15/2016
 ### Fathom
 * Finish RHS "should-work" implementation.
