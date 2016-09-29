@@ -1,6 +1,16 @@
 Done Things
 ===========
 
+## Highlights up till 9/29/2016
+### Fathom
+* Finish the bits of the optimizer that TypeLhs needs: mostly rulesWhichMightAdd() and its dependencies.
+* Implement per-type scoring. Design optional score conservation and implement that as well.
+* Make room in the syntax for future composition features. I expect this will be the modal way to build fancier abstractions (types) out of simpler ones, expressing relationships such as in, containing, near, before, and after.
+* Reply about Prox
+
+### Other
+* Review and merge parsimonious fix for crash when comparing Nodes with instances of other classes
+
 ## Highlights up till 9/22/2016
 * Designed per-type scoring, which allows optimization. This lets you deliver multiple independent scores per ruleset. It also lets Fathom optimize out downstream rules in many cases, since downstream rules' scores no longer back-propagate to upstream types. In the future, per-type scores will enable complex computations with types as composable units of abstraction, open the possibility of over-such-and-such-a-score yankers, and make non-multiplication-based score factors a possibility. The old behavior remains largely available through `.conserveScore()`.
 * Jkerim saw a demo of Fathom running on iOS by one of our iOS devs.
