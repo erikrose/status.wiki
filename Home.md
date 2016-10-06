@@ -1,5 +1,21 @@
 Done Things
 ===========
+## Highlights up till 10/6/2016
+### Fathom
+* Write top-level RHS functions (type() etc.).
+* Move clustering to its own module.
+* Squirrel rules away in Ruleset.
+* Make Side immutable so it can be used for DRY.
+* Some interesting tests are now passing.
+
+### DXR
+* Merge proper analysis of chained and nested Python calls.
+* Addons is now indexed!
+* Merge shift-click highlighting fix.
+* Review Switch Tree pinning.
+
+### Other
+* Advised Prox on general ML approaches
 
 ## Highlights up till 9/29/2016
 ### Fathom
