@@ -1,5 +1,8 @@
 Done Things
 ===========
+## Highlights to come
+* Decent Fathom test coverage (80% and rising)
+
 ## Highlights up till 10/6/2016
 ### Fathom
 * Write top-level RHS functions (type() etc.).
