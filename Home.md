@@ -1,7 +1,22 @@
 Done Things
 ===========
-## Highlights to come
-* Decent Fathom test coverage (80% and rising)
+## Highlights up till 2016-10-20
+### Fathom
+* Decent Fathom test coverage (88% and rising)
+* Get the first few simple rulesets running, along with all 3 variants of get() (type, node, arbitrary LHS constraint).
+* Get per-type scores and score conservation (basic and corner cases) both working
+* Some of laziness.
+* A few laziness corner cases to do with rule ordering need to be rethought. Recursion doesn't work with unknown indeterminate output types.
+* .scoreUpTo() constraint
+* .type() constraint on LHS
+* out().through() callbacks
+* Don't call func() or note() callbacks more than necessary.
+* Lots of linter and general cleanliness improvements
+* Submit Fathom elective for Hawaii.
+
+### Other
+* Review Datomish blog post.
+* Help secure our internal mailings in a vague, unspecified way.
 
 ## Highlights up till 10/6/2016
 ### Fathom
