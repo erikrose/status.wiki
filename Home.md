@@ -17,6 +17,7 @@ Done Things
 ### Other
 * Review Datomish blog post.
 * Help secure our internal mailings in a vague, unspecified way.
+* Will be interviews on the Talk Python podcast
 
 ## Highlights up till 10/6/2016
 ### Fathom
