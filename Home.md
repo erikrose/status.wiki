@@ -1,6 +1,21 @@
 Done Things
 ===========
-## Highlights up till 2016-10-20
+## Highlights up to 2016-11-10
+* Recruit new maintainer for more-itertools. [Release 2.3](https://pypi.python.org/pypi/more-itertools/), with lots of new routines and a single codebase for Pythons 2 and 3.
+* Implement Fathom prerequisite-finding.
+* Implement Fathom type reasoning on RHSs.
+* Shut down Hello stats.
+
+## Highlights up to 2016-11-03
+* Show that toposort on subset of rule tree will work.
+* Straighten out PyConAr keynote money.
+* Hawaii Fathom session is on.
+* Submit Fathom lightning talk for Hawaii.
+* Interview on Talk Python To Me.
+* Advise Let's Encrypt on conditional dependencies.
+* Review Switch-Tree-pinning PR.
+
+## Highlights up to 2016-10-20
 ### Fathom
 * Decent Fathom test coverage (88% and rising)
 * Get the first few simple rulesets running, along with all 3 variants of get() (type, node, arbitrary LHS constraint).
