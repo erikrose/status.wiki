@@ -1,5 +1,19 @@
 Done Things
 ===========
+## Highlights up to 2016-12-01
+* Make sure all RHSs require a declared or deduced type.
+* typeIn() is checked too early, before we've taken into account the possibility of the type being inferred from a LHS in the case that func() does not emit a type. Fix that.
+* Get all tests passing.
+* Get to near-100% test coverage.
+* Throw all the things I need to cover into readme.
+* Gather relevant login markup from some representative sites.
+* Start writing Fathom Hawaii session
+* Fix broken DXR deploys.
+
+## Highlights up to 2016-11-17
+* Implement toposort of Fathom rules (and the rest of the theorems that need to be applied in order to ready them for sorting).
+* Write toposort-based executor.
+
 ## Highlights up to 2016-11-10
 * Recruit new maintainer for more-itertools. [Release 2.3](https://pypi.python.org/pypi/more-itertools/), with lots of new routines and a single codebase for Pythons 2 and 3.
 * Implement Fathom prerequisite-finding.
