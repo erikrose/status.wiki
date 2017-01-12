@@ -1,5 +1,19 @@
 Done Things
 ===========
+## Highlights 2017-01-05 to 2017-01-12
+### Fathom
+* Try jsdoc-sphinx. Meh. It overwrites my changes to index.rst when I re-run it.
+* Try sphinx-jsapidoc. Buggy. Fixed an apparent intolerance of .DS_Stores, but still can't get it to work. Says "No documentation found."
+* Get sphinx-autoapi working by fixing some bugs in it (but it makes only reference docs, it turns out).
+* Decide on max/top/maxScore/score/getScore spelling. Going with atMost() on RHS, atLeast() on LHS as the threshold operator, and keeping max() as both "the top 1" and, in future "the top n". Other contenders for "atMost" were most() (whose inverse, least(), on the LHS would falsely suggest "the lowest ones") and under() (which is technically incorrect and so leads to having to read it and then readjust your thought each time). The LHS threshold operator will thus be atLeast().
+* Add a quick practical way of extending rulesets by extracting the rules and re-constructing.
+* Started looking into how to apply SVMs to tune score coefficients (rather than classifying entire pages, which seems to be their obvious application).
+
+### DXR
+* When pulling a file out of a VCS revision, don't assume its containing folder still exists. Fixes bug 1324026.
+* Refactor to create GenerativeTestCase, which should let us write these VCS test cases without tarring up an .hg or .git dir, which is hard to modify or examine and tempts us to couple too many tests together.
+* Add more of an inversion-of-control framework to the base TestCase. Make test_unicode work on Mac (HFS+) hosts.
+
 ## Highlights up to 2016-12-01
 * Make sure all RHSs require a declared or deduced type.
 * typeIn() is checked too early, before we've taken into account the possibility of the type being inferred from a LHS in the case that func() does not emit a type. Fix that.
