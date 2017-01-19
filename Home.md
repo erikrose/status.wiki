@@ -1,7 +1,7 @@
 Done Things
 ===========
 ## Highlights up to 2017-02-19
-* Wrote Readme for 2.0, with routine reference and conceptual stuff
+* Wrote Readme for Fathom 2.0, with routine reference and conceptual stuff
 * Made fnodes lazy (which made ruleset.get(DOM node) inexpensive and killed the type-enumeration-on-fnodes todo)
 * Suggested how to keep certbot-auto from blowing away installed third-party plugins reviewed a patch that does it
 
