@@ -1,5 +1,10 @@
 Done Things
 ===========
+## Highlights up to 2017-02-19
+* Wrote Readme for 2.0, with routine reference and conceptual stuff
+* Made fnodes lazy (which made ruleset.get(DOM node) inexpensive and killed the type-enumeration-on-fnodes todo)
+* Suggested how to keep certbot-auto from blowing away installed third-party plugins reviewed a patch that does it
+
 ## Highlights 2017-01-05 to 2017-01-12
 ### Fathom
 * Try jsdoc-sphinx. Meh. It overwrites my changes to index.rst when I re-run it.
