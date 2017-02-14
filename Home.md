@@ -1,5 +1,13 @@
 Done Things
 ===========
+## Highlights up to 2017-02-14
+* Made plans with Activity Stream to land Fathom in mozilla-central.
+* Release Fathom 2.0.
+* Write really nice docs for 2.0. Get them auto-deploying at https://mozilla.github.io/fathom/.
+* Try 3 Sphinx/JS solutions. None are very good: two are broken, and one is good only for reference docs. Write sphinx-js, which provides a JS autodoc equivalent.
+* Constructive Code Review accepted to PyCon 2017.
+* Merge fix for DXR on clang 3.9 and several other small fixes.
+
 ## Highlights up to 2017-01-19
 * Wrote Readme for Fathom 2.0, with routine reference and conceptual stuff
 * Made fnodes lazy (which made ruleset.get(DOM node) inexpensive and killed the type-enumeration-on-fnodes todo)
