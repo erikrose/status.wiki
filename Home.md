@@ -1,7 +1,12 @@
 Done Things
 ===========
-## Highlights up till 3/15/2017
+## Highlights up to 2017-03-23:
+- Released sphinx-js 1.5-1.5.2, mostly with auto-member stuff, which tersened Fathom docs and made FF docs more feasible.
+- Fathom now uses simulated annealing for rule-weight optimization. Improved score over continuous methods: 30% down to 7%!
+- Talked design for DXR markdown support. Worked on ES ops handoff and troubleshooting.
+- more-itertools 2.6 released
 
+## Highlights up till 3/15/2017
 ### Fathom
 - Discover sigmoid curves, JS obj destructuring in args with defaults, BFGS optimization algo, Powell's method, gradient functions.
 - Take a JS multivariate optimizer for a spin. (That eliminates the need for a .weight() or an .andScore() language element.
