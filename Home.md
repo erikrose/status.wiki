@@ -1,5 +1,38 @@
 Done Things
 ===========
+## Highlights up till 3/15/2017
+
+### Fathom
+- Discover sigmoid curves, JS obj destructuring in args with defaults, BFGS optimization algo, Powell's method, gradient functions.
+- Take a JS multivariate optimizer for a spin. (That eliminates the need for a .weight() or an .andScore() language element.
+- Get a simple content extraction ruleset+function running end to end.
+- Get whitespace-indifferent text-difference-measurement working.
+- Got rhelmer going on moz-central docs with sphinx-js.
+- Cast a True North vision for Clarity browser, true user-agency.
+- Load in some more simple tests, and get the solver to tune coefficients. See if that's sufficient or if we need to add more rules. (We need to add more rules.)
+
+### sphinx-js
+- Is now the best way to document a JS project if you need more than a single MD file. It's pretty much autodoc for JS.
+- Release sphinx-js 1.3 with autoattribute support, and document Fnode class.
+- Release sphinx-js 1.4. Here's a sample of the Firefox internal docs rendered with sphinx-js:    http://foxdocs.org/toolkit/mozapps/extensions/addon-manager/AddonManager.html
+- Wrote Travis deploy script to put rendered docs up on GH Pages
+    - Can't run jsdoc on RTD
+    - Can't upload statics
+    - But you can massage a JS Travis container to run Python and build Sphinx docs.
+
+### Certbot
+- Resolve unconditional argparse dependency PR conflicts (https://github.com/certbot/certbot/pull/2249/)
+- Review no-more-conditional-dependencies patch (https://github.com/certbot/certbot/pull/4313#pullrequestreview-26264764)
+
+### On Podcast.init with Dave Beazley
+- Basic level intro to parsing
+- Bounce around from Windows Scripting Host to Fathom to Probabilistic Parsing to Hy the Python-based Lisp.
+
+### Other
+- Chase m-c JS IndexError (1339802)
+- Review django-tidings Python 3 compat patch (https://github.com/mozilla/django-tidings/pull/27)
+- Read BLENDER paper on differential privacy.
+
 ## Highlights up to 2017-02-14
 * Made plans with Activity Stream to land Fathom in mozilla-central.
 * Release Fathom 2.0.
