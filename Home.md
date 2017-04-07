@@ -1,6 +1,14 @@
 Done Things
 ===========
-## Highlights up to 2017-03-23:
+## Highlights up to 2017-04-07
+- Solve RAM leak in Fathom Readability tuning loop. It was jsdom, which just seems to leak in general, no matter what you do. Facebook is having trouble with it under their Jest test framework as well, for large test suites. To work around it, we just reused the docs rather than reconstructing them each time. Chrome's heap dump comparator is pretty decent.
+- Add more of Readability corpus: we're up to 10 cases. Score started at 8.2%, and then we improved our scorer (collapsing runs of newlines), bringing it down to 7.5%.
+- Started considering header elements as content candidates, bringing our score down to 7.0%.
+- Optimize clustersAndDistances into a plain function rather than a generator. This makes running `node readability.js` (which is largely clustering) 26% faster. Converting *all* the generators doesn't get us consistently better.
+- Note that Levenshteining the final results is fully 30% of the wall clock time of the tests, so that's some additional slowness we don't have to worry about.
+- Found out how to hook Fathom into Firefox web extensions: content scripts. We could also expose Fathom as a library for webexts by providing our own webext hook point, which we can test via a "webext experiment".
+
+## Highlights up to 2017-03-23
 - Released sphinx-js 1.5-1.5.2, mostly with auto-member stuff, which tersened Fathom docs and made FF docs more feasible.
 - Fathom now uses simulated annealing for rule-weight optimization. Improved score over continuous methods: 30% down to 7%!
 - Talked design for DXR markdown support. Worked on ES ops handoff and troubleshooting.
