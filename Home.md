@@ -1,5 +1,12 @@
 Done Things
 ===========
+## 2017-04-17
+* Start documenting annealing-as-coefficient-optimization.
+* Start documenting the rest of the stuff in Fathom 2.1, like clustering within rulesets.
+* Land clustering-within-rulesets.
+* Rethinking cluster routine naming.
+* Update version history for 2.1. It's long; a lot has happened.
+
 ## Highlights up to 2017-04-07
 - Solve RAM leak in Fathom Readability tuning loop. It was jsdom, which just seems to leak in general, no matter what you do. Facebook is having trouble with it under their Jest test framework as well, for large test suites. To work around it, we just reused the docs rather than reconstructing them each time. Chrome's heap dump comparator is pretty decent.
 - Add more of Readability corpus: we're up to 10 cases. Score started at 8.2%, and then we improved our scorer (collapsing runs of newlines), bringing it down to 7.5%.
