@@ -1,5 +1,11 @@
 Done Things
 ===========
+## 2017-04-18
+* Document half of annealer.
+* Bring clustering docs up to snuff with Fathom 2.1.
+* Arrange for Fathom blog post on Hacks.
+* Start outlining Hacks post.
+
 ## 2017-04-17
 * Start documenting annealing-as-coefficient-optimization.
 * Start documenting the rest of the stuff in Fathom 2.1, like clustering within rulesets.
