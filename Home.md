@@ -1,5 +1,10 @@
 Done Things
 ===========
+## 2017-04-19
+* Document Fathom's automatic optimization.
+* Cut download size by not shipping tests or examples.
+* Release Fathom 2.1.
+
 ## 2017-04-18
 * Document half of annealer.
 * Bring clustering docs up to snuff with Fathom 2.1.
