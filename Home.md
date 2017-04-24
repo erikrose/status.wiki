@@ -1,5 +1,15 @@
 Done Things
 ===========
+## 2017-04-21
+* Address comments on Hacks article.
+* Reply to Brad about how to represent certbot's argparse dependency. Maybe we'll give env markers a try.
+* Request Fathom mailing list.
+* Review Voyager docs.
+* Start designing unambiguous entity representation (namepath-ish) for sphinx-js.
+
+## 2017-04-20
+* Draft Fathom Hacks article.
+
 ## 2017-04-19
 * Document Fathom's automatic optimization.
 * Cut download size by not shipping tests or examples.
