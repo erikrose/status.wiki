@@ -1,5 +1,8 @@
 Done Things
 ===========
+## 2017-04-24
+* Work on grammar design for sphinx-js symbol disambiguation.
+
 ## 2017-04-21
 * Address comments on Hacks article.
 * Reply to Brad about how to represent certbot's argparse dependency. Maybe we'll give env markers a try.
