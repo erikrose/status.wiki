@@ -1,5 +1,10 @@
 Done Things
 ===========
+## 2017-04-25
+* Get sphinx-js disambiguation grammar working.
+* Design suffix tree.
+* Submit draft of Fathom article for copy editing.
+
 ## 2017-04-24
 * Work on grammar design for sphinx-js symbol disambiguation.
 
