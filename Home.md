@@ -3,12 +3,12 @@ Done Things
 
 ## Highlights up to 2017-04-27
 * Fathom article up on Hack.m.o
+* Invited Bram to collaborate on Clarity.
 ### sphinx-js
 * Design namepath alternative
 * Design suffix tree disambiguation. Advantages:
   * efficient lookup
   * say what ambiguous alternatives are
-* Bram and Clarity
 
 ## 2017-04-26
 * Get sphinx-js disambiguation visitor working.
