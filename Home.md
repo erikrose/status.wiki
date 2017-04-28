@@ -1,6 +1,14 @@
 Done Things
 ===========
 
+## 2017-04-28
+* Do some press for Fathom.
+* Review dynamic install_requires rollback and Python 3 official support for certbot.
+* Respond to comments on Fathom Hacks article and Hacker News post.
+
+## 2017-04-27
+* Get suffix tree running for sphinx-js. Get parser/visitor running end to end.
+
 ## Highlights up to 2017-04-27
 * Fathom article up on Hack.m.o
 * Invited Bram to collaborate on Clarity.
