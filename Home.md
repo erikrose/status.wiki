@@ -1,6 +1,10 @@
 Done Things
 ===========
 
+## 2017-05-02
+* Long IRC convo with Bram about Solace/Clarity
+* Wired suffix tree and parser into sphinx-js renderers. "Should work."
+
 ## 2017-04-28
 * Do some press for Fathom.
 * Review dynamic install_requires rollback and Python 3 official support for certbot.
