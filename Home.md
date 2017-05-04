@@ -5,6 +5,7 @@ Done Things
 * [Fathom InfoWorld article](http://www.infoworld.com/article/3193330/javascript/javascript-framework-smartens-up-firefox.html)
 * sphinx-js 2.0 released. Now it can support projects of arbitrary size and complexity, because it has a way to disambiguate same-named symbols (one of which would arbitrarily win before). Also has a real parser, so many icky corner-case failures go away.
 * Plotting and scheming about Solace/Clarity
+* Fathom lightning talk (targeting PMs) at Monday Meeting
 
 ## 2017-05-04
 * Make sure Python 3 tests pass and release [sphinx-js](https://pypi.python.org/pypi/sphinx-js/) 2.0.
