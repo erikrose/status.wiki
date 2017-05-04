@@ -1,6 +1,18 @@
 Done Things
 ===========
 
+## Highlights up to 2016-05-04
+* [Fathom InfoWorld article](http://www.infoworld.com/article/3193330/javascript/javascript-framework-smartens-up-firefox.html)
+* sphinx-js 2.0 released. Now it can support projects of arbitrary size and complexity, because it has a way to disambiguate same-named symbols (one of which would arbitrarily win before). Also has a real parser, so many icky corner-case failures go away.
+* Plotting and scheming about Solace/Clarity
+
+## 2017-05-04
+* Make sure Python 3 tests pass and release [sphinx-js](https://pypi.python.org/pypi/sphinx-js/) 2.0.
+
+## 2017-05-03
+* Video convo with Bram, choosing experiments to validate Clarity
+* Debug and write tests for sphinx-js 2.0. Bring readme up to date.
+
 ## 2017-05-02
 * Long IRC convo with Bram about Solace/Clarity
 * Wired suffix tree and parser into sphinx-js renderers. "Should work."
