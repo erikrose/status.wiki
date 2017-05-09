@@ -1,6 +1,12 @@
 Done Things
 ===========
 
+## 2017-05-08
+* Get Hello World dev pane webext working.
+* Learn how to write webextensions: possibilities, scope, a little webpack for node libs.
+* Get webext port of Fathom metadata viewer running.
+* Start polishing PyCon talk.
+
 ## Highlights up to 2016-05-04
 * [Fathom InfoWorld article](http://www.infoworld.com/article/3193330/javascript/javascript-framework-smartens-up-firefox.html)
 * sphinx-js 2.0 released. Now it can support projects of arbitrary size and complexity, because it has a way to disambiguate same-named symbols (one of which would arbitrarily win before). Also has a real parser, so many icky corner-case failures go away.
