@@ -1,6 +1,9 @@
 Done Things
 ===========
 
+## 2017-05-10
+* Make ffmetadata webext use Fathom 2.0, run an Activity Stream ruleset, and benchmark it. It takes 3-5ms most of the time.
+
 ## 2017-05-08
 * Get Hello World dev pane webext working.
 * Learn how to write webextensions: possibilities, scope, a little webpack for node libs.
