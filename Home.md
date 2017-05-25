@@ -1,6 +1,13 @@
 Done Things
 ===========
 
+## Highlights 2017-05-11 through 2017-05-24
+* Gussy up Constructive Code Review talk for PyCon.
+* [Give Constructive Code Review at PyCon.](https://www.youtube.com/watch?v=iNG1a--SIlk) Many people told me it was their favorite talk.
+* Sketch some ideas for finer-grained certbot-auto bootstrapping (of OS packages).
+* Spin up Conda people on certbot-auto. We might be able to replace a few hundred lines of code—and the need to support multiple versions of Python in certbot-auto—with Conda.
+* Review [static function disammiguation](https://github.com/mozilla/dxr/pull/648) in DXR.
+
 ## 2017-05-10
 * Make ffmetadata webext use Fathom 2.0, run an Activity Stream ruleset, and benchmark it. It takes 3-5ms most of the time.
 
