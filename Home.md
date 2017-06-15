@@ -1,5 +1,12 @@
 Done Things
 ===========
+## Highlights through 2017-06-14
+* Fathom has a [new dependency resolution algo](https://github.com/mozilla/fathom/commit/a6886737aa2e19696f9dcfe98d06bbf2e70a6251): more general, simpler, more understandable, more optimal query plans.
+* [Review design](https://github.com/certbot/certbot/issues/2208#issuecomment-308217841) for upgradable bootstrapping in certbot-auto.
+* [Resolve setuptools version conflict.](https://github.com/certbot/certbot/pull/4815)
+* Tweak [PyCon Constructive Code Review](https://www.youtube.com/watch?v=iNG1a--SIlk) talk for Mozilla internal use.
+* Take [one whack at making pipstrap (and thus certbot-auto) work behind the Great Firewall of China](https://github.com/erikrose/pipstrap/pull/9).
+* Put [Fathom roadmap](https://github.com/mozilla/fathom/wiki/Roadmap/) together.
 
 ## Highlights 2017-05-11 through 2017-05-24
 * Gussy up Constructive Code Review talk for PyCon.
