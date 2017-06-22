@@ -1,5 +1,16 @@
 Done Things
 ===========
+## Highlights through 2017-06-22
+### Follow-up to Fathom dependency refactor
+* Add a test to confirm the order of aggregate rules can't matter.
+* Restore error messages when we require an input type that doesn't exist. And add tests which should have been there.
+* Split rules into their own module, separate from rulesets.
+
+### Other
+* Spin up intern: tour of Fathom, tour of optimization harness, tour of Readability ruleset.
+* Arrange evangelism and helping-hand meetings for Fathom at SF.
+* Upgrade DXR to hg 4.x so we can index comm-esr42.
+
 ## Highlights through 2017-06-14
 * Fathom has a [new dependency resolution algo](https://github.com/mozilla/fathom/commit/a6886737aa2e19696f9dcfe98d06bbf2e70a6251): more general, simpler, more understandable, more optimal query plans.
 * [Review design](https://github.com/certbot/certbot/issues/2208#issuecomment-308217841) for upgradable bootstrapping in certbot-auto.
