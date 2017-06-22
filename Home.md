@@ -5,6 +5,7 @@ Done Things
 * Add a test to confirm the order of aggregate rules can't matter.
 * Restore error messages when we require an input type that doesn't exist. And add tests which should have been there.
 * Split rules into their own module, separate from rulesets.
+* Try writing thresholds and realize how much we need a compilation pass.
 
 ### Other
 * Spin up intern: tour of Fathom, tour of optimization harness, tour of Readability ruleset.
