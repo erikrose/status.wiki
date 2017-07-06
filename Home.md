@@ -1,5 +1,12 @@
 Done Things
 ===========
+## Highlights through 2017-07-06
+* Outlined first draft of sphinx-js blog article.
+* Added additionalCost to distance() so we can do visual distances.
+* Got Lars going with Fathom in FF in a webext.
+* Chrome headless tests running except for readability (with Swathi)
+* Began in-browser training plugin.
+
 ## Highlights through 2017-06-22
 ### Follow-up to Fathom dependency refactor
 * Add a test to confirm the order of aggregate rules can't matter.
