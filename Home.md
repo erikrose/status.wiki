@@ -1,5 +1,32 @@
 Done Things
 ===========
+## Highlights through 2017-08-10
+### Fathom
+* Explore alternative JS-targeting languages: PureScript, TypeScript, Racket, Elm, Dart, Haskell via GHCJS, CLojure, OCaml.
+* Write a simple routine in OCaml and Clojure.
+* Rad the 0install OCaml porting retrospective.
+* Figure out [how best to capture and keep web pages](https://github.com/mozilla/fathom/issues/69), with their assets and geometry intact.
+* Look into Gold Standard product corpus Rebecca surfaced. (Mostly not applicable for now, except for titles.)
+* Review [massive](https://github.com/swathiiyer2/fathom-products/pull/2) [changesets](https://github.com/swathiiyer2/fathom-products/pull/3) about product rulesets.
+* Teach Swathi about profiling. Go through a node profile with her.
+
+### General Community
+* [Write Hacks article about sphinx-js.](https://hacks.mozilla.org/2017/07/introducing-sphinx-js-a-better-way-to-document-large-javascript-projects/) Got picked up in [a somewhat scrambled article by InfoWorld](http://www.infoworld.com/article/3208754/application-development/mozilla-brings-python-style-project-documentation-to-javascript.html). Let's see if we can turn this giant, awful ship.
+* Campaign for and [get jsdoc onto](https://github.com/rtfd/readthedocs-docker-images/pull/39) readthedocs' build boxes so we can use sphinx-js there.
+* Review willkg's [Soloist Code Review article](http://bluesock.org/~willkg/blog/mozilla/soloists_code_review.html) a couple times.
+* Review rhelmer's secret project.
+
+### Certbot
+* Work on [making certbot work in China](https://github.com/erikrose/pipstrap/pull/10).
+* Consult on a security vuln in certbot.
+* [Patch urllib3](https://github.com/shazow/urllib3/pull/1231) to avoid a crash on import.
+* Review [pipstrap patch](https://github.com/erikrose/pipstrap/pull/11) to avoid ownership warnings on the pip cache.
+* Review pipstrap patch to [bring pip to 9.0.1](https://github.com/erikrose/pipstrap/pull/14), allowing certbot to use wheels on Linux.
+* Release pipstrap 1.2 and 1.3.
+* Review [big certbot bootstrap-versioning patch](https://github.com/certbot/certbot/pull/4971).
+* Review [certbot-auto's move to /opt](https://github.com/certbot/certbot/pull/4970).
+* Review cryptography and ConfigArgParse package update.
+
 ## Highlights through 2017-07-06
 * Outlined first draft of sphinx-js blog article.
 * Added additionalCost to distance() so we can do visual distances.
