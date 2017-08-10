@@ -9,6 +9,8 @@ Done Things
 * Look into Gold Standard product corpus Rebecca surfaced. (Mostly not applicable for now, except for titles.)
 * Review [massive](https://github.com/swathiiyer2/fathom-products/pull/2) [changesets](https://github.com/swathiiyer2/fathom-products/pull/3) about product rulesets.
 * Teach Swathi about profiling. Go through a node profile with her.
+* Taught Swathi the "lots of simple rules" heuristic.
+* She divided her 50 corpus members in half, then collected 25 more for additional testing members. So she has 25 training, 50 testing. On that corpus of 50 testing, she's scoring 100% on titles, 90% on images, 90-something% on prices.
 
 ### General Community
 * [Write Hacks article about sphinx-js.](https://hacks.mozilla.org/2017/07/introducing-sphinx-js-a-better-way-to-document-large-javascript-projects/) Got picked up in [a somewhat scrambled article by InfoWorld](http://www.infoworld.com/article/3208754/application-development/mozilla-brings-python-style-project-documentation-to-javascript.html). Let's see if we can turn this giant, awful ship.
