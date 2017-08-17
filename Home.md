@@ -1,5 +1,14 @@
 Done Things
 ===========
+## Highlights through 2017-08-17
+* Come up with some concrete Fathom-powered FF features.
+* Review Swathi's draft persentation outline.
+* Review [Swathi's product-ruleset megachangeset](https://github.com/swathiiyer2/fathom-products/pull/3).
+* Shepherd a contrib through [porting DXR to a more modern ES](https://bugzilla.mozilla.org/show_bug.cgi?id=1383248).
+* Get fizzbuzz in OCaml running in a browser.
+* Experiment with dead-code elimination alternatives. Got Fizzbuzz down to 713 bytes.
+* Published [production BuckleScript pipeline example](https://github.com/erikrose/bucklescript-fizzbuzz/), as I couldn't find one.
+
 ## Highlights through 2017-08-10
 ### Fathom
 * Explore alternative JS-targeting languages: PureScript, TypeScript, Racket, Elm, Dart, Haskell via GHCJS, CLojure, OCaml.
