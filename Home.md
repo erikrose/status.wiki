@@ -1,5 +1,13 @@
 Done Things
 ===========
+## Highlights through 2017-08-24
+* Approved Swathi's fathom-products PR. This is probably now as complete as the product recognizer is going to get during her tenure.
+* Reviewed Swathi's [shopping webext](https://github.com/swathiiyer2/fathom-webextension/pull/1)
+* [Reviewed PR for when()](https://github.com/mozilla/fathom/pull/71), which should greatly improve the brevity of Swathi-style rulesets.
+* Planned first Fathom 2.x shaping spike. Going to start with comics, which will be easy to collect a corpus of, pretty easy to do, and will likely reveal the absence of some CSS features.
+* [Approved bootstrap versioning certbot PR.](https://github.com/certbot/certbot/pull/4971)
+* Reviewed [first phase of ES modernization](https://github.com/mozilla/dxr/pull/652) (to 2.x).
+
 ## Highlights through 2017-08-17
 * Come up with some concrete Fathom-powered FF features.
 * Review Swathi's draft persentation outline.
