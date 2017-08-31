@@ -1,5 +1,28 @@
 Done Things
 ===========
+## Highlights through 2017-08-31
+### Fathom
+* Ask Jofish about Fathom as a paper
+* Review [when()](https://github.com/mozilla/fathom/pull/71/files/f9cc73dd91f980e59470d053720676c2f84fad7d..c5431ec33e816378d823cff6e5ebdd8dc2c11efa) several times
+* Give notes on Swathi's talk
+
+### DXR
+* Answer Michael's ES bug comment about "exists" filters
+* Re-review [ES 2.4.1 port](https://github.com/mozilla/dxr/pull/652)
+
+### moz-central
+* Release sphinx-js 2.1. We should be [all set for a moz-central landing](https://bugzilla.mozilla.org/show_bug.cgi?id=1389341#c25) now.
+* Come up with [a way to support @lends without ambiguity errors](https://github.com/erikrose/sphinx-js/pull/15#issuecomment-325449963)
+* Merge sphinx-js fix for byte/string mismatch in Python 3 < 3.6.
+* [Make sphinx-js build paths right on .jsm files.](https://github.com/erikrose/sphinx-js/issues/25)
+* Pontificate on [how to vendor Python packages in moz-central](https://bugzilla.mozilla.org/show_bug.cgi?id=1346026#c10)
+* Filed [a bug about search terms with periods getting misinterpreted as addresses](https://bugzilla.mozilla.org/show_bug.cgi?id=1393798)
+* Review [sphinx-js integration into moz-central](https://bugzilla.mozilla.org/show_bug.cgi?id=1389341)
+* Make sphinx-js [support multiple js_source_paths](https://github.com/erikrose/sphinx-js/pull/26/)
+
+### Let's Encrypt
+* Review [Python 3 port of certbot-auto's fetching](https://github.com/certbot/certbot/pull/5060#pullrequestreview-59581845)
+
 ## Highlights through 2017-08-24
 * Approved Swathi's fathom-products PR. This is probably now as complete as the product recognizer is going to get during her tenure.
 * Reviewed Swathi's [shopping webext](https://github.com/swathiiyer2/fathom-webextension/pull/1)
