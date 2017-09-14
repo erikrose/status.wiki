@@ -1,5 +1,15 @@
 Done Things
 ===========
+## Highlights through 2017-09-14
+### Fathom
+* Merge when()
+* [Help a user make jsdom API version 10 and up play nicely with Fathom]9https://github.com/mozilla/fathom/issues/73#issuecomment-328570442)
+* Collect fathom-comics corpus.
+
+### Other
+* Give Joe Walker feedback on Architecture Review Process.
+* [Merge modernization of bleach version and introduction of Travis on py-wikimarkup](https://github.com/pcraciunoiu/py-wikimarkup/pull/10)
+
 ## Highlights through 2017-08-31
 ### Fathom
 * Ask Jofish about Fathom as a paper
