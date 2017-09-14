@@ -3,7 +3,7 @@ Done Things
 ## Highlights through 2017-09-14
 ### Fathom
 * Merge when()
-* [Help a user make jsdom API version 10 and up play nicely with Fathom]9https://github.com/mozilla/fathom/issues/73#issuecomment-328570442)
+* [Help a user make jsdom API version 10 and up play nicely with Fathom](https://github.com/mozilla/fathom/issues/73#issuecomment-328570442)
 * Collect fathom-comics corpus.
 
 ### Other
