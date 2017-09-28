@@ -1,5 +1,25 @@
 Done Things
 ===========
+## Highlights through 2017-09-28
+### Fathom
+* Review attributesMatch() PR. Merge it.
+* Release Fathom 2.2.
+
+### sphinx-js
+* Add Travis support to sphinx-js.
+
+### Medusa
+* Spin up on Medusa/Clojure.
+* Review Medusa patch.
+* [Teach Medusa to handle multiple nightlies per day.](https://github.com/mozilla/medusa/pull/24)
+* Start a Medusa test suite.
+* Figure out how Medusa is deployed.
+
+### Read
+* Text summarization state-of-the-art summary
+* Cross-validation: methods, goals, and applicability
+* Statistical bootstrapping
+
 ## Highlights through 2017-09-14
 ### Fathom
 * Merge when()
