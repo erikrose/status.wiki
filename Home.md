@@ -4,6 +4,8 @@ Done Things
 ### Fathom
 * Review attributesMatch() PR. Merge it.
 * Release Fathom 2.2.
+* Divide corpus.
+* Make up some features.
 
 ### sphinx-js
 * Add Travis support to sphinx-js.
