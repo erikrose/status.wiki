@@ -1,5 +1,12 @@
 Done Things
 ===========
+## Highlights through 2017-10-10
+* Add a nice error message for when jsdoc can't find any JS files.
+* Figure out why certbot-auto is crashing on Raspbian
+* Get certbot-auto working in China
+* Talk to Chuck Harmston about comparison-shopping Test Pilot experiment
+* Imagine up some rules and scrape out element dimensions for Comics experiment
+
 ## Highlights through 2017-09-28
 ### Fathom
 * Review attributesMatch() PR. Merge it.
