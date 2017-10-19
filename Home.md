@@ -1,5 +1,20 @@
 Done Things
 ===========
+## Highlights through 2017-10-19
+### Fathom
+* Get generalized tuning loop running on a null ruleset.
+* Figure out a dead-easy way of marking the correct element. (Just add data elements.)
+* Read up on [simple hidden-layer neural networks](http://iamtrask.github.io/2015/07/12/basic-python-network/). Encouraged to see sigmoids pop up, as I've been planning to use those to cap scores. An interesting twist was using the derivative of the sigmoid to scale the assertiveness with which weights are updated.
+
+### sphinx-js
+* Release sphinx-js 2.2, which adds support for @callback and @typedef tags, more helpful error messages when no JS source is found, and corrections to `six` version pinning.
+* Pioneer Studies Add-on Utils is now using sphinx-js. Made a few suggestions to them. Took a few, also. Merged [mythmon's patch](https://github.com/erikrose/sphinx-js/pull/33#pullrequestreview-70057159) to let you manually order only part of a class's contents.
+* Chase down what's keeping constructor params from showing up in classes that use the export keyword.
+
+### Other
+* Tweeted BuckleScript prod pipeline demo. Got [a fair bit of attention](https://twitter.com/erikrose/status/918135715350896640). Maybe I should publish it properly.
+* Merged [up-front pip upgrade in pipstrap](https://github.com/erikrose/pipstrap/pull/13), dodging a bug in old setuptools.
+
 ## Highlights through 2017-10-10
 * Add a nice error message for when jsdoc can't find any JS files.
 * Figure out why certbot-auto is crashing on Raspbian
