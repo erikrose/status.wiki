@@ -14,6 +14,7 @@ Done Things
 ### Other
 * Tweeted BuckleScript prod pipeline demo. Got [a fair bit of attention](https://twitter.com/erikrose/status/918135715350896640). Maybe I should publish it properly.
 * Merged [up-front pip upgrade in pipstrap](https://github.com/erikrose/pipstrap/pull/13), dodging a bug in old setuptools.
+* Read "Trends and Lessons from Three Years Fighting Malicious Extensions".
 
 ## Highlights through 2017-10-10
 * Add a nice error message for when jsdoc can't find any JS files.
