@@ -23,27 +23,27 @@ Done Things
 * Talk to Chuck Harmston about comparison-shopping Test Pilot experiment
 * Imagine up some rules and scrape out element dimensions for Comics experiment
 
-# Highlights from Q3
+## Highlights from Q3
 
-## Support intern's creation of product-extracting Fathom rulesets
+### Support intern's creation of product-extracting Fathom rulesets
 
 * Add additionalCost to distance() so we can do visual distances.
 * Find way to collect a durable corpus which includes geometry and assets.
 * Lots of teaching and reviews
 
-## Improve the state of the JS ecosystem
+### Improve the state of the JS ecosystem
 
-### Documentation Tools
+#### Documentation Tools
 sphinx-js bridges jsdoc to sphinx, providing JS a better alternative than jsdoc's simple alphabetical list of routines.
 
 * [Write Hacks article about sphinx-js.](https://hacks.mozilla.org/2017/07/introducing-sphinx-js-a-better-way-to-document-large-javascript-projects/) Got picked up in [a somewhat scrambled article by InfoWorld](http://www.infoworld.com/article/3208754/application-development/mozilla-brings-python-style-project-documentation-to-javascript.html). Let's see if we can turn this giant, awful ship.
 * Campaign for and [get jsdoc onto](https://github.com/rtfd/readthedocs-docker-images/pull/39) readthedocs' build boxes so we can use sphinx-js there.
 * rhelmer and I are integrating it into mozilla-central so we can have a single, in-tree docs source that won't go out of date like the former MDN docs: https://bugzilla.mozilla.org/show_bug.cgi?id=1389341
 
-### Other
+#### Other
 * Compare various JS-targeting languages, and write up a [full production pipeline example](https://github.com/erikrose/bucklescript-fizzbuzz/) in the winner.
 
-## Make certbot-auto work in China and across changing Linux versions
+### Make certbot-auto work in China and across changing Linux versions
 * [Make certbot-auto work behind the Great Firewall](https://github.com/erikrose/pipstrap/pull/10).
 * Release new pipstrap which [brings pip to 9.0.1](https://github.com/erikrose/pipstrap/pull/14), allowing certbot to use wheels on Linux.
 * Review [big certbot bootstrap-versioning patch](https://github.com/certbot/certbot/pull/4971), which lets us update the OS packages we need over time.
