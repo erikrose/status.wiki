@@ -1,5 +1,21 @@
 Done Things
 ===========
+## Highlights through 2017-11-02
+* Review mkelly's rollup PR for fathom. Will merge.
+* Sketch Fathom 3.0 syntax and semantics. Rethink whether we need a division between LHS and RHS. Make syntax much more concise. Add arbitrarily expressive tree-matching. Add ability to reference and use >1 node from the LHS. Add the ability to transparently call host-language functions from anywhere. In general, back off on optimization, and throttle forward on power.
+* Loot neural nets for ideas: don't want to miss anything while I have my mind open for Fathom 3, and perhaps I can improve the optimizer in 2.x. Understand...
+    * Where the nonlinearity comes from
+    * How the quadratic error function could smooth out our staircases, improve our training speed, and rocket us into Phase 3, where we machine-generate features
+    * Where feature plug in
+    * Regularization (broadly), cost functions vs. accuracy %s, choosing hyperparams, and learning rates
+* Model a comprehensive diagram of feed-forward in neural nets. (Couldn't find a comprehensive one out there.)
+* Get rect-fetching and general tuning harness going. Factor out general bits to Fathom proper.
+* Label training corpus.
+* Get simple ruleset and tuning harness running. Gets 81% right on first try on 30-page training corpus, with just the "bigger is better" rule and omitting banners.
+* Categorize the 4 errors. Headers, hiddenness, and "comic" classes should fix them and generalize well.
+    Maybe add general CSS property assertions to Fathom.
+    Add CSS class smells, which should get stronger the more they occur across the ancestry.
+
 ## Highlights through 2017-10-19
 ### Fathom
 * Get generalized tuning loop running on a null ruleset.
