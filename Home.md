@@ -1,12 +1,16 @@
 Done Things
 ===========
 ## Highlights 2017-12-14 through 2018-01-11
+### Metrics
 * [Document medusa deployment and how cron jobs and such work on the box (Q4 goal)](https://wiki.mozilla.org/Telemetry/Alerts#Server_Anatomy)
+### moz-central
 * Review and merge [blessings patch for mach](https://bugzilla.mozilla.org/show_bug.cgi?id=1300577#c10) that fixes a crash in certain terminal environments. Release new blessings. It's landed in moz-central.
 * Help get `mach doc` working on Windows. Release a new sphinx-js (2.3.1) with better Windows support.
+### Certbot
 * [Chase certbot-auto idna encoding LookupError.](https://github.com/certbot/certbot/issues/5358#issuecomment-355362833) Needs a new pip release.
 * [Review dropping of Python 2.6 support in certbot-auto.](https://github.com/certbot/certbot/pull/5329#pullrequestreview-87629860)
 * [Review bootstrap improvement in certbot-auto.](https://github.com/certbot/certbot/pull/5392#issuecomment-356479874)
+### Fathom
 * Work on automating Fathom corpus freeze-drying with a webext.
 
 ## Highlights through 2017-11-02
