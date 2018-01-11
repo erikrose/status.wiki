@@ -7,6 +7,7 @@ Done Things
 * [Chase certbot-auto idna encoding LookupError.](https://github.com/certbot/certbot/issues/5358#issuecomment-355362833) Needs a new pip release.
 * [Review dropping of Python 2.6 support in certbot-auto.](https://github.com/certbot/certbot/pull/5329#pullrequestreview-87629860)
 * [Review bootstrap improvement in certbot-auto.](https://github.com/certbot/certbot/pull/5392#issuecomment-356479874)
+* Work on automating Fathom corpus freeze-drying with a webext.
 
 ## Highlights through 2017-11-02
 * Review mkelly's rollup PR for fathom. Will merge.
