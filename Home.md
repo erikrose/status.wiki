@@ -1,5 +1,9 @@
 Done Things
 ===========
+## Highlights 2018-01-11 through 2018-01-25
+* Released sphinx-js 2.3.1, with Windows support
+* Making Fathom webextension. Already loops over a hard-coded array of pages, visits them in a known-size window, serializes them, and downloads them to disk. This is useful for corpus collection (for training and testing against) and general archiving. Next, some UI. Then, picking target elements, adding pages to corpus, running tuner inside browser, etc. https://github.com/erikrose/fathom-webextension. Turns out our Machine Learning group needs it too.
+
 ## Highlights 2017-12-14 through 2018-01-11
 ### Metrics
 * [Document medusa deployment and how cron jobs and such work on the box (Q4 goal)](https://wiki.mozilla.org/Telemetry/Alerts#Server_Anatomy)
