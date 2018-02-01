@@ -1,5 +1,20 @@
 Done Things
 ===========
+## Highlights through 2018-02-01
+### Fathom
+* Add a UI to FathomFox. This also makes event flow much simpler than the ping-ponging I had to do before.
+* Optionally wait a few seconds before saving a page. This helps asynchronous resources load and annoying popups pop up.
+* Add the option to scroll to the bottom of the page, which also provokes async resource loading.
+* Make a UI for error reporting.
+* Give Fathom & corpus collection talk for context graph PMs and data scientists
+* Found the code that highlights DOM elements for the devtools inspector.
+
+### DXR
+* Review and merge [context menu fix for operator()](https://github.com/mozilla/dxr/pull/657).
+
+### Certbot
+* Sat down with Erica and sketched out [a testing strategy for the newly decoupled certbot packages](https://github.com/certbot/certbot/issues/5490#issuecomment-362069764)
+
 ## Highlights 2018-01-11 through 2018-01-25
 * Released sphinx-js 2.3.1, with Windows support
 * Making Fathom webextension. Already loops over a hard-coded array of pages, visits them in a known-size window, serializes them, and downloads them to disk. This is useful for corpus collection (for training and testing against) and general archiving. Next, some UI. Then, picking target elements, adding pages to corpus, running tuner inside browser, etc. https://github.com/erikrose/fathom-webextension. Turns out our Machine Learning group needs it too.
