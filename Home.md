@@ -1,5 +1,18 @@
 Done Things
 ===========
+## Highlights through 2018-02-16:
+* Review various DXR patches:
+  * Don't crash when an include file does not exist. (#661)
+  * Fix user-defined literals. (#660)
+  * Add support for references to overloaded operators. (#659)
+* Make an email alias for telemetry alert bounces
+* [Reply to Brad's test-decoupling questions](https://github.com/certbot/certbot/issues/5490#issuecomment-365688070)
+
+### Fathom
+* Freeze dry ≈400 comics training pages
+* Get element highlight code going
+* Add proof-of-concept bidirectional communication chain between dev panel and a content script running on the inspected tab.
+* Helped a guy from Endless OS with Fathom. He's using it to strip down pages for their offline distro.
 ## Highlights through 2018-02-01
 ### Fathom
 * Add a UI to FathomFox. This also makes event flow much simpler than the ping-ponging I had to do before.
