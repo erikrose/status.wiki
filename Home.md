@@ -1,6 +1,25 @@
 Done Things
 ===========
-## Highlights through 2018-02-16:
+## Highlights through 2018-02-22
+### Fathom
+* Got FathomFox labeling the inspected element at the push of a button.
+* Got FathomFox reading the page and updating the devtools UI to reference the first Fathom-labeled element.
+* Release Fathom 2.3 to make Jason's webpack experience good. Also ships Corpus Framework and the 4x-faster annealer.
+
+### Metrics
+* Get Medusa relaying bounces to us so we can see why we're missing regression alerts.
+
+### Certbot
+* Review pipstrap setuptools upgrade, and release pipstrap 1.5. Now supports python_requires, which lets us drop old Python support in certbot without users getting failures.
+
+### DXR
+* Merge third-party-ref searchability
+* Merge CRLF line-ending fix
+
+### Other
+* Register for Triangle Machine Learning Day
+
+## Highlights through 2018-02-16
 * Review various DXR patches:
   * Don't crash when an include file does not exist. (#661)
   * Fix user-defined literals. (#660)
