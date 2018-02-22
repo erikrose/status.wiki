@@ -13,8 +13,8 @@ Done Things
 * Review pipstrap setuptools upgrade, and release pipstrap 1.5. Now supports python_requires, which lets us drop old Python support in certbot without users getting failures.
 
 ### DXR
-* Merge third-party-ref searchability
-* Merge CRLF line-ending fix
+* Review third-party-ref searchability
+* Review CRLF line-ending fix
 
 ### Other
 * Register for Triangle Machine Learning Day
