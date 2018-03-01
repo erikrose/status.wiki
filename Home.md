@@ -1,5 +1,14 @@
 Done Things
 ===========
+## Highlights through 2018-03-01
+### Fathom-fox
+Route page mutation through message ports. This secures us from adversarial method replacement and lets us do nontrivial things on the page without trying to all our code into template literals.
+Maintain (really re-do) inspected-item highlight when switching to Fathom devpanel.
+Can now label inspected element at a button press.
+
+### Certbot
+Review dropping 2.6 and 3.3 support.
+
 ## Highlights through 2018-02-22
 ### Fathom
 * Got FathomFox labeling the inspected element at the push of a button.
