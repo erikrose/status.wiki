@@ -5,7 +5,7 @@ Done Things
 * Made code organization not suck:
   * Introduced utils module.
   * Kept GUI code together in one place.
-  * You can now freeze and download a labelled corpus at the press of a button.
+* You can now freeze and download a labelled corpus at the press of a button.
 
 ### Let's Encrypt
 * Help LE break package lockstep (reviews, advice, pipstrap 1.5.1 update).
