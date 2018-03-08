@@ -1,5 +1,16 @@
 Done Things
 ===========
+## Highlights through 2018-03-08
+### Fathom-fox
+* Made code organization not suck:
+ * Introduced utils module.
+ * Kept GUI code together in one place.
+ * You can now freeze and download a labelled corpus at the press of a button.
+
+### Let's Encrypt
+* Help LE break package lockstep (reviews, advice, pipstrap 1.5.1 update).
+* Make sure LE isn't using release-channel aggregates (so we can remove public access to them).
+
 ## Highlights through 2018-03-01
 ### Fathom-fox
 * Route page mutation through message ports. This secures us from adversarial method replacement and lets us do nontrivial things on the page without trying to all our code into template literals.
