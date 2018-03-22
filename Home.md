@@ -2,9 +2,9 @@ Done Things
 ===========
 ## Highlights through 2018-03-22
 ### sphinx-js
-* Review destructuring formal param fix again and merge it
-* Release sphinx-js if nothing more has happened
-* Review tab_width PR
+* Review [destructuring formal param fix](https://github.com/erikrose/sphinx-js/pull/51)  and merge it
+* Release [sphinx-js 2.4](https://pypi.python.org/pypi/sphinx-js/)
+* Review [Markdown compat PR](https://github.com/erikrose/sphinx-js/pull/52)
 * Make tests pass with Sphinx 1.7.1
 * Merge [fix for line-wrapping in sphinx-js on Windows](https://github.com/erikrose/sphinx-js/pull/45#discussion_r174897291).
 * Review a patch about sphinx-js working on Windows.
