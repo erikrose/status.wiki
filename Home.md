@@ -1,5 +1,34 @@
 Done Things
 ===========
+## Highlights through 2018-03-22
+### sphinx-js
+* Review destructuring formal param fix again and merge it
+* Release sphinx-js if nothing more has happened
+* Review tab_width PR
+* Make tests pass with Sphinx 1.7.1
+* Merge [fix for line-wrapping in sphinx-js on Windows](https://github.com/erikrose/sphinx-js/pull/45#discussion_r174897291).
+* Review a patch about sphinx-js working on Windows.
+* Review @example support
+
+### Certbot
+* Render thoughts on 3rd-party plugin installation
+* Respond to [an idea about how to install third-party certbot plugins](https://github.com/certbot/certbot/issues/4767#issuecomment-373545981).
+
+### moz-central
+* Review moz-central Python vendoring policy
+* Suggest a path to get blessings coloring working on Windows >=10. Thanks Joan!
+
+### pyelasticsearch
+* Merge fixes to CI, Python 3.6 support, and droppage of nose in pyelasticsearch
+
+### Fathom
+* Weigh in on CBS PR doc
+* Present FathomFox to CG:ET:TP meeting.
+* Got plenty of pop-up samples in the form
+* Add rubrics and instructions to wiki
+* Push samples into repo
+* Tag some of corpus
+
 ## Highlights through 2018-03-08
 ### Fathom-fox
 * Made code organization not suck:
