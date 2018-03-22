@@ -11,11 +11,11 @@ Done Things
 * Review @example support
 
 ### Certbot
-* Render thoughts on 3rd-party plugin installation
+* Render [thoughts on 3rd-party plugin installation](https://github.com/certbot/certbot/issues/5731#issuecomment-375072775)
 * Respond to [an idea about how to install third-party certbot plugins](https://github.com/certbot/certbot/issues/4767#issuecomment-373545981).
 
 ### moz-central
-* Review moz-central Python vendoring policy
+* Review [moz-central Python vendoring policy](https://bugzilla.mozilla.org/show_bug.cgi?id=1346026)
 * Suggest a path to get blessings coloring working on Windows >=10. Thanks Joan!
 
 ### pyelasticsearch
