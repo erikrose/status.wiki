@@ -1,5 +1,18 @@
 Done Things
 ===========
+## Highlights through 2018-04-05
+### Fathom
+* Met Ehsan: fuzzy logic, explained Fathom
+* Gave high-level Fathom preso to comparison shoppings team.
+* 1400 screenshots of popups
+* Up to 3000 solicited popups
+
+### sphinx-js
+* Review [destructuring formal param fix](https://github.com/erikrose/sphinx-js/pull/51) again and merge it
+* Review and merge default-value PR after some tweaks
+* [Get types right on extracted default args](https://github.com/erikrose/sphinx-js/pull/57)
+* Wrote up [all the icky corner cases of param default documentation in jsdoc and the tradeoffs among them and what we can do about it](https://github.com/erikrose/sphinx-js/pull/57#issuecomment-378989097)
+
 ## Highlights through 2018-03-22
 ### sphinx-js
 * Review [destructuring formal param fix](https://github.com/erikrose/sphinx-js/pull/51)  and merge it
