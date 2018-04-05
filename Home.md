@@ -3,6 +3,7 @@ Done Things
 ## Highlights through 2018-04-05
 ### Fathom
 * Met Ehsan: fuzzy logic, explained Fathom
+* Comparison Shopping design sprint
 * Gave high-level Fathom preso to comparison shoppings team.
 * 1400 screenshots of popups
 * Up to 3000 solicited popups
