@@ -5,6 +5,7 @@ Done Things
 * Get 30 samples labeled according to new rubric.
 * Collect features for initial training run on overlays.
 * Pitch FathomFox to CG leads.
+* Start sketching the shape of Fathom 3.
 
 ### sphinx-js
 * Review and merge fix for ReST injection.
