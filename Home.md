@@ -1,5 +1,23 @@
 Done Things
 ===========
+## Highlights through 2018-04-12
+### Fathom
+* Get 30 samples labeled according to new rubric.
+* Collect features for initial training run on overlays.
+* Pitch FathomFox to CG leads.
+
+### sphinx-js
+* Review and merge fix for ReST injection.
+
+### CertBot
+* [Make certbot Python 3.6-compatible](https://github.com/certbot/certbot/issues/5456#issuecomment-359838162)
+
+### Medusa
+* Review [evolution-view-link PR](https://github.com/mozilla/medusa/pull/29#event-1561545117).
+
+### Other
+* Sign up for UToronto Capstone project.
+
 ## Highlights through 2018-04-05
 ### Fathom
 * Met Ehsan: fuzzy logic, explained Fathom
