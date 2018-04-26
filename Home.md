@@ -1,5 +1,25 @@
 Done Things
 ===========
+## Highlights through 2018-04-26
+### Fathom
+* Design how to model rule outputs as (bounded) confidences for composability.
+* Write half the rules and scoring callbacks for overlays.
+* Work out how geometric means interface with Fathom's executor.
+* Figure out how I'm going to get tuning working in FF.
+
+### sphinx-js
+* Finish [patch about extracted default args](https://github.com/erikrose/sphinx-js/pull/57#issuecomment-379076758).
+* Release 2.5.
+
+### DXR
+* Re-review PR to enable searching of external references (merged) and parallel tests (merged).
+
+### medusa
+* Chase down missing alert mails. They're [getting lost somewhere between lists.m.o and Google](https://bugzilla.mozilla.org/show_bug.cgi?id=1456144).
+
+### Certbot
+* Review Packaging Improvement Plan.
+
 ## Highlights through 2018-04-12
 ### Fathom
 * Get 30 samples labeled according to new rubric.
