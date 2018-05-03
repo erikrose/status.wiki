@@ -1,5 +1,16 @@
 Done Things
 ===========
+## Highlights through 2018-05-03
+### Telemetry
+* [Got to the bottom of](https://bugzilla.mozilla.org/show_bug.cgi?id=1456144) missing Telemetry Alert mails, I think.
+
+### Fathom
+* Dodge full-0 and full-1 values in experimental confidence-based scoring so they don't stymie the optimizer.
+* Write more rules.
+* Start writing in-FathomFox tuner.
+* Introduced UToronto Capstone group to Fathom, pop-up detection, and our way of working.
+* Got introduced to ProPublica guy doing similar FB-grokking work.
+
 ## Highlights through 2018-04-26
 ### Fathom
 * Design how to model rule outputs as (bounded) confidences for composability.
