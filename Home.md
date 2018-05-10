@@ -1,5 +1,13 @@
 Done Things
 ===========
+## Highlights through 2018-05-10
+### Fathom
+* Got an example trainable ruleset laid in (for FathomFox trainer). We should just be able to replace the Corpus and Sample classes with in-browser versions, and away we go.
+* Got trainer looping through tabs.
+* Got rollup subbed in for webpack. So much nicer. Bonus: an option to use BuckleScript one of these days. Real motivation: dead-code elimination that should make it possible to bundle Fathom. Webpack was tripping over uses of the node stdlib.
+* Fix script-execution-in-tab race. Posted [a general solution](https://bugzilla.mozilla.org/show_bug.cgi?id=1397667#c5).
+* Turn browser action into a menu so we can kick off the tuner.
+
 ## Highlights through 2018-05-03
 ### Telemetry
 * [Got to the bottom of](https://bugzilla.mozilla.org/show_bug.cgi?id=1456144) missing Telemetry Alert mails, I think.
