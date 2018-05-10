@@ -7,6 +7,7 @@ Done Things
 * Got rollup subbed in for webpack. So much nicer. Bonus: an option to use BuckleScript one of these days. Real motivation: dead-code elimination that should make it possible to bundle Fathom. Webpack was tripping over uses of the node stdlib.
 * Fix script-execution-in-tab race. Posted [a general solution](https://bugzilla.mozilla.org/show_bug.cgi?id=1397667#c5).
 * Turn browser action into a menu so we can kick off the tuner.
+* Met UToronto students and gave them a project overview.
 
 ## Highlights through 2018-05-03
 ### Telemetry
