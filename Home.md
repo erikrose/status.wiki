@@ -1,5 +1,17 @@
 Done Things
 ===========
+## Highlights through 2018-05-17
+### Fathom
+* Largely just fought with tooling.
+* Figured out through trial and error in what cases rollup will do dead-code elimination.
+  * DCE doesn't work when module.exports is how the dead things are exported from their module. It needs the export statement. It doesn't matter how things are imported into that module.
+  * require()-style imports within an imported module are bundled in verbatim, at least when exporting CJS format. Import-style ones are DCE'd if nothing from them is used. And only needed things are bundled in from such modules.
+  * It's probably also important to export any symbols you want to keep lying aorund in your top-level module, or they'll get DCE'd.
+
+### Other
+* [Got to the bottom of](https://bugzilla.mozilla.org/show_bug.cgi?id=1456144) missing Telemetry Alert mails.
+* Reviewed [`mach vendor`](https://bugzilla.mozilla.org/show_bug.cgi?id=1346026).
+
 ## Highlights through 2018-05-10
 ### Fathom
 * Got an example trainable ruleset laid in (for FathomFox trainer). We should just be able to replace the Corpus and Sample classes with in-browser versions, and away we go.
