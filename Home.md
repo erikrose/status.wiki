@@ -11,6 +11,7 @@ Done Things
 ### Other
 * [Got to the bottom of](https://bugzilla.mozilla.org/show_bug.cgi?id=1456144) missing Telemetry Alert mails.
 * Reviewed [`mach vendor`](https://bugzilla.mozilla.org/show_bug.cgi?id=1346026).
+* Reviewed [TypeScript support PR](https://github.com/erikrose/sphinx-js/pull/62) for sphinx-js.
 
 ## Highlights through 2018-05-10
 ### Fathom
