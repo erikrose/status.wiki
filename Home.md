@@ -2,13 +2,15 @@ Done Things
 ===========
 ## Highlights through 2018-05-24
 ### Fathom
-* Review [`mach vendor`](https://bugzilla.mozilla.org/show_bug.cgi?id=1346026) a bunch of times.
 * Got rollup working on Fathom and FathomFox, including the dead-code elimination and the general tolerance that allows us to reference Fathom despite its dependence on node.js stdlibs.
 * Make skeleton of framework for training over a window of tabs.
 * Get PoC bidirectional comms working between training page and tabs in the same window.
 
 ### sphinx-js
 * File [JSDoc bug about default values that are ""](https://github.com/jsdoc3/jsdoc/issues/1529). A sphinx-js user [was running into that](https://github.com/erikrose/sphinx-js/issues/63).
+
+### Other
+* Review [`mach vendor`](https://bugzilla.mozilla.org/show_bug.cgi?id=1346026) a bunch of times.
 
 ## Highlights through 2018-05-17
 ### Fathom
