@@ -1,5 +1,14 @@
 Done Things
 ===========
+## Highlights through 2018-05-31
+### sphinx-js
+* Reviewed [sphinx-js typescript support](https://github.com/erikrose/sphinx-js/pull/62).
+* Added light linting to speed PR reviews.
+* Reviewed [support for variadics, @see, and @deprecated](https://github.com/erikrose/sphinx-js/pull/64).
+
+### Fathom
+* Got async tuning half done.
+
 ## Highlights through 2018-05-24
 ### Fathom
 * Got rollup working on Fathom and FathomFox, including the dead-code elimination and the general tolerance that allows us to reference Fathom despite its dependence on node.js stdlibs.
