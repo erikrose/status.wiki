@@ -1,5 +1,17 @@
 Done Things
 ===========
+## Highlights through 2018-06-07
+### Fathom
+* Rewrote annealer to be async-savvy.
+* Parallelized training across all samples.
+* Reviewed Shopping Test Pilot PRD.
+
+### sphinx-js
+* Landed [support for variadic params, @see, and @deprecated](https://github.com/erikrose/sphinx-js/pull/64).
+* Chased down root of [misparse issue on gridset](https://github.com/erikrose/sphinx-js/issues/66). Put it on hold as it's low ROI.
+
+Also sekrits.
+
 ## Highlights through 2018-05-31
 ### sphinx-js
 * Reviewed [sphinx-js typescript support](https://github.com/erikrose/sphinx-js/pull/62).
