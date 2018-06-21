@@ -1,5 +1,15 @@
 Done Things
 ===========
+## Highlights through 2018-06-21
+### Fathom
+* Lightning talks and presentations at All Hands. Shopping on board. ET interested.
+* Talked APIs & design of freeze-dry with Gerben. Got him in contact with the right people to replace the Save command.
+* Got JS toolchain issues sorted: rollup compiles it now!
+* Got Fathom optimizer running against tabs in FF! UI works and even looks decent. Outputs both optimal coefficients and percent accuracy, online.
+
+### moz-central
+* Blessings 1.7 with `six` instead of compilation step. Lets us test against Python 3 in moz-central.
+
 ## Highlights through 2018-06-07
 ### Fathom
 * Rewrote annealer to be async-savvy.
