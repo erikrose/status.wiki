@@ -2,8 +2,8 @@ Done Things
 ===========
 ## Highlights through 2018-07-05
 * Release new Blessings. It's now in moz-central, making Python 3 use easier in the build process.
-* Interview committee
-* Dozens of new corpus samples, lots of work on the overlay recognizer. 92.9% on training corpus, 94.6% on testing corpus of 26!
+* Write questions and interview guide for bulk interview committee
+* Collect and tag dozens of new corpus samples. Lots of work on the overlay recognizer: visibility, more robust opacity, ID and class sniffing. 92.9% on training corpus, 84.6% on testing corpus of 26!
 
 ## Highlights through 2018-06-21
 ### Fathom
