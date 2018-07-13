@@ -1,5 +1,9 @@
 Done Things
 ===========
+## Highlights through 2018-07-13
+* Got trainee data sets moved to their own webext so I can release a fresh FathomFox that people can train their own stuff with.
+* Wrote a draft of a technical phone screen for bulk hiring.
+
 ## Highlights through 2018-07-05
 * Release new Blessings. It's now in moz-central, making Python 3 use easier in the build process.
 * Write questions and interview guide for bulk interview committee
