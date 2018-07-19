@@ -1,5 +1,15 @@
 Done Things
 ===========
+## Highlights through 2018-07-19
+* Finished getting trainee rulesets broken out.
+ * Added nice guidance when you don't install a trainer webext.
+ * Polished action menu and Trainer UI.
+ * Wrote Trainer docs.
+ * Wrote fathom-trainees readme.
+* Demo Trainer and Labeler for Sherwood Data group.
+* Release [FathomFox 1.1](https://addons.mozilla.org/en-US/firefox/addon/fathomfox/).
+* Release [fathom-trainees](https://github.com/mozilla/fathom-trainees).
+
 ## Highlights through 2018-07-13
 * Got trainee data sets moved to their own webext so I can release a fresh FathomFox that people can train their own stuff with.
 * Wrote a draft of a technical phone screen for bulk hiring.
