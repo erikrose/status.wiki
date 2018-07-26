@@ -1,5 +1,11 @@
 Done Things
 ===========
+## Highlights from 2018-07-26
+* Write up FZ project scope and vision.
+* Try out freeze-dry 0.2.0. Not worth it yet. Filed a couple upstreams.
+* Fix Save button intermittently not working in dev panel.
+* Explore feature mining: chi^2, tuning "for free", weaponized ignorance for corpus reuse.
+
 ## Highlights through 2018-07-19
 * Finished getting trainee rulesets broken out.
   * Added nice guidance when you don't install a trainer webext.
