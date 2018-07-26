@@ -1,6 +1,6 @@
 Done Things
 ===========
-## Highlights from 2018-07-26
+## Highlights through 2018-07-26
 * Write up FZ project scope and vision.
 * Try out freeze-dry 0.2.0. Not worth it yet. Filed a couple upstreams.
 * Fix Save button intermittently not working in dev panel.
