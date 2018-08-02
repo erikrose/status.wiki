@@ -1,5 +1,10 @@
 Done Things
 ===========
+## Highlights through 2018-08-02
+* Release sphinx-js 2.6 (@deprecated, @see, and variadics) and 2.7 (TypeScript).
+* Fathom meetings with everybody under the sun. jv, bi, os, az, gl. 12 ms.
+* Release FathomFox 1.1.1, with bug fixes.
+
 ## Highlights through 2018-07-26
 * Write up FZ project scope and vision.
 * Try out freeze-dry 0.2.0. Not worth it yet. Filed a couple upstreams.
