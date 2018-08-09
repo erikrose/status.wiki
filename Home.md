@@ -1,5 +1,16 @@
 Done Things
 ===========
+## Highlights through 2018-08-09
+* Got DXR moz-central updating.
+* Got ES6 Fathom branch passing tests. All is ready to ship except linting.
+* Researched Prologs, Kanrens, fuzzy Kanrens. Started to sketch a ruleset in fuzzy Prolog. Understood unification. Could be the next big step, a powerful and simplfying generalization.
+* Spun up glob.
+  * He got another 10% out of Trainer speed as a "tour of the codebase". Reviewed that PR.
+* Helped Bianca.
+  * Better sources of signal for price
+  * How to use trainer on her several out rules
+  * When to use when() vs scores
+
 ## Highlights through 2018-08-02
 * Release sphinx-js 2.6 (@deprecated, @see, and variadics) and 2.7 (TypeScript).
 * Fathom meetings with everybody under the sun. jv, bi, os, az, gl. 12 ms.
