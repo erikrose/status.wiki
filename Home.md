@@ -6,6 +6,7 @@ Done Things
 * glob wrote FathomFox Quick Start guide and is adding a UI to dev pane.
 * ScrapingHub collab feeling-out
 * Finished and merge Fathom ES6 branch so we can get everybody off submodules.
+* Fathom 3 research: miniProlog (Prolog in OCaml), can write trivial but disjunctive programs in Kanren.
 
 ## Highlights through 2018-08-09
 * Got DXR moz-central updating.
