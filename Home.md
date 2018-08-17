@@ -1,5 +1,12 @@
 Done Things
 ===========
+## Highlights through 2018-08-17
+* Expedient Fathom additions for Commerce (element -> fnode mapping)
+* nearby() design work
+* glob wrote FathomFox Quick Start guide and is adding a UI to dev pane.
+* ScrapingHub collab feeling-out
+* Finished and merge Fathom ES6 branch so we can get everybody off submodules.
+
 ## Highlights through 2018-08-09
 * Got DXR moz-central updating.
 * Got ES6 Fathom branch passing tests. All is ready to ship except linting.
