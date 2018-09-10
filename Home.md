@@ -1,5 +1,15 @@
 Done Things
 ===========
+## Highlights through 2018-09-10
+* Relase Fathom 2.4, with ES6 branch landed. Now a dual-format package, supporting both ES5 and ES6 via transpilation.
+* Release Fathom 2.5, with nearby() (our first, experimental primitive for joining the parts of a compound entity) and euclidean().
+* Write up-to-date Fathom roadmap.
+* Release FathomFox 1.2, with new dev panel UI. Now you can see end edit what you've labeled! Also, fewer button clicks.
+* Proof of concept Inspector-sidebar labeling UI. Patch to Firefox is r+d.
+* DXR PR (abbeyj): Improve menus on anonymous structs
+* Write trapezoid() and PoC fuzzy-logic implementations in Prolog. Shorter than JS! Comprehensible!
+* Make sure there's future room for URL-specific rules in a Prolog-ish language.
+
 ## Highlights through 2018-08-17
 * Expedient Fathom additions for Commerce (element -> fnode mapping)
 * nearby() design work
