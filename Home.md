@@ -1,5 +1,15 @@
 Done Things
 ===========
+## Highlights through 2018-09-17
+* Corpus Collector freezes solved (glob). Also, FathomFox now has idempotent saving.
+* Picked a statistical power test for Fathom accuracy: binomial proportion confidence interval.
+* We'll have UT students do pop-up ruleset.
+* Invited Gerben to Mozlando.
+* Determined Minimum Viable Prolog for Fathom
+  * Fathom does indeed need unification, not just multiple variable binding. That’s how Prolog’s implicit for loops (DFS) prune down the search space as they go (propagating vars).
+  * We can indeed do max-finding in-framework rather than in-language. https://c-lambda.se/a-functional-findall-in-kanren.html
+  * Coeffs will enter via the call to the OCaml function that runs the Prologgy ruleset.
+
 ## Highlights through 2018-09-10
 * Relase Fathom 2.4, with ES6 branch landed. Now a dual-format package, supporting both ES5 and ES6 via transpilation.
 * Release Fathom 2.5, with nearby() (our first, experimental primitive for joining the parts of a compound entity) and euclidean().
