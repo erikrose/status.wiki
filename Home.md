@@ -1,5 +1,12 @@
 Done Things
 ===========
+## Highlights through 2018-10-01
+* Take apart miniProlog, and turn it from a CLI thing into a thing that takes hard-coded strings as programs. Pare it down to bare bones (removing REPL stuff and IO) so I can comprehend it.
+* Got miniProlog compiled down to JS and spitting out answers in the console in the browser. Only 52K penalty for 2 additional languages!
+* Review Capstone project proposal draft.
+* Release new FathomFox with more reliable Corpus Collector and idempotent re-freezing.
+* Write EngOps work week lightning talk.
+
 ## Highlights through 2018-09-17
 * Corpus Collector freezes solved (glob). Also, FathomFox now has idempotent saving.
 * Picked a statistical power test for Fathom accuracy: binomial proportion confidence interval.
