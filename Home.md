@@ -1,5 +1,19 @@
-Done Things
-===========
+# Done Things
+
+## Highlights through 2018-10-15
+### Fathom
+* Get Commerce ruleset running in trainer
+* Make viewport size configurable so we don't need to do a reaction-time dance to capture at a larger size.
+* Factor more out of Fathom Trainees. Almost all boilerplate is now in Fathom itself.
+* Merge support for pluggable success functions (and thereby non-kludgy support for multi-out rulesets). Now we can have labelers type in prices rather than label DOM elements.
+* Figure out confidence interval computation for Fathom. Add it to FathomFox.
+* Capture >500 new samples for pop-ups corpus.
+### Other
+* Look into medusa.err.log address bind exceptions. Fixed. Too many Java processes running, fighting for a socket.
+* Help rhelmer get started on a sphinx plugin for WebIDL.
+* See if UToronto students are ready to start.
+* Review certbot packaging proposal. Just trying to make sure we don't abandon one set of risks for another equivalent set.
+
 ## Highlights through 2018-10-01
 * Take apart miniProlog, and turn it from a CLI thing into a thing that takes hard-coded strings as programs. Pare it down to bare bones (removing REPL stuff and IO) so I can comprehend it.
 * Got miniProlog compiled down to JS and spitting out answers in the console in the browser. Only 52K penalty for 2 additional languages!
