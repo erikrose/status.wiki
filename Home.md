@@ -9,7 +9,7 @@
 * Figure out confidence interval computation for Fathom. Add it to FathomFox.
 * Capture >500 new samples for pop-ups corpus.
 ### Other
-* Look into medusa.err.log address bind exceptions. Fixed. Too many Java processes running, fighting for a socket.
+* Look into Telemetry Alerts address-bind exceptions. Fixed. Too many Java processes running, fighting for a socket.
 * Help rhelmer get started on a sphinx plugin for WebIDL.
 * See if UToronto students are ready to start.
 * Review certbot packaging proposal. Just trying to make sure we don't abandon one set of risks for another equivalent set.
