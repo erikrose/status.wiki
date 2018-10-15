@@ -2,7 +2,7 @@
 
 ## Highlights through 2018-10-15
 ### Fathom
-* Get Commerce ruleset running in trainer
+* Get Commerce ruleset running in trainer. Paving paths as I go.
 * Make viewport size configurable so we don't need to do a reaction-time dance to capture at a larger size.
 * Factor more out of Fathom Trainees. Almost all boilerplate is now in Fathom itself.
 * Merge support for pluggable success functions (and thereby non-kludgy support for multi-out rulesets). Now we can have labelers type in prices rather than label DOM elements.
