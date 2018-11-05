@@ -1,5 +1,18 @@
 # Done Things
 
+## Highlights through 2018-11-05
+### Shopping
+* Collected 25 testing samples from Big 5 sites. Measured testing CIs for the first time.
+* Rewrote shopping ruleset to be fuzzy-logic-based, mostly so thresholds would mean something, so we can decide when to offer the BuyerFox menu. Also helps feature dev, of course.
+* Made several other improvements: trapezoid functions, guessing less and trusting the trainer more, widening the regex net for price.
+* Got shopping ruleset (esp. prices) to 100% on training set. Hurt it on testing, though. Need to turn up difficulty of training corpus: need more and more-diverse samples.
+### FathomFox
+* Reduce capture failures in FathomFox by bumping up default freeze delay.
+* Make viewport size customizable during capture.
+* Work on visibility into training failures for faster feature-work iteration.
+### Other
+* Give Capstone students repo access, and got them running the Trainer on the example ruleset.
+
 ## Highlights through 2018-10-15
 ### Fathom
 * Get Commerce ruleset running in trainer. Paving paths as I go.
