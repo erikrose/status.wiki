@@ -9,6 +9,10 @@
 * Sign up for Fathom lightning talk and demo at Mozlando.
 * Add a Pause button to FathomFox, which makes use of the dev tools during training practical.
 * Release FathomFox and Fathom supporting clickable good/bad cells and visibility into wrong guesses.
+* Start developing some new potential Fathom math.
+  * Move more math into framework so ruleset authors don't have to think about it.
+  * Make final confidences intuitively scaled. Exponentiated fuzzy confidences can go out of 0..1 range and blow stuff up.
+  * Possibly speed up optimization by an order of magnitude and remove RAM constraints.
 
 ### Other
 * Release sphinx-js 2.7.1, with Windows UTF-8 and jsdoc cwd fixes
