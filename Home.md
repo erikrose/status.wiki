@@ -1,5 +1,27 @@
 # Done Things
 
+## Highlights through 2018-11-19
+### Fathom
+* Boost Pricewise accuracy by 8 percentage points. Title 96→100%; price 88→92%. Price 95% CI is now 84.5-99.5%.
+  * Cast a wider net for images
+  * Add a few new image penalties
+  * Re-express all rules as fuzzy confidences 0..1, to help us better decide when to activate the menu. More trapezoid functions.
+* Sign up for Fathom lightning talk and demo at Mozlando.
+* Add a Pause button to FathomFox, which makes use of the dev tools during training practical.
+* Release FathomFox and Fathom supporting clickable good/bad cells and visibility into wrong guesses.
+
+### Other
+* Release sphinx-js 2.7.1, with Windows UTF-8 and jsdoc cwd fixes
+* Review certbot-auto downgrade protection.
+
+## Highlights through 2018-11-12
+* Release FathomFox 2.2
+  * customizable viewport size during capture
+  * a workaround for many dead-object errors during capture
+  * small improvements in dev-panel UI
+* Spin up Vlad
+* Show UToronto students how to write their own ruleset. Add practical overview to Fathom docs.
+
 ## Highlights through 2018-11-05
 ### Shopping
 * Collected 25 testing samples from Big 5 sites. Measured testing CIs for the first time.
