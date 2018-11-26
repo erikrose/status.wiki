@@ -1,5 +1,11 @@
 # Done Things
 
+## Highlights through 2018-11-26
+* Respond to Jofish about research proposals.
+* Get 100%/100%/92%-accuracy PR merged into Pricewise.
+* Start designing the move of coeffs into Fathom itself, for ease and optimization speed. Confirmed this does cover all the uses of coeffs in Pricewise.
+* Hack up addition-based Fathom. 100%/100%/72% so far on Pricewise rulesets.
+
 ## Highlights through 2018-11-19
 ### Fathom
 * Boost Pricewise accuracy by 8 percentage points. Title 96→100%; price 88→92%. Price 95% CI is now 84.5-99.5%.
