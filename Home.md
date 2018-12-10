@@ -2,8 +2,8 @@
 
 ## Highlights through 2018-12-10
 * Profiled a Fathom ruleset at last. 40% in DOM, 36% in "Gecko". 19% idle.
-* Looked into perceptron learning algo. Might be able to adapt it to single-type Fathom rulesets (which are akin to single-layer neural nets).
 * Wrote signal-extraction caching to speed optimization. Still a bit buggy.
+* Looked into perceptron learning algo. Might be able to adapt it to single-type Fathom rulesets (which are akin to single-layer neural nets).
 * Fathom/FathomFox Demo at Mozlando. Lots of contacts.
 * UToronto getting going
 * Wrote distanceable page-characterization algo for Martin, for noticing when blocking wrecks a page.
