@@ -1,5 +1,10 @@
 # Done Things
 
+## Highlights through 2018-12-17
+* Made training for single-layer rulesets 300x faster.
+* Ran optimization for pricewise price ruleset to completion. Additive math still doesn't do as well!
+* Trying a softer success function now.
+
 ## Highlights through 2018-12-10
 * Profiled a Fathom ruleset at last. 40% in DOM, 36% in "Gecko". 19% idle.
 * Wrote signal-extraction caching to speed optimization. Still a bit buggy.
