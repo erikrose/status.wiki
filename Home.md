@@ -3,6 +3,7 @@
 ## Highlights through 2019-01-17
 * Implement a softer-edged success function. Next, we see if it helped.
 * Agree on milestones and dates for UToronto students.
+* Talked with Englehardt about his spider. Passed it on to Osmose.
 
 ## Highlights through 2018-12-17
 * Made training for single-layer rulesets 300x faster.
