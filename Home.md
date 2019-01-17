@@ -1,5 +1,9 @@
 # Done Things
 
+## Highlights through 2019-01-17
+* Implement a softer-edged success function. Next, we see if it helped.
+* Agree on milestones and dates for UToronto students.
+
 ## Highlights through 2018-12-17
 * Made training for single-layer rulesets 300x faster.
 * Ran optimization for pricewise price ruleset to completion. Additive math still doesn't do as well!
