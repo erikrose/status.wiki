@@ -1,5 +1,11 @@
 # Done Things
 
+## Highlights through 2019-01-24
+* Get random seeding working in JS for deterministic comparison of success functions.
+* Made Graphs of annealer progress
+* Get UToronto project on dated milestones. closeButton ruleset at 20% accuracy. popUp at 5%. 60-some more samples labeled.
+* Vlad on whole-page categorization
+
 ## Highlights through 2019-01-17
 * Implement a softer-edged success function. Next, we see if it helped.
 * Agree on milestones and dates for UToronto students.
