@@ -1,5 +1,11 @@
 # Done Things
 
+## Highlights through 2019-01-31
+* Discovered, fixed bugs in "smooth" scoring function. Additive-optimization accuracy up to 77.3%.
+* Got UToronto popUp subgroup unstuck.
+* Got Q1/Q2 Fathom goals together.
+* Pitched in on mhoye's Synchronous Messaging shopping doc.
+
 ## Highlights through 2019-01-24
 * Get random seeding working in JS for deterministic comparison of success functions.
 * Made Graphs of annealer progress
