@@ -1,5 +1,13 @@
 # Done Things
 
+## Highlights through 2019-02-14
+* Release FathomFox 2.3.1, fixing Corpus Collector spewing extra bullet points, closing the wrong tabs, downloading duplicates, and generally misbehaving in recent Firefox versions
+* LB
+* Google deep learning tutorial
+* UToronto 30%/95%
+
+## Highlights through 2019-02-07
+
 ## Highlights through 2019-01-31
 * Discovered, fixed bugs in "smooth" scoring function. Additive-optimization accuracy up to 77.3%.
 * Got UToronto popUp subgroup unstuck.
