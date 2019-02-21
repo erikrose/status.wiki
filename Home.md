@@ -1,5 +1,15 @@
 # Done Things
 
+## Highlights through 2019-02-21
+* Factor out page visitation framework in FathomFox. Reuse it in both the Corpus Collector and the Vectorizer.
+* Fix yet more bad visitation behavior. Dodge duplicate onUpdated events, add retries to work around listeners that should exist but don't for a moment, and add a user-configurable delay to allow for styling to take effect.
+* Extract feature vectors for prices. Did perceptron-based tuning: got 96% per-tag training accuracy in 0.5s. And it turns out that's without knowing the product images. And that's on the additive, confidence-happy math. The kind I couldn't get over 73% with the annealer.
+* Working on measuring per-doc accuracy, proving NN-tuned coeffs work when put back into Fathom, getting tensorboard hooked up so I can see why my tuning is inconsistent.
+* Met:
+  * Gonna do Fathom PoC for lockbox. Vlad is collecting samples.
+  * Cindy Hsiang, with Global Consent Manager and Super Reader Mode.
+  * Jamie Teh, H2
+
 ## Highlights through 2019-02-14
 * Release FathomFox 2.3.1, fixing Corpus Collector spewing extra bullet points, closing the wrong tabs, downloading duplicates, and generally misbehaving in recent Firefox versions
 * LB
