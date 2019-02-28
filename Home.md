@@ -1,5 +1,15 @@
 # Done Things
 
+## Highlights through 2019-02-28
+* Got nulls out of product-image feature vectors. (Extracting features really makes it clear when things are going wrong!)
+* Calculated per-doc accuracies and confirmed that NN-based coeffs can be round-tripped back into Fathom.
+* Rigged up TensorBoard. Massaged hyperparams.
+* Chasing oscillations in loss and accuracy.
+* We have a LB/Fathom PoC proposal drafted.
+* Capturing login-form corpus.
+* Met McCroskey, Project SMOOT + Fathom
+* We landed pipstrap support for Windows (for certbot).
+
 ## Highlights through 2019-02-21
 * Factor out page visitation framework in FathomFox. Reuse it in both the Corpus Collector and the Vectorizer.
 * Fix yet more bad visitation behavior. Dodge duplicate onUpdated events, add retries to work around listeners that should exist but don't for a moment, and add a user-configurable delay to allow for styling to take effect.
