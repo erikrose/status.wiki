@@ -1,5 +1,13 @@
 # Done Things
 
+## Highlights through 2019-03-08
+* Finished NN spike of Fathom
+  * Stopped training oscillations. (Was a bad accuracy definition.)
+  * Got back onto BCE loss, which gives us confidences for free.
+  * Added a validation set. Seems to not be overfitting.
+  * Graphed confidence distribution. Very bimodal. Hardly any confident errors. Very encouraging.
+* Read up on RNNs for possible future feature learning on web pages.
+
 ## Highlights through 2019-02-28
 * Got nulls out of product-image feature vectors. (Extracting features really makes it clear when things are going wrong!)
 * Calculated per-doc accuracies and confirmed that NN-based coeffs can be round-tripped back into Fathom.
