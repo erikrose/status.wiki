@@ -1,5 +1,9 @@
 # Done Things
 
+## Highlights through 2019-03-13
+* Implement feed-forward NN for Fathom 3.0, with internal weights and biases.
+* Start bringing tests up to date with the last few months' sketched changes.
+
 ## Highlights through 2019-03-08
 * Finished NN spike of Fathom
   * Stopped training oscillations. (Was a bad accuracy definition.)
