@@ -1,5 +1,18 @@
 # Done Things
 
+## Highlights through 2019-03-28
+* Finish making Fathom tests pass in the new-math world.
+* Publish [Fathom 3.0a1](http://mozilla.github.io/fathom/versions.html#a1). Basically just missing documentation updates.
+* Review certbot dependency-updating tool.
+* Port fathom-trainees to Fathom 3. Prove NN math adapts to pop-up overlay problem.
+* Polish NN tuning tool for mortal use.
+  * Help
+  * CLI args for hyperparams
+  * Copy-and-paste-ready printing of results
+* Show full 0 and 1 feature values converge no slower than 0.08 and 0.9.
+* Hatch several plans for compound entity support in a NN world.
+* Release FathomFox 3.0.
+
 ## Highlights through 2019-03-13
 * Implement feed-forward NN for Fathom 3.0, with internal weights and biases.
 * Start bringing tests up to date with the last few months' sketched changes.
