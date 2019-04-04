@@ -1,5 +1,18 @@
 # Done Things
 
+## Highlights through 2019-04-04
+* TF doesn't parallelize any better than Torch.
+* Advise certbot on wrapping the os module for mode safety on Windows
+* Release NN-based Fathom training tool.
+* Switch to Adam optimizer, which is much more insensitive w.r.t. learning rate and just generally more hands-off.
+* Identify some smells for username field detection. Implement the first. Bam, 95% accurate on 20 samples.
+* Finished with UToronto students. Reviewed they final presentation.
+* Requested account on Pascal box.
+* Published pop-up URLs.
+* Fix BAD-element labeling in FathomFox.
+* Add Train One Step button in FathomFox for debugging.
+* Wrote fathom-unzip (for preposterously long zipped filenames) and fathom-pick (for corpus splitting) tools.
+
 ## Highlights through 2019-03-28
 * Finish making Fathom tests pass in the new-math world.
 * Publish [Fathom 3.0a1](http://mozilla.github.io/fathom/versions.html#a1). Basically just missing documentation updates.
