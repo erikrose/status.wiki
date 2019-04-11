@@ -1,12 +1,32 @@
 # Done Things
 
+## Highlights through 2019-04-11
+### Fathom
+* A rough [transcript](https://gist.github.com/erikrose/46daa582416c41b72d49d0557505f3b0) of login-form PoC work. Some high-level points:
+  * Add rules for ancestor IDs and classes. Made it worse (85% pagewise accuracy). Hmm. Could be email signal mixing.
+  * Hone notion of visibility to disregard offscreen elements, solving several failures.
+  * Broke out "email" keyword as a separate smell, and we're suddenly at 95→100% success and, even more impressively, tagwise confidence is at 1.0!
+  * Lots of other tweaks. Hit 100% on 40 samples with 100% tagwise confidence as well.
+  * Add overfit-detecting early stopping to trainer.
+  * Hit 100% on 59 validation samples (after training on 40).
+  * Mined FF's built-in password filling for features. Sparse. Solving different problem.
+  * Next, I'll add more false-positive bait. Teaching trainer a better notion of pagewise success for negative samples.
+
+### Other
+* Weigh in against adding piwheels hashes to certbot-auto.
+* Read technical section of Vereign whitepaper, share notes. Seems unbroken. Not sure yet whether it solves a problem that S/MIME doesn't.
+
+### Other
+* Weigh in against adding piwheels hashes to certbot-auto.
+* Read technical section of Vereign whitepaper, share notes. Seems unbroken. Not sure yet whether it solves a problem that S/MIME doesn't.
+
 ## Highlights through 2019-04-04
 * TF doesn't parallelize any better than Torch.
 * Advise certbot on wrapping the os module for mode safety on Windows
 * Release NN-based Fathom training tool.
 * Switch to Adam optimizer, which is much more insensitive w.r.t. learning rate and just generally more hands-off.
 * Identify some smells for username field detection. Implement the first. Bam, 95% accurate on 20 samples.
-* Finished with UToronto students. Reviewed they final presentation.
+* Finished with UToronto students. Reviewed their final presentation.
 * Requested account on Pascal box.
 * Published pop-up URLs.
 * Fix BAD-element labeling in FathomFox.
