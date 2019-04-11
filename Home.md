@@ -16,10 +16,6 @@
 * Weigh in against adding piwheels hashes to certbot-auto.
 * Read technical section of Vereign whitepaper, share notes. Seems unbroken. Not sure yet whether it solves a problem that S/MIME doesn't.
 
-### Other
-* Weigh in against adding piwheels hashes to certbot-auto.
-* Read technical section of Vereign whitepaper, share notes. Seems unbroken. Not sure yet whether it solves a problem that S/MIME doesn't.
-
 ## Highlights through 2019-04-04
 * TF doesn't parallelize any better than Torch.
 * Advise certbot on wrapping the os module for mode safety on Windows
