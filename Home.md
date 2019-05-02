@@ -1,5 +1,25 @@
 # Done Things
 
+## Highlights through 2019-05-02
+### Fathom
+* Revamp trainer to appreciate and not punish successful negative samples.
+* Came up with a Fathom question for the Mozilla research grant.
+* Test how differing-magnitude features train out. It oscillates for awhile, then Adam finally tamps it down. Stick to same magnitude if you can, for early-stopping ease. Going up to 10 doesn't hurt accuracy at all and doesn't induce oscillation.
+* Fathom now accepts boolean features, for brevity.
+* Discover that we actually could use conserveScore(), for merging disparate type-streams together. Will add that back in at some point.
+* Trainer: Overlay a graph on confidences so low-scorers stand out.
+* FathomFox: Add Base URL field and the ability to disable retrying (for ruleset debugging) to FathomFox
+
+### LockBox PoC
+* Add username smells for...
+  * create-like wording on headers above username fields.
+  * having >1 password field.
+  * number of text inputs in the form
+  * headings that talk about account creation.
+  * "create"-ish buttons.
+* Write entire Next recognizer
+  * 12 smells
+
 ## Highlights through 2019-04-11
 ### Fathom
 * A rough [transcript](https://gist.github.com/erikrose/46daa582416c41b72d49d0557505f3b0) of login-form PoC work. Some high-level points:
