@@ -1,5 +1,12 @@
 # Done Things
 
+## Highlights through 2019-05-09
+* Vlad labeling popups
+* Rewriting docs and making API tweaks for Fathom 3 final release
+* Add false-positive and -negative metrics to trainer.
+* Edit hiring scorecard
+* Write Lockbox PoC final report
+
 ## Highlights through 2019-05-02
 ### Fathom
 * Revamp trainer to appreciate and not punish successful negative samples.
