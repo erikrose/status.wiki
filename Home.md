@@ -1,5 +1,10 @@
 # Done Things
 
+## Highlights through 2019-05-16
+* Write interview plan. Interview.
+* Work on big doc update for Fathom 3.0.
+* Figure out what WAVE is doing for header detection, toward Fathom + Accessibility.
+
 ## Highlights through 2019-05-09
 * Vlad labeling popups
 * Rewriting docs and making API tweaks for Fathom 3 final release
