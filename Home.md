@@ -1,5 +1,10 @@
 # Done Things
 
+## Highlights through 2019-05-23
+* Come up with a broadly applicable, durable accuracy metric.
+* Work with Javaun on Q3 OKRs.
+* Write a few thousand words of new Fathom 3 docs.
+
 ## Highlights through 2019-05-16
 * Write interview plan. Interview.
 * Work on big doc update for Fathom 3.0.
