@@ -1,5 +1,18 @@
 # Done Things
 
+## Highlights through 2019-05-30
+* Prep SMOOT Fathom overview
+* Write a syntactical unifier (better Fathom feature language research)
+* Release FathomFox 3.1
+  * Add an Evaluate button to the Trainer, useful for ruleset debugging.
+  * Add a Base URL field to the Vectorizer, which saves a lot of find-and-replacing on page filenames.
+  * Add a Retry On Error checkbox to the Vectorizer so retrying can be disabled during ruleset debugging.
+  * Document Vectorizer.
+* Publicize Fathom research grant
+* Sign up for an EngOps lightning talk at Whistler
+* Fix Fathom docs build.
+* Release Fathom 3.0
+
 ## Highlights through 2019-05-23
 * Come up with a broadly applicable, durable accuracy metric.
 * Work with Javaun on Q3 OKRs.
