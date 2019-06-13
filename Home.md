@@ -1,5 +1,13 @@
 # Done Things
 
+## Highlights through 2019-06-13
+* Finish reviewing Fathom research proposals
+* Make Whistler demo table poster
+* Write Whistler lightning talk
+* Vlad is labeling large page sections
+* File Lauren's bug-a-palooza w.r.t. the 67.0.1 update and chase that.
+* Present Fathom to Smoot team.
+
 ## Highlights through 2019-05-30
 * Prep SMOOT Fathom overview
 * Write a syntactical unifier (better Fathom feature language research)
