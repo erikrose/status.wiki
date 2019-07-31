@@ -1,5 +1,13 @@
 # Done Things
 
+## Highlights through 2019-07-30
+* Reviews reviews reviews
+  * Update freeze-dry to 0.2.4
+  * Update all dependencies
+  * Add fathom-serve tool
+  * fathom-extract
+* Spot-check Vlad's Shopping samples
+
 ## Highlights through 2019-06-13
 * Finish reviewing Fathom research proposals
 * Make Whistler demo table poster
