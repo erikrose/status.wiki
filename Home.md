@@ -1,5 +1,8 @@
 # Done Things
 
+## Highlights through 2019-08-14
+* Made 1:1s less statusy, more pair-programmy or design-explorey.
+
 ## Highlights through 2019-07-30
 * Reviews reviews reviews
   * Update freeze-dry to 0.2.4
